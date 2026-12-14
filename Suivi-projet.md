@@ -1,30 +1,38 @@
-# Suivi de projet — [Nom du projet]
+# Suivi de projet — Projet IES DataViz
 
 > Document de suivi : comptes-rendus de réunion + avancement individuel des membres.
-> Dernière mise à jour : JJ/MM/AAAA
+> Dernière mise à jour : 14/12/2026
 
 ## Informations générales
 
 | Champ | Détail |
 |---|---|
-| Nom du projet |Projet IES |
+| Nom du projet | Projet IES — DataViz |
+| Problématique | Où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sanitaire ? |
+| Périmètre | 1 220 communes : Charente-Maritime (17, 462 communes), Creuse (23, 255), Dordogne (24, 503) |
+| Livrables | Score médical et score d'attractivité sur 100 par commune, cartes des 3 départements |
+| Clé de jointure | Code INSEE de la commune (ex. La Rochelle = 17300, à ne pas confondre avec le code postal 17000) |
+| Dépôt | Dossier `IES-Dataviz` (GitHub) — sources dans `Liens_BDD.md`, données dans `Data/` |
 
 ## Équipe
 
 | Membre | Rôle | Contact |
 |---|---|---|
-| Membre 1 |Arthur|Gestion de projet|
-| Membre 2 |Sarah |Pré-traitement |
-| Membre 3 |Russel |Visualisation |
-| Membre 4 |Roua |Model |
-| Membre 5 |Ghada |Model |
+| Arthur | Gestion de projet | |
+| Sarah | Pré-traitement | |
+| Russel | Visualisation | |
+| Roua | Modèle | |
+| Ghada | Modèle | |
 
 ## Sommaire des réunions
 
 | # | Date | Sujet principal | Compte-rendu |
 |---|---|---|---|
-| 1 | 22/09/2026 | Cours 2 Mise au point Sujet | [Aller au CR](#reunion-1) |
-| 2 | 13/10/2026 | Cours 3 Recherche de base de donnée | [Aller au CR](#reunion-2) |
+| 1 | 22/09/2026 | Cours 2 — Mise au point du sujet | [Aller au CR](#reunion-1) |
+| 2 | 13/10/2026 | Cours 3 — Recherche des bases de données | [Aller au CR](#reunion-2) |
+| 3 | 21/10/2026 | Pré-traitement du mini-projet | [Aller au CR](#reunion-3) |
+| 4 | 13/11/2026 | Scores d'équipements et données communales | [Aller au CR](#reunion-4) |
+| 5 | 14/12/2026 | Base attractivité consolidée, distance à la mer, diagnostic médical | [Aller au CR](#reunion-5) |
 
 ---
 
@@ -110,19 +118,27 @@
     - Cartes des 3 régions avec pour chaque ville le score médical
     - Cartes des 3 régions avec pour chaque ville le score d'attractivité
 
-
-
 #### Actions à réaliser
 
 | Action | Responsable | Échéance | Statut |
 |---|---|---|---|
-| | | | À faire |
+| Choisir les 3 départements de Nouvelle-Aquitaine | Équipe | 13/10/2026 | ✅ Fait (17, 23, 24) |
+| Lister une source de données par variable dans `Liens_BDD.md` | Équipe | 13/10/2026 | ✅ Fait |
 
 ### Réunion 2 — 13/10/2026 {#reunion-2}
 
 #### Points discutés
 
-Département 
+- Choix des départements et recherche des bases de données manquantes dans `Liens_BDD.md`.
+- Critère principal pour choisir les bases : l'**échelle communale**. Une donnée fournie par département n'a que 3 valeurs et ne différencie pas les communes sur la carte.
+- Sources trouvées pour les variables sans base toute faite :
+    - Fréquence événements : DATAtourisme (source principale), liste des festivals (Ministère de la Culture), marchés via OpenStreetMap.
+    - Score environnement : indices ATMO (air), Hub'Eau (eau potable), Observatoire des territoires / Corine Land Cover et INPN (nature).
+    - Distance mer : trait de côte Histolitt + contours des communes, calcul en Lambert-93.
+    - Distance montagne/forêt : BD Forêt V2 (IGN), périmètres de massifs et communes loi Montagne.
+- Ajout de la **BPE (INSEE)** : une seule base par commune qui couvre commerces, santé (pharmacies D307, urgences D106, maisons de santé D113, médecins D265), écoles, sports, culture et transports. Préférée à la BNCO (OpenStreetMap, incomplète en zone rurale).
+- Point d'attention : la mortalité et la morbidité pèsent 60 % du score médical, mais les sources trouvées sont au mieux départementales.
+
 #### Décisions prises
 
 - Départements étudiés : la Creuse, la Dordogne et la Charente-Maritime.
@@ -142,26 +158,116 @@ Carte du score d’attractivité
     - Prix immobilier DVF par commune : Prix logement (EUR/m²)
     - Équipements : Score commerces essentiels (super, boulangerie, boucherie, pharmacie, restaurant)
 
-
 #### Actions à réaliser
 
 | Action | Responsable | Échéance | Statut |
 |---|---|---|---|
-| | | | À faire |
+| Compléter les liens manquants dans `Liens_BDD.md` | Équipe | 21/10/2026 | ✅ Fait |
+| Ajouter la BPE dans `Liens_BDD.md` | Arthur | 21/10/2026 | ✅ Fait |
+| Confirmer que la base population par âge est à l'échelle communale | Sarah | 21/10/2026 | ✅ Fait (P22_POP par tranche d'âge dans les données médicales) |
+| Trouver des données de mortalité / morbidité plus fines que le département | Ghada | — | 🔴 Ouvert |
 
 ### Réunion 3 — 21/10/2026 {#reunion-3}
 
 #### Points discutés
- 
+
+- Filtrage de toutes les bases sur les départements 17, 23 et 24 (scripts Python, `.venv` avec pandas + openpyxl).
+- Niveau de vie : FILOSOFI 2023 (1 220 communes). Les petites communes ont des valeurs masquées (secret statistique).
+- Prix immobilier : le fichier Terralyse ne couvre que les communes de plus de 2 000 habitants (117 communes). Remplacé par les **Statistiques DVF d'Etalab** (5 ans cumulés), qui couvrent 1 218 communes sur 1 220. Les anciens codes de communes fusionnées sont vides et ignorés à la jointure.
+- Score commerces essentiels calculé depuis la BPE (boucherie, boulangerie, épicerie, pharmacie, restaurant, supérette, supermarché), score sur 5. 390 communes n'ont aucun commerce.
+- Première fusion `communes_fusion.csv` (revenu + commerces + prix) en gardant les 1 220 communes ; valeurs manquantes laissées à `NULL` plutôt qu'à 0.
+- Recherche bibliographique sur le placement des maisons médicales : modèles de localisation p-médian, couverture maximale (MCLP) et p-centre ; étude IRDES (+4 généralistes de moins de 45 ans pour 100 000 hab. après ouverture d'une MSP) ; indicateur APL utilisé par les ARS. Avec 2 sites par département, on peut tester toutes les paires de communes.
+
 #### Décisions prises
 
-- Prétraitement sur le mimi-projet effectuer par Sarah et Arthur.
-- Roua commence le model pour pouvoir un score medical et d'attractivite.
+- Prétraitement sur le mini-projet effectué par Sarah et Arthur.
+- Roua commence le modèle pour obtenir un score médical et d'attractivité.
+- Jointures toujours faites sur le code INSEE, en partant de la liste des 1 220 communes (`how="left"`).
 
 #### Actions à réaliser
 
 | Action | Responsable | Échéance | Statut |
 |---|---|---|---|
-| | | | À faire |
+| Fusionner revenu, commerces et prix immobilier | Arthur | 21/10/2026 | ✅ Fait |
+| Préparer les données du score médical (APL, population, FINESS) | Sarah | 13/11/2026 | ✅ Fait |
+| Premier modèle de score | Roua | 13/11/2026 | ✅ Fait (régression attractivité) |
+
+### Réunion 4 — 13/11/2026 {#reunion-4}
+
+#### Points discutés
+
+- **Score équipements culturels** (BPE, domaine F3) : 7 types gardés (cinéma, musée/exposition, spectacle, bibliothèque, conservatoire, jardin remarquable, archives), 692 équipements. Score sur 10 = diversité (5 pts) + volume (5 pts), bibliothèques pondérées à 0,5. Les galeries d'art n'existent pas dans la BPE. 502 communes ont un score non nul.
+- **Écoles** (annuaire de l'Éducation nationale) : 1 270 établissements ouverts, comptés par commune et par type (maternelle, élémentaire, collège, lycée). Les sections (SEGPA, SEP) ne sont pas comptées pour éviter les doublons.
+- **Score sportif** (recensement des équipements sportifs) : 7 935 équipements, score sur 100 = diversité des familles (50 pts) + volume (50 pts). 62 équipements avec un ancien code commune rattachés par GPS. Scores très tassés vers le bas (médiane 4,6/100).
+- **Score transport** : arrêts de bus et gares par commune, plus les aéroports à lignes régulières (La Rochelle et Bergerac). Score sur 100.
+- **Demandeurs d'emploi** (France Travail) : seulement 31 communes de plus de 5 000 habitants. Remplacé ensuite par le taux de chômage INSEE (recensement) pour couvrir toutes les communes.
+- **Budget communal** (OFGL 2025) : budget principal + budgets annexes, 1 218 communes (Le Mung et Saint-Hilaire-le-Château absents).
+- **Logements vacants** (LOVAC) : taux calculable pour 466 communes seulement ; 754 communes masquées par le secret statistique (valeur `null`).
+- Roua : premier jeu de scores d'attractivité par régression et jeu de diagnostic médical ajoutés dans `Data/`.
+
+#### Décisions prises
+
+- Tous les scores d'équipements suivent la même logique : diversité + volume, ramenés sur 100.
+- Les valeurs manquantes restent `null` (pas de 0) tant qu'on ne sait pas les imputer.
+
+#### Actions à réaliser
+
+| Action | Responsable | Échéance | Statut |
+|---|---|---|---|
+| Calculer les scores culture, sport, transport et le comptage des écoles | Arthur | 13/11/2026 | ✅ Fait |
+| Filtrer budget, chômage et logements vacants sur 17/23/24 | Arthur | 13/11/2026 | ✅ Fait |
+| Combler les manques du taux de vacance (total logements INSEE) | Sarah | 14/12/2026 | ✅ Fait (imputation par la médiane du département) |
+| Tester une échelle logarithmique pour la part volume des scores | Roua / Ghada | — | 🟡 À décider |
+
+### Réunion 5 — 14/12/2026 {#reunion-5}
+
+#### Points discutés
+
+- **Distance à la mer** calculée pour les 34 746 communes de métropole. Le trait de côte a été reconstruit à partir des contours des communes (contour extérieur moins les frontières terrestres), Histolitt n'ayant pas pu être téléchargé. Distance en Lambert-93 du centroïde à la côte Manche/Atlantique, communes littorales à 0 km. Vérifications : Bordeaux 40 km, Nantes 39 km, Paris 149 km. Limite : quelques km d'écart le long des estuaires (Gironde, Loire, Seine). Résultat filtré dans `Data/Score_Attractivite/Détails/distance_mer.csv`.
+- **Base attractivité consolidée** : `Data/Score_Attractivite/base_attractivite_communes.csv`, 1 220 communes, toutes les variables par section (A économie, C équipements, D environnement & loisirs, E accessibilité, F logement). Les fichiers sources sont dans `Détails/`.
+- Nouvelles variables : distance à une ville de 25 000 habitants et distance aux urgences (avec le nom de la commune la plus proche), score santé locale (médecins et pharmacies pour 10 000 hab.), taux de chômage INSEE.
+- **Manques comblés** dans la base attractivité, signalés par les colonnes `*_impute` :
+    - Commerces : 390 communes → 0 (aucun commerce)
+    - Niveau de vie : 93 communes → médiane du département
+    - Taux de vacance : 754 communes → médiane du département
+    - Prix des maisons : 2 communes → médiane du département
+    - Budget : 2 communes → budget par habitant médian du département × population
+- **Score médical** (`Data/Score_medical/`) : APL médecins généralistes, population par âge, maisons de santé, décès 2022, zones sous-denses (APL < 2,5) et chute de l'APL après les départs en retraite. Le fichier `diagnostic_besoin_maison_medicale.csv` classe les communes :
+    - 40 communes « Besoin prioritaire »
+    - 495 communes « À étudier – tension médicale »
+    - 685 communes « Besoin faible ou déjà couvert »
+    - En tête : Capdrot (24), Royère-de-Vassivière (23), Port-des-Barques (17), Bonnat (23), Fresselines (23).
+- Restructuration du dépôt : `Data/Score_medical/` et `Data/Score_Attractivite/` (+ `Détails/`), ajout du `.gitignore`.
+
+#### Décisions prises
+
+- La distance à la mer retenue est la distance à la côte Manche/Atlantique (`dist_mer_km`).
+- Les valeurs imputées restent repérables (colonnes `revenu_impute`, `budget_impute`, `prix_maison_impute`, `vacance_imputee`) pour pouvoir les exclure d'un test ou les signaler dans le rapport.
+
+#### Actions à réaliser
+
+| Action | Responsable | Échéance | Statut |
+|---|---|---|---|
+| Mettre à jour les statuts de `Liens_BDD.md` (plusieurs variables traitées sont encore en 🔴) | Arthur | | À faire |
+| Calculer le score d'attractivité sur 100 à partir de la base consolidée (pondérations par section) | Roua / Ghada | | À faire |
+| Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | À faire |
+| Produire les cartes du score médical et du score d'attractivité | Russel | | À faire |
+| Variables encore manquantes : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Sarah / Arthur | | À faire |
 
 ---
+
+## Avancement individuel
+
+| Membre | Rôle | Réalisé | En cours / à faire |
+|---|---|---|---|
+| Arthur | Gestion de projet | Suivi de projet et `Liens_BDD.md`, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée | Mise à jour des statuts de `Liens_BDD.md`, variables manquantes |
+| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance.csv`) | Variables manquantes |
+| Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores |
+| Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Scores finaux sur 100, choix des 2 sites |
+| Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux, données de santé plus fines |
+
+## Points ouverts
+
+- Mortalité et morbidité (60 % du score médical) : les sources restent départementales. Il faut soit trouver des données plus fines (CépiDc, Géodes), soit revoir les pondérations.
+- Le taux de vacance est imputé pour 754 communes sur 1 220 : son poids dans le score est à discuter.
+- Les scores d'équipements sont tassés vers le bas à cause de La Rochelle : envisager une échelle logarithmique ou un rapport à la population.
