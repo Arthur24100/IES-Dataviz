@@ -149,5 +149,19 @@ Carte du score d’attractivité
 |---|---|---|---|
 | | | | À faire |
 
+### Réunion 3 — 21/10/2026 {#reunion-3}
+
+#### Points discutés
+ 
+#### Décisions prises
+
+- Prétraitement sur le mimi-projet effectuer par Sarah et Arthur.
+- Roua commence le model pour pouvoir un score medical et d'attractivite.
+
+#### Actions à réaliser
+
+| Action | Responsable | Échéance | Statut |
+|---|---|---|---|
+| | | | À faire |
 
 ---
