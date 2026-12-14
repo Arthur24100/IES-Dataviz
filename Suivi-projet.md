@@ -248,11 +248,12 @@ Carte du score d’attractivité
 
 | Action | Responsable | Échéance | Statut |
 |---|---|---|---|
-| Mettre à jour les statuts de `Liens_BDD.md` (plusieurs variables traitées sont encore en 🔴) | Arthur | | À faire |
+| Mettre à jour les statuts de `Liens_BDD.md` (nouveau statut ✅ Traité avec le fichier et la colonne de chaque variable) | Arthur | 14/12/2026 | ✅ Fait |
 | Calculer le score d'attractivité sur 100 à partir de la base consolidée (pondérations par section) | Roua / Ghada | | À faire |
 | Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | À faire |
 | Produire les cartes du score médical et du score d'attractivité | Russel | | À faire |
-| Variables encore manquantes : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Sarah / Arthur | | À faire |
+| Confirmer l'abandon des variables retirées de `Liens_BDD.md` : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Équipe | | À décider |
+| Trouver le % de population 85+ et préciser 65+ / 50+ (tranches INSEE actuelles : 60-74 et 75+) | Sarah | | À faire |
 
 ---
 
@@ -260,8 +261,8 @@ Carte du score d’attractivité
 
 | Membre | Rôle | Réalisé | En cours / à faire |
 |---|---|---|---|
-| Arthur | Gestion de projet | Suivi de projet et `Liens_BDD.md`, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée | Mise à jour des statuts de `Liens_BDD.md`, variables manquantes |
-| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance.csv`) | Variables manquantes |
+| Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée | Coordination des scores finaux et du rendu |
+| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance.csv`) | % population 85+, 65+ et 50+ |
 | Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores |
 | Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Scores finaux sur 100, choix des 2 sites |
 | Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux, données de santé plus fines |

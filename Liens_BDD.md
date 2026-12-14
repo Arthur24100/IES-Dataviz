@@ -1,13 +1,14 @@
 # Liens des bases de données — Variables du modèle
 
 > Un ou plusieurs liens par variable. Pour ajouter plusieurs sources sur une même ligne, les séparer par `<br>` (saut de ligne dans la cellule) ou par ` · `.
-> Statuts possibles : 🟢 Trouvé · 🟡 À vérifier · 🔴 Manquant
+> Statuts possibles : ✅ Traité (données prêtes dans `Data/`) · 🟢 Trouvé · 🟡 À vérifier · 🔴 Manquant
+> Dernière mise à jour : 14/12/2026
 
 ## A. MORTALITÉ (30%) — 5 variables
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Taux de mortalité générale | https://www.data.gouv.fr/datasets/causes-de-deces| 🟢 | |
+| Taux de mortalité générale | https://www.data.gouv.fr/datasets/causes-de-deces| ✅ | Décès 2022 par commune (`deces_2022`) dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
 | Taux de mortalité prématurée (<75 ans) | | 🟢 |Calculer à partir du Taux de mortalité générale |
 | Surmortalité cardiovasculaire |https://www.insee.fr/fr/statistiques/2012788 | 🟢 | |
 | Surmortalité cancers | https://www.insee.fr/fr/statistiques/2012788| 🟢 | |
@@ -27,13 +28,13 @@
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| % Population 65+ | | 🔴 | |
-| % Population 75+ | | 🔴 | |
-| % Population 85+ | | 🔴 | |
+| % Population 65+ | | 🟡 | Pas de tranche 65+ exacte : tranches INSEE disponibles 60-74 et 75+ (à approximer) |
+| % Population 75+ | https://www.insee.fr/fr/statistiques/8581696 | ✅ | `P22_POP75P` / `P22_POP` dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
+| % Population 85+ | | 🔴 | Absente des tranches INSEE utilisées (75+ maximum) |
 | Taux natalité | https://www.insee.fr/fr/statistiques/7673429?sommaire=7673431|🟢 | |
-| % Population 15-30 ans | | 🔴 | |
-| % Population 50+ | | 🔴 | |
-| % Population slon l'age| https://www.insee.fr/fr/statistiques/8581696|🟢|cette bd traite la population selon l'age et le sexe |
+| % Population 15-30 ans | https://www.insee.fr/fr/statistiques/8581696 | ✅ | Tranche INSEE 15-29 ans (`P22_POP1529`) dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
+| % Population 50+ | | 🟡 | Pas de tranche 50+ exacte : tranches INSEE disponibles 45-59, 60-74, 75+ (à approximer) |
+| % Population slon l'age| https://www.insee.fr/fr/statistiques/8581696| ✅ | Tranches 0-14, 15-29, 30-44, 45-59, 60-74, 75+ (`P22_POP*`) dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
 ## D. ACCÈS AUX SOINS (10%) — 2 variables
 
 | Variable | Lien(s) source | Statut | Notes |
@@ -51,14 +52,14 @@
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Population totale | https://www.insee.fr/fr/statistiques/8560651 | 🟢| 1 er tableau à télécharger POP1 |
-| Nombre médecins généralistes | https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/| |🟢 | |
+| Population totale | https://www.insee.fr/fr/statistiques/8560651 | ✅ | `Population totale 2022` dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
+| Nombre médecins généralistes | https://data.drees.solidarites-sante.gouv.fr/explore/dataset/la-demographie-des-professionnels-de-sante-depuis-2012/information/| ✅ | `nb_generalistes` (BPE, code D265) dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
 | Densité médicale (auto-calc) | — | ⚙️ | Calculée : médecins / population |
 | Ratio besoin/offre (auto-calc) | — | ⚙️ | Calculée à partir des scores |
-| Ratio besoin/offre  |https://defis.data.gouv.fr/datasets/62263314072c63d4d53e0c50 | 🟢 | Télécharger APL médecin généraliste. Indicateur d'accessibilité à la population pour chaque commune en fonction de l'offre et de la demande de soin de premier recours et de l'âge des médecins, prend en compte l'âge de la population et le niveau d’activité des professionnels en exercice  |
+| Ratio besoin/offre  |https://defis.data.gouv.fr/datasets/62263314072c63d4d53e0c50 | ✅ | APL médecins généralistes (toutes tranches d'âge) dans `Data/Score_medical/APL_medecin_distance.csv` et `Data/Score_medical/diagnostic_besoin_maison_medicale.csv`. Zone sous-dense si APL < 2,5 |
 | Présence centre de santé |https://defis.data.gouv.fr/datasets/67e43007cd5e91b9fdcbc7b3 | 🟢 | Télécharger l'excel établissement |
-| Présence pharmacie | https://defis.data.gouv.fr/datasets/67e43007cd5e91b9fdcbc7b3| 🟢 | Télécharger l'excel établissement|
-|nb des centres deja implementes|  https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=e0b99aac-98d0-4626-80bf-a1e95796ea93,https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=7b8218bc-faf9-4660-a8d8-1027e5679f08,https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=cd493959-fb03-41e5-9347-0edd14dfbc22|🟡 | j ai pas encore bien verifie si ces bd contiennent des donnees vraiment utiles
+| Présence pharmacie | https://defis.data.gouv.fr/datasets/67e43007cd5e91b9fdcbc7b3| ✅ | `nb_pharmacies` (BPE, code D307) dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+|nb des centres deja implementes|  https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=e0b99aac-98d0-4626-80bf-a1e95796ea93,https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=7b8218bc-faf9-4660-a8d8-1027e5679f08,https://www.data.gouv.fr/datasets/finess-structures-1?resource_id=cd493959-fb03-41e5-9347-0edd14dfbc22| ✅ | `nb_maisons_sante` et `nb_maisons_medicales_garde` dans `Data/Score_medical/diagnostic_besoin_maison_medicale.csv` |
 ---
 
 # Score Attractivité — Variables
@@ -67,39 +68,40 @@
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Budget municipal |https://www.impots.gouv.fr/cll/zf1/cll/zf1/accueil/flux.ex?_flowId=accueilcclloc-flow | 🔴 | lien donnant les données de la région, du département, ou de la commune|
-| Revenu moyen ménage | https://www.insee.fr/fr/statistiques/8984752 ,,,https://www.insee.fr/fr/statistiques/8229323| 🔴 | |
-| Taux chômage | https://www.insee.fr/fr/statistiques/4805248| 🟢 | |
-| Prix logement (EUR/m²) | https://www.data.gouv.fr/datasets/prix-immobilier-par-commune-ventes-2014-a-2025-dvf-millesime-2026| 🔴 | |
+| Budget municipal | https://data.ofgl.fr/ | ✅ | Source utilisée : OFGL 2025, budget principal + annexes. `budget_global`, `budget_global_par_hab` dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 2 communes imputées (Le Mung, Saint-Hilaire-le-Château) |
+| Revenu moyen ménage | https://www.insee.fr/fr/statistiques/8984752 ,,,https://www.insee.fr/fr/statistiques/8229323| ✅ | Niveau de vie médian FILOSOFI 2023 (`niveau_vie_median_eur`) dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 93 communes imputées (médiane du département, secret statistique) |
+| Taux chômage | https://www.insee.fr/fr/statistiques/4805248| ✅ | Recensement INSEE, chômeurs / actifs 15-64 ans (`taux_chomage_pct`) dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+| Prix logement (EUR/m²) | https://www.data.gouv.fr/fr/datasets/statistiques-dvf/ | ✅ | Source utilisée : Statistiques DVF Etalab (5 ans cumulés, toutes les communes). `prix_m2_maison_median` dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 2 communes imputées |
 
 ## C. QUALITÉ DE VIE - ÉQUIPEMENTS (15%) — 6 variables
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Nombre écoles primaires, maternelles, collèges, lycées | https://www.data.gouv.fr/datasets/adresse-et-geolocalisation-des-etablissements-denseignement-des-premier-et-second-degres| 🔴 | |
-| Score équipements culturels (cinéma, musée, théâtre, galerie) | https://www.data.gouv.fr/datasets/base-des-lieux-et-equipements-culturels-basilic | 🔴 | |
-| Score commerces essentiels (super, boulangerie, boucherie, pharmacie, restaurant) |https://www.insee.fr/fr/statistiques/8217537| 🔴 | |
-| Score santé locale (pharmacies, médecins proches) | | ⚙️ |A calculer par ville suivant la base de donnée score commerce |
+| Nombre écoles primaires, maternelles, collèges, lycées | https://www.data.gouv.fr/datasets/adresse-et-geolocalisation-des-etablissements-denseignement-des-premier-et-second-degres| ✅ | 1 270 établissements ouverts, comptés par type (maternelle, élémentaire, collège, lycée) dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+| Score équipements culturels (cinéma, musée, théâtre, galerie) | https://www.insee.fr/fr/statistiques/8217537 | ✅ | Source utilisée : BPE 2025 (domaine F3, 7 types). `score_culture` dans `Data/Score_Attractivite/base_attractivite_communes.csv`. Les galeries privées ne sont pas dans la BPE |
+| Score commerces essentiels (super, boulangerie, boucherie, pharmacie, restaurant) |https://www.insee.fr/fr/statistiques/8217537| ✅ | BPE 2025 : boucherie, boulangerie, épicerie, pharmacie, restaurant, supérette, supermarché. `score_commerces` dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 390 communes sans commerce = 0 |
+| Score santé locale (pharmacies, médecins proches) | | ✅ | BPE : médecins et pharmacies pour 10 000 hab. `score_sante_100` dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
 
 ## D. ENVIRONNEMENT & LOISIRS (15%) — 5 variables
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Distance mer | [Trait de côte Histolitt (SHOM-IGN)](https://www.data.gouv.fr/datasets/shom-ign-trait-de-cote-histolitt-r)<br>[Contours administratifs des communes (Etalab / IGN Admin Express)](https://www.data.gouv.fr/datasets/contours-administratifs) | 🟢 | Variable à calculer (pas de base toute faite) : centroïde de chaque commune → distance au point le plus proche du trait de côte. Reprojeter en Lambert-93 (EPSG:2154) avant le calcul pour avoir des mètres (geopandas : `communes.centroid.distance(cote.unary_union)`). Garder seulement le trait de côte maritime (Atlantique) ; communes littorales ≈ 0 km. |
+| Distance mer | [Trait de côte Histolitt (SHOM-IGN)](https://www.data.gouv.fr/datasets/shom-ign-trait-de-cote-histolitt-r)<br>[Contours administratifs des communes (Etalab / IGN Admin Express)](https://www.data.gouv.fr/datasets/contours-administratifs) | ✅ | Calculée le 14/12/2026 : trait de côte reconstruit à partir des contours des communes (Histolitt non téléchargeable), distance Lambert-93 du centroïde à la côte Manche/Atlantique, communes littorales à 0 km. `dist_mer_km`, `commune_littorale` dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+| Score loisirs/sports (piscine, foot, tennis, gym, rando, kayak, etc.) | https://equipements.sports.gouv.fr/explore/assets/data-es-equipement/ | ✅ | 7 935 équipements, diversité + volume. `score_sport_100` dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
 
 
 ## E. ACCESSIBILITÉ & MOBILITÉ (12%) — 4 variables
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Distance ville importante (réseau professionnel) | | 🔴 | |
-| Score transport (gare, bus, aéroport) | https://www.data.gouv.fr/datasets/nombre-de-stations-de-transports-en-commun-selon-le-type-de-reseau | 🔴 | |
+| Distance ville importante (réseau professionnel) | | ✅ | Distance à la commune de 25 000 hab. ou plus la plus proche (`dist_ville_25k_km`, `ville_25k_proche`) dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+| Score transport (gare, bus, aéroport) | https://www.data.gouv.fr/datasets/nombre-de-stations-de-transports-en-commun-selon-le-type-de-reseau | ✅ | Arrêts de bus, gares + aéroports à lignes régulières (La Rochelle, Bergerac). `score_transport_100` dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
+| Distance hôpital urgent | https://www.insee.fr/fr/statistiques/8217537 | ✅ | BPE, code D106 (urgences). `dist_urgences_km`, `commune_urgences_proche` dans `Data/Score_Attractivite/base_attractivite_communes.csv` |
 
 ## F. LOGEMENT & IMMOBILIER (10%) — 2 variables
 
 | Variable | Lien(s) source | Statut | Notes |
 |---|---|---|---|
-| Disponibilité logements (% en vente/location) |  https://www.data.gouv.fr/datasets/logements-vacants-du-parc-prive-par-commune-departement-region-france-de-2020-a-2026 | 🔴 | |
-| | | 🔴 | |
+| Disponibilité logements (% en vente/location) |  https://www.data.gouv.fr/datasets/logements-vacants-du-parc-prive-par-commune-departement-region-france-de-2020-a-2026 | ✅ | Taux de logements vacants LOVAC 2026 (`taux_vacance_pct`) dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 754 communes imputées (médiane du département, secret statistique) |
 
 
