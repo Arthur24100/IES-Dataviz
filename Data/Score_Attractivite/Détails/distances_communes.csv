@@ -1,0 +1,1221 @@
+CODE_COMMUNE;COMMUNE;DEP;dist_ville_25k_km;ville_25k_proche;dist_urgences_km;commune_urgences_proche
+17300;LA ROCHELLE;17;0.0;La Rochelle;0.0;La Rochelle
+17415;SAINTES;17;0.0;Saintes;0.0;Saintes
+24322;PÉRIGUEUX;24;0.0;Périgueux;0.0;Périgueux
+24037;BERGERAC;24;0.0;Bergerac;0.0;Bergerac
+17306;ROYAN;17;31.2;Saintes;0.0;Royan
+17299;ROCHEFORT;17;28.9;La Rochelle;0.0;Rochefort
+23096;GUÉRET;23;59.0;Limoges;0.0;Guéret
+17197;JONZAC;17;37.5;Saintes;0.0;Jonzac
+24557;TRÉLISSAC;24;5.8;Périgueux;5.8;Périgueux
+17347;SAINT-JEAN-D'ANGÉLY;17;24.5;Saintes;0.0;Saint-Jean-d'Angély
+24520;SARLAT-LA-CANÉDA;24;36.8;Brive-la-Gaillarde;0.0;Sarlat-la-Canéda
+17283;PONS;17;19.7;Saintes;18.1;Jonzac
+24372;SAINT-ASTIER;24;15.7;Périgueux;15.7;Périgueux
+24547;TERRASSON-LAVILLEDIEU;24;17.6;Brive-la-Gaillarde;17.6;Brive-la-Gaillarde
+17028;AYTRÉ;17;5.7;La Rochelle;5.7;La Rochelle
+17240;MONTENDRE;17;43.2;Libourne;17.4;Jonzac
+24223;LALINDE;24;20.3;Bergerac;20.3;Bergerac
+17385;SAINT-PIERRE-D'OLÉRON;17;26.6;La Rochelle;0.0;Saint-Pierre-d'Oléron
+17225;LES MATHES;17;40.6;Saintes;10.9;Vaux-sur-Mer
+17274;PÉRIGNY;17;6.6;La Rochelle;6.6;La Rochelle
+24053;BOULAZAC ISLE MANOIRE;24;8.0;Périgueux;8.0;Périgueux
+23176;LA SOUTERRAINE;23;45.9;Limoges;31.7;Guéret
+17094;CHÂTELAILLON-PLAGE;17;12.1;La Rochelle;12.1;La Rochelle
+17219;MARENNES-HIERS-BROUAGE;17;34.7;Saintes;14.5;Rochefort
+23013;AUZANCES;23;35.6;Montluçon;26.7;Moutier-Rozeille
+17093;LE CHÂTEAU-D'OLÉRON;17;31.3;La Rochelle;9.4;Saint-Pierre-d'Oléron
+23008;AUBUSSON;23;54.7;Montluçon;4.4;Moutier-Rozeille
+23079;FELLETIN;23;59.6;Montluçon;3.3;Moutier-Rozeille
+17161;LA FLOTTE;17;11.4;La Rochelle;11.4;La Rochelle
+24294;MONTPON-MÉNESTÉROL;24;32.0;Bergerac;32.0;Bergerac
+17452;LA TREMBLADE;17;42.2;Saintes;16.3;Vaux-sur-Mer
+17421;SAUJON;17;23.6;Saintes;7.9;Royan
+17218;MARANS;17;22.5;La Rochelle;20.9;Luçon
+24352;RIBÉRAC;24;30.0;Périgueux;30.0;Périgueux
+17003;AIGREFEUILLE-D'AUNIS;17;18.4;La Rochelle;18.4;La Rochelle
+17140;DOLUS-D'OLÉRON;17;28.6;La Rochelle;4.9;Saint-Pierre-d'Oléron
+17142;DOMPIERRE-SUR-MER;17;8.6;La Rochelle;8.6;La Rochelle
+17337;SAINT-GEORGES-D'OLÉRON;17;23.6;La Rochelle;4.4;Saint-Pierre-d'Oléron
+24026;BASSILLAC ET AUBEROCHE;24;14.3;Périgueux;14.3;Périgueux
+24309;NEUVIC;24;22.4;Périgueux;22.4;Périgueux
+17333;SAINT-GEORGES-DE-DIDONNE;17;30.0;Saintes;0.0;Saint-Georges-de-Didonne
+17308;SAINT-AGNANT;17;27.5;Saintes;8.5;Rochefort
+17449;TONNAY-CHARENTE;17;30.2;Saintes;7.9;Rochefort
+17010;ANGOULINS;17;8.3;La Rochelle;8.3;La Rochelle
+17172;GÉMOZAC;17;20.3;Saintes;20.3;Saintes
+17380;SAINT-PALAIS-SUR-MER;17;36.5;Saintes;3.6;Vaux-sur-Mer
+17024;AULNAY;17;35.5;Niort;15.9;Saint-Jean-d'Angély
+17200;LAGORD;17;3.4;La Rochelle;3.4;La Rochelle
+24164;EXCIDEUIL;24;31.5;Périgueux;24.4;Saint-Yrieix-la-Perche
+23025;BONNAT;23;53.1;Montluçon;18.1;Guéret
+17369;SAINT-MARTIN-DE-RÉ;17;15.5;La Rochelle;15.5;La Rochelle
+23247;SAINT-VAURY;23;54.5;Limoges;10.3;Guéret
+17434;SURGÈRES;17;33.1;La Rochelle;24.5;Rochefort
+17168;FOURAS;17;21.6;La Rochelle;8.9;Rochefort
+24354;LA ROCHE-CHALAIS;24;33.5;Libourne;33.5;Libourne
+24376;SAINT AULAYE-PUYMANGOU;24;40.9;Libourne;39.4;Barbezieux-Saint-Hilaire
+24138;COULOUNIEIX-CHAMIERS;24;3.6;Périgueux;3.6;Périgueux
+24098;CHAMPCEVINEL;24;3.3;Périgueux;3.3;Périgueux
+17051;LE BOIS-PLAGE-EN-RÉ;17;15.6;La Rochelle;15.6;La Rochelle
+24253;MAREUIL EN PÉRIGORD;24;32.6;Périgueux;32.6;Périgueux
+24291;MONTIGNAC-LASCAUX;24;30.2;Brive-la-Gaillarde;18.9;Sarlat-la-Canéda
+17019;ARS-EN-RÉ;17;26.8;La Rochelle;26.8;La Rochelle
+17236;MIRAMBEAU;17;42.4;Saintes;13.9;Jonzac
+23001;AHUN;23;52.8;Montluçon;14.7;Guéret
+24256;MARSAC-SUR-L'ISLE;24;4.8;Périgueux;4.8;Périgueux
+23030;BOURGANEUF;23;40.1;Limoges;25.5;Guéret
+24335;PORT-SAINTE-FOY-ET-PONCHAPT;24;22.0;Bergerac;22.0;Bergerac
+17360;SAINTE-MARIE-DE-RÉ;17;11.2;La Rochelle;11.2;La Rochelle
+23067;LA COURTINE;23;68.1;Clermont-Ferrand;20.6;Ussel
+17264;NIEUL-SUR-MER;17;5.3;La Rochelle;5.3;La Rochelle
+17448;TONNAY-BOUTONNE;17;26.2;Saintes;15.0;Saint-Jean-d'Angély
+17016;ARCHIAC;17;36.4;Saintes;12.4;Barbezieux-Saint-Hilaire
+17429;SOUBISE;17;31.0;La Rochelle;4.4;Rochefort
+17409;SAINT-SULPICE-DE-ROYAN;17;28.9;Saintes;4.5;Royan
+24133;LA COQUILLE;24;41.0;Limoges;18.7;Saint-Yrieix-la-Perche
+24064;BRANTÔME EN PÉRIGORD;24;19.7;Périgueux;19.7;Périgueux
+17291;PUILBOREAU;17;5.4;La Rochelle;5.4;La Rochelle
+24067;LE BUGUE;24;34.2;Périgueux;22.4;Sarlat-la-Canéda
+17484;PORT-DES-BARQUES;17;25.5;La Rochelle;8.0;Rochefort
+23039;LA CELLE-DUNOISE;23;55.0;Châteauroux;18.0;Guéret
+17309;SAINT-AIGULIN;17;31.8;Libourne;31.8;Libourne
+17407;SAINTE-SOULLE;17;12.8;La Rochelle;12.8;La Rochelle
+17461;VAUX-SUR-MER;17;33.6;Saintes;0.0;Vaux-sur-Mer
+24540;SORGES ET LIGUEUX EN PÉRIGORD;24;15.5;Périgueux;15.5;Périgueux
+17387;SAINT-PORCHAIRE;17;13.4;Saintes;13.4;Saintes
+17397;SAINT-SAVINIEN;17;16.2;Saintes;13.7;Saint-Jean-d'Angély
+23075;DUN-LE-PALESTEL;23;55.7;Châteauroux;22.5;Guéret
+17190;L'HOUMEAU;17;3.6;La Rochelle;3.6;La Rochelle
+17331;SAINT-GENIS-DE-SAINTONGE;17;29.7;Saintes;12.0;Jonzac
+23076;ÉVAUX-LES-BAINS;23;20.6;Montluçon;20.6;Montluçon
+24102;CHANCELADE;24;4.7;Périgueux;4.7;Périgueux
+17072;BURIE;17;17.6;Saintes;14.6;Châteaubernard
+17284;PONT-L'ABBÉ-D'ARNOULT;17;19.2;Saintes;15.5;Rochefort
+24311;NONTRON;24;37.5;Périgueux;37.5;Périgueux
+17224;MATHA;17;29.1;Saintes;18.3;Saint-Jean-d'Angély
+17226;MAZERAY;17;20.4;Saintes;4.4;Saint-Jean-d'Angély
+17228;MÉDIS;17;26.5;Saintes;4.5;Saint-Georges-de-Didonne
+24551;THIVIERS;24;30.6;Périgueux;25.1;Saint-Yrieix-la-Perche
+17472;VILLEDOUX;17;12.0;La Rochelle;12.0;La Rochelle
+24002;AGONAC;24;10.3;Périgueux;10.3;Périgueux
+24008;ANGOISSE;24;43.1;Brive-la-Gaillarde;11.3;Saint-Yrieix-la-Perche
+17193;LA JARNE;17;9.2;La Rochelle;9.2;La Rochelle
+17411;SAINT-TROJAN-LES-BAINS;17;36.6;La Rochelle;13.3;Saint-Pierre-d'Oléron
+23165;ROYÈRE-DE-VASSIVIÈRE;23;50.5;Limoges;24.7;Moutier-Rozeille
+17207;LOIX;17;21.9;La Rochelle;21.9;La Rochelle
+17241;MONTGUYON;17;33.2;Libourne;29.8;Barbezieux-Saint-Hilaire
+23061;CHÉNÉRAILLES;23;41.8;Montluçon;21.8;Moutier-Rozeille
+24222;LA FORCE;24;10.3;Bergerac;10.3;Bergerac
+17243;MONTLIEU-LA-GARDE;17;35.6;Libourne;26.2;Jonzac
+24396;SAINT-CYPRIEN;24;42.5;Périgueux;14.5;Sarlat-la-Canéda
+17340;SAINT-PIERRE-LA-NOUE;17;30.1;La Rochelle;19.6;Rochefort
+17058;BOURCEFRANC-LE-CHAPUS;17;35.0;La Rochelle;16.5;Rochefort
+17353;SAINT-LAURENT-DE-LA-PRÉE;17;22.4;La Rochelle;6.6;Rochefort
+17242;MONTILS;17;14.1;Saintes;14.1;Saintes
+24370;SAINT-ANTOINE-DE-BREUILH;24;27.0;Bergerac;27.0;Bergerac
+17064;BREUILLET;17;32.1;Saintes;5.3;Vaux-sur-Mer
+24356;ROUFFIGNAC-SAINT-CERNIN-DE-REILHAC;24;25.6;Périgueux;25.5;Sarlat-la-Canéda
+24553;TOCANE-SAINT-APRE;24;17.4;Périgueux;17.4;Périgueux
+17351;SAINT-JUST-LUZAC;17;32.1;Saintes;16.5;Vaux-sur-Mer
+24550;THENON;24;28.7;Périgueux;28.3;Sarlat-la-Canéda
+24377;SAINT-AVIT-DE-VIALARD;24;30.1;Périgueux;27.6;Sarlat-la-Canéda
+24299;MUSSIDAN;24;21.7;Bergerac;21.7;Bergerac
+23245;SAINT-SULPICE-LE-GUÉRÉTOIS;23;59.1;Limoges;5.5;Guéret
+24330;PLAZAC;24;30.7;Périgueux;21.0;Sarlat-la-Canéda
+24442;SAINT-LÉON-SUR-L'ISLE;24;18.5;Périgueux;18.5;Périgueux
+24218;JUMILHAC-LE-GRAND;24;40.9;Limoges;9.8;Saint-Yrieix-la-Perche
+17297;RIVEDOUX-PLAGE;17;8.6;La Rochelle;8.6;La Rochelle
+23045;CHAMBON-SUR-VOUEIZE;23;21.6;Montluçon;21.6;Montluçon
+24312;SANILHAC;24;10.7;Périgueux;10.7;Périgueux
+17086;CHANIERS;17;7.5;Saintes;7.5;Saintes
+24028;BEAUMONTOIS EN PÉRIGORD;24;24.9;Bergerac;24.9;Bergerac
+17131;COZES;17;23.0;Saintes;12.5;Saint-Georges-de-Didonne
+24083;CARSAC-DE-GURSON;24;26.1;Libourne;26.1;Libourne
+23057;CHÂTELUS-MALVALEIX;23;44.2;Montluçon;19.5;Guéret
+17286;LES PORTES-EN-RÉ;17;26.7;La Rochelle;26.7;La Rochelle
+24152;DOMME;24;43.4;Brive-la-Gaillarde;10.9;Sarlat-la-Canéda
+23093;GOUZON;23;33.3;Montluçon;27.9;Guéret
+17277;ESSOUVERT;17;30.0;Saintes;6.3;Saint-Jean-d'Angély
+17410;SAINT-THOMAS-DE-CONAC;17;39.3;Saintes;21.9;Lesparre-Médoc
+24558;TRÉMOLAT;24;27.5;Bergerac;27.5;Bergerac
+23021;BÉNÉVENT-L'ABBAYE;23;41.4;Limoges;19.4;Guéret
+24167;EYMET;24;21.4;Bergerac;21.4;Bergerac
+23069;CROCQ;23;57.3;Montluçon;14.9;Moutier-Rozeille
+24177;FAUX-EN-PÉRIGORD;24;14.8;Bergerac;14.8;Bergerac
+24301;NADAILLAC;24;15.6;Brive-la-Gaillarde;15.6;Brive-la-Gaillarde
+24082;CARSAC-AILLAC;24;37.8;Brive-la-Gaillarde;7.5;Sarlat-la-Canéda
+17102;CHERMIGNAC;17;6.0;Saintes;6.0;Saintes
+17336;SAINT-GEORGES-DES-COTEAUX;17;5.1;Saintes;5.1;Saintes
+17323;SAINT-DENIS-D'OLÉRON;17;22.4;La Rochelle;11.3;Saint-Pierre-d'Oléron
+17073;BUSSAC-SUR-CHARENTE;17;6.0;Saintes;6.0;Saintes
+23189;SAINT-DIZIER-MASBARAUD;23;39.7;Limoges;20.8;Guéret
+24035;PAYS DE BELVÈS;24;41.9;Bergerac;23.5;Sarlat-la-Canéda
+24515;SALAGNAC;24;30.9;Brive-la-Gaillarde;23.3;Saint-Yrieix-la-Perche
+17121;LA COUARDE-SUR-MER;17;20.6;La Rochelle;20.6;La Rochelle
+24516;SALIGNAC-EYVIGUES;24;25.4;Brive-la-Gaillarde;13.1;Sarlat-la-Canéda
+17021;ARVERT;17;36.9;Saintes;12.3;Vaux-sur-Mer
+17192;JARNAC-CHAMPAGNE;17;28.2;Saintes;12.4;Jonzac
+23095;LE GRAND-BOURG;23;46.2;Limoges;16.6;Guéret
+24498;SAINT-SAUD-LACOUSSIÈRE;24;39.5;Périgueux;28.4;Saint-Yrieix-la-Perche
+24536;SINGLEYRAC;24;13.3;Bergerac;13.3;Bergerac
+17164;FONTCOUVERTE;17;5.5;Saintes;5.5;Saintes
+17318;SAINT-CLÉMENT-DES-BALEINES;17;29.2;La Rochelle;29.2;La Rochelle
+24172;LES EYZIES;24;37.4;Périgueux;15.2;Sarlat-la-Canéda
+17222;MARSILLY;17;8.2;La Rochelle;8.2;La Rochelle
+24340;PRIGONRIEUX;24;6.3;Bergerac;6.3;Bergerac
+17339;SAINT-GERMAIN-DE-LUSIGNAN;17;34.7;Saintes;2.8;Jonzac
+24587;VITRAC;24;41.0;Brive-la-Gaillarde;6.7;Sarlat-la-Canéda
+24145;CREYSSE;24;5.0;Bergerac;5.0;Bergerac
+17053;BORDS;17;20.0;Saintes;15.5;Rochefort
+17146;ÉCHILLAIS;17;29.6;Saintes;4.7;Rochefort
+17104;CHEVANCEAUX;17;42.8;Libourne;20.4;Barbezieux-Saint-Hilaire
+17414;SAINT-XANDRE;17;8.6;La Rochelle;8.6;La Rochelle
+24243;LISLE;24;14.9;Périgueux;14.9;Périgueux
+24194;GARDONNE;24;12.6;Bergerac;12.6;Bergerac
+17120;CORME-ROYAL;17;12.6;Saintes;12.6;Saintes
+23002;AJAIN;23;48.9;Montluçon;11.1;Guéret
+23031;BOUSSAC;23;29.4;Montluçon;29.4;Montluçon
+23192;FURSAC;23;38.4;Limoges;27.6;Guéret
+24137;COULAURES;24;23.9;Périgueux;23.9;Périgueux
+24392;SAINT-CRÉPIN-ET-CARLUCET;24;28.3;Brive-la-Gaillarde;8.4;Sarlat-la-Canéda
+17091;CHARRON;17;16.3;La Rochelle;16.3;La Rochelle
+17349;SAINT-JEAN-DE-LIVERSAY;17;26.1;La Rochelle;20.7;Fontenay-le-Comte
+24179;LA FEUILLADE;24;10.1;Brive-la-Gaillarde;10.1;Brive-la-Gaillarde
+24534;SIGOULÈS-ET-FLAUGEAC;24;12.8;Bergerac;12.8;Bergerac
+17354;SAINT-LÉGER;17;15.2;Saintes;15.2;Saintes
+24544;TAMNIÈS;24;34.5;Brive-la-Gaillarde;9.8;Sarlat-la-Canéda
+24564;VANXAINS;24;33.0;Périgueux;33.0;Périgueux
+23193;SAINTE-FEYRE;23;56.9;Montluçon;3.3;Guéret
+24568;VÉLINES;24;28.1;Libourne;28.1;Libourne
+17038;BEDENAC;17;30.8;Libourne;27.7;Blaye
+17127;COURÇON;17;26.7;Niort;22.4;Fontenay-le-Comte
+17155;ÉTAULES;17;35.2;Saintes;9.1;Vaux-sur-Mer
+17175;GERMIGNAC;17;31.3;Saintes;12.4;Châteaubernard
+17211;LOULAY;17;31.8;Niort;11.1;Saint-Jean-d'Angély
+17344;SAINT-HILAIRE-DE-VILLEFRANCHE;17;15.4;Saintes;9.6;Saint-Jean-d'Angély
+17376;SAINT-OUEN-D'AUNIS;17;13.4;La Rochelle;13.4;La Rochelle
+17453;TRIZAY;17;25.1;Saintes;8.6;Rochefort
+24329;LE PIZOU;24;27.7;Libourne;27.7;Libourne
+24296;MOULEYDIER;24;10.3;Bergerac;10.3;Bergerac
+17420;SALLES-SUR-MER;17;11.5;La Rochelle;11.5;La Rochelle
+24096;CHAMPAGNAC-DE-BELAIR;24;22.9;Périgueux;22.9;Périgueux
+24142;COUX ET BIGAROQUE-MOUZENS;24;38.9;Bergerac;18.8;Sarlat-la-Canéda
+24260;MAUZAC-ET-GRAND-CASTANG;24;23.4;Bergerac;23.4;Bergerac
+24460;SAINT-MÉARD-DE-DRÔNE;24;24.4;Périgueux;24.4;Périgueux
+24573;VERTEILLAC;24;31.5;Périgueux;31.5;Périgueux
+17216;LUSSANT;17;26.0;Saintes;11.6;Rochefort
+23133;MONTBOUCHER;23;35.0;Limoges;28.0;Guéret
+17447;LE THOU;17;20.1;La Rochelle;16.2;Rochefort
+24586;VILLETOUREIX;24;28.8;Périgueux;28.8;Périgueux
+17044;BERNEUIL;17;10.3;Saintes;10.3;Saintes
+24398;SAINT-ESTÈPHE;24;40.0;Angoulême;37.2;Saint-Junien
+24135;CORNILLE;24;8.0;Périgueux;8.0;Périgueux
+23116;MAINSAT;23;36.5;Montluçon;20.5;Moutier-Rozeille
+17230;MESCHERS-SUR-GIRONDE;17;30.1;Saintes;4.3;Saint-Georges-de-Didonne
+17008;ANDILLY;17;16.6;La Rochelle;16.6;La Rochelle
+17074;BUSSAC-FORÊT;17;33.9;Libourne;23.3;Blaye
+24319;PAUSSAC-ET-SAINT-VIVIEN;24;21.6;Périgueux;21.6;Périgueux
+17194;LA JARRIE;17;13.3;La Rochelle;13.3;La Rochelle
+17328;SAINT-FORT-SUR-GIRONDE;17;32.2;Saintes;23.5;Jonzac
+24461;SAINT-MÉARD-DE-GURÇON;24;25.2;Bergerac;25.2;Bergerac
+17338;SAINT-GEORGES-DU-BOIS;17;28.9;Niort;28.5;Saint-Jean-d'Angély
+24259;EYRAUD-CREMPSE-MAURENS;24;9.4;Bergerac;9.4;Bergerac
+24571;VERGT;24;16.8;Périgueux;16.8;Périgueux
+17082;CHAMPAGNAC;17;40.8;Saintes;4.2;Jonzac
+17111;CLION;17;32.0;Saintes;7.3;Jonzac
+17439;TAUGON;17;28.3;Niort;15.7;Fontenay-le-Comte
+23036;BUSSIÈRE-DUNOISE;23;59.6;Limoges;13.4;Guéret
+23177;SAINT-AGNANT-DE-VERSILLAT;23;51.4;Limoges;31.0;Guéret
+24212;ISSIGEAC;24;16.9;Bergerac;16.9;Bergerac
+17357;SAINT-MAIGRIN;17;41.9;Angoulême;11.7;Barbezieux-Saint-Hilaire
+24210;HAUTEFORT;24;32.8;Brive-la-Gaillarde;30.0;Saint-Yrieix-la-Perche
+17247;MORNAC-SUR-SEUDRE;17;29.3;Saintes;7.4;Vaux-sur-Mer
+17248;MORTAGNE-SUR-GIRONDE;17;29.4;Saintes;19.7;Saint-Georges-de-Didonne
+23124;MARSAC;23;37.6;Limoges;23.2;Guéret
+24325;PECHS-DE-L'ESPÉRANCE;24;28.8;Brive-la-Gaillarde;15.2;Sarlat-la-Canéda
+24362;VAL DE LOUYRE ET CAUDEAU;24;25.8;Périgueux;25.8;Périgueux
+24538;SIORAC-EN-PÉRIGORD;24;39.3;Bergerac;20.0;Sarlat-la-Canéda
+17457;LA DEVISE;17;34.3;Saintes;19.8;Saint-Jean-d'Angély
+17076;CELLES;17;25.1;Saintes;8.7;Châteaubernard
+24577;VÉZAC;24;43.3;Brive-la-Gaillarde;6.9;Sarlat-la-Canéda
+17265;NIEULLE-SUR-SEUDRE;17;29.6;Saintes;12.5;Vaux-sur-Mer
+17285;PORT-D'ENVAUX;17;8.6;Saintes;8.6;Saintes
+24010;ANNESSE-ET-BEAULIEU;24;9.1;Périgueux;9.1;Périgueux
+24388;SAINT-CHAMASSY;24;34.4;Bergerac;22.8;Sarlat-la-Canéda
+24581;VILLAMBLARD;24;20.0;Bergerac;20.0;Bergerac
+17065;BREUIL-MAGNÉ;17;24.2;La Rochelle;6.3;Rochefort
+17079;CHAILLEVETTE;17;32.7;Saintes;9.4;Vaux-sur-Mer
+17204;LÉOVILLE;17;47.4;Saintes;10.2;Jonzac
+23167;SANNAT;23;28.1;Montluçon;28.1;Montluçon
+24091;CÉNAC-ET-SAINT-JULIEN;24;46.8;Brive-la-Gaillarde;12.4;Sarlat-la-Canéda
+24143;COUZE-ET-SAINT-FRONT;24;18.7;Bergerac;18.7;Bergerac
+24331;POMPORT;24;8.8;Bergerac;8.8;Bergerac
+17394;SAINT-SATURNIN-DU-BOIS;17;26.1;Niort;24.4;Saint-Jean-d'Angély
+23048;CHAMPAGNAT;23;43.1;Montluçon;13.2;Moutier-Rozeille
+23143;NOTH;23;50.3;Limoges;24.0;Guéret
+24020;LA BACHELLERIE;24;28.1;Brive-la-Gaillarde;26.4;Sarlat-la-Canéda
+24214;JAVERLHAC-ET-LA-CHAPELLE-SAINT-ROBERT;24;32.7;Angoulême;35.3;Saint-Michel
+24436;SAINT-LAURENT-DES-HOMMES;24;28.0;Bergerac;28.0;Bergerac
+24585;VILLEFRANCHE-DU-PÉRIGORD;24;54.9;Bergerac;24.2;Gourdon
+17046;BIGNAY;17;20.3;Saintes;6.6;Saint-Jean-d'Angély
+17108;CLAM;17;31.9;Saintes;5.8;Jonzac
+17310;SAINT-ANDRÉ-DE-LIDON;17;19.7;Saintes;17.5;Saint-Georges-de-Didonne
+17312;SAINT-BONNET-SUR-GIRONDE;17;44.6;Saintes;20.5;Jonzac
+17459;VARAIZE;17;26.4;Saintes;7.7;Saint-Jean-d'Angély
+24189;FOUGUEYROLLES;24;23.6;Bergerac;23.6;Bergerac
+24224;LAMONZIE-MONTASTRUC;24;9.6;Bergerac;9.6;Bergerac
+24409;SAINT-FRONT-DE-PRADOUX;24;24.9;Bergerac;24.9;Bergerac
+23101;JOUILLAT;23;51.9;Montluçon;12.9;Guéret
+24350;RAZAC-SUR-L'ISLE;24;8.1;Périgueux;8.1;Périgueux
+17485;LE GRAND-VILLAGE-PLAGE;17;33.6;La Rochelle;9.8;Saint-Pierre-d'Oléron
+23062;CHÉNIERS;23;51.3;Châteauroux;21.2;Guéret
+24276;MONESTIER;24;16.0;Bergerac;16.0;Bergerac
+17273;PÉRIGNAC;17;18.8;Saintes;11.8;Châteaubernard
+17304;ROUFFIAC;17;13.8;Saintes;13.8;Saintes
+23022;BÉTÊTE;23;41.1;Montluçon;26.9;Guéret
+23239;SAINT-SÉBASTIEN;23;47.3;Châteauroux;36.7;Guéret
+24437;SAINT-LAURENT-DES-VIGNES;24;4.7;Bergerac;4.7;Bergerac
+17100;CHÉRAC;17;15.9;Saintes;11.2;Châteaubernard
+24068;LE BUISSON-DE-CADOUIN;24;32.2;Bergerac;26.4;Sarlat-la-Canéda
+17153;ESNANDES;17;10.8;La Rochelle;10.8;La Rochelle
+24055;BOURDEILLES;24;17.2;Périgueux;17.2;Périgueux
+17052;BOISREDON;17;47.9;Saintes;16.6;Jonzac
+17077;CERCOUX;17;23.8;Libourne;23.8;Libourne
+17466;VÉRINES;17;16.1;La Rochelle;16.1;La Rochelle
+17296;RÉTAUD;17;10.0;Saintes;10.0;Saintes
+17486;LA BRÉE-LES-BAINS;17;21.8;La Rochelle;8.4;Saint-Pierre-d'Oléron
+24207;GROLÉJAC;24;41.1;Brive-la-Gaillarde;10.6;Gourdon
+24449;SAINT-MARTIAL-D'ARTENSET;24;26.8;Bergerac;26.8;Bergerac
+17075;CABARIOT;17;25.9;Saintes;9.5;Rochefort
+17179;LES GONDS;17;5.1;Saintes;5.1;Saintes
+17262;NIEUL-LÈS-SAINTES;17;7.6;Saintes;7.6;Saintes
+17303;LA RONDE;17;24.9;Niort;17.4;Fontenay-le-Comte
+17443;THAIRÉ;17;16.2;La Rochelle;15.1;Rochefort
+23100;JARNAGES;23;43.6;Montluçon;16.5;Guéret
+23208;SAINT-LÉGER-LE-GUÉRÉTOIS;23;54.9;Limoges;4.3;Guéret
+24104;CHANTÉRAC;24;21.5;Périgueux;21.5;Périgueux
+24115;CHÂTEAU-L'ÉVÊQUE;24;7.5;Périgueux;7.5;Périgueux
+24229;LE LARDIN-SAINT-LAZARE;24;22.6;Brive-la-Gaillarde;22.6;Brive-la-Gaillarde
+24274;MONBAZILLAC;24;6.7;Bergerac;6.7;Bergerac
+24479;SAINT-PARDOUX-LA-RIVIÈRE;24;34.6;Périgueux;34.6;Périgueux
+24491;SAINT-RABIER;24;29.6;Brive-la-Gaillarde;29.6;Brive-la-Gaillarde
+17154;LES ESSARDS;17;11.1;Saintes;11.1;Saintes
+23174;SOUMANS;23;21.3;Montluçon;21.3;Montluçon
+23195;SAINT-FIEL;23;56.4;Montluçon;5.9;Guéret
+17004;ÎLE-D'AIX;17;16.5;La Rochelle;13.0;Saint-Pierre-d'Oléron
+17107;CIRÉ-D'AUNIS;17;23.4;La Rochelle;11.0;Rochefort
+17220;MARIGNAC;17;28.3;Saintes;9.3;Jonzac
+17253;MURON;17;29.3;La Rochelle;11.2;Rochefort
+17289;PRÉGUILLAC;17;8.4;Saintes;8.4;Saintes
+17330;SAINTE-GEMME;17;19.4;Saintes;18.4;Royan
+17425;SEMUSSAC;17;26.2;Saintes;5.1;Saint-Georges-de-Didonne
+23015;AZERABLES;23;52.8;Châteauroux;37.1;Guéret
+23106;LÉPAUD;23;20.7;Montluçon;20.7;Montluçon
+24139;COURSAC;24;9.0;Périgueux;9.0;Périgueux
+24205;GRIGNOLS;24;18.0;Périgueux;18.0;Périgueux
+24241;LIMEYRAT;24;21.3;Périgueux;21.3;Périgueux
+24328;PIÉGUT-PLUVIERS;24;43.1;Angoulême;33.5;Saint-Junien
+24443;SAINT-LÉON-SUR-VÉZÈRE;24;35.1;Périgueux;16.6;Sarlat-la-Canéda
+17036;BEAUGEAY;17;31.4;Saintes;8.6;Rochefort
+17181;GRANDJEAN;17;15.1;Saintes;9.9;Saint-Jean-d'Angély
+17463;VERGEROUX;17;25.5;La Rochelle;3.5;Rochefort
+24154;DOUCHAPT;24;21.2;Périgueux;21.2;Périgueux
+24221;RUDEAU-LADOSSE;24;34.8;Angoulême;35.8;Périgueux
+17037;BEAUVAIS-SUR-MATHA;17;37.3;Angoulême;26.9;Châteaubernard
+17099;CHEPNIERS;17;38.4;Libourne;22.4;Jonzac
+17119;CORME-ÉCLUSE;17;20.8;Saintes;9.5;Saint-Georges-de-Didonne
+17406;SAINT-SORNIN;17;25.6;Saintes;15.2;Vaux-sur-Mer
+17444;THÉNAC;17;7.4;Saintes;7.4;Saintes
+23020;BELLEGARDE-EN-MARCHE;23;46.5;Montluçon;10.1;Moutier-Rozeille
+23089;GENOUILLAC;23;46.9;Montluçon;22.5;Guéret
+24108;LA CHAPELLE-GONAGUET;24;8.3;Périgueux;8.3;Périgueux
+24147;CUBJAC-AUVÉZÈRE-VAL D'ANS;24;20.2;Périgueux;20.2;Périgueux
+24227;LANOUAILLE;24;39.0;Périgueux;17.2;Saint-Yrieix-la-Perche
+24255;MARQUAY;24;38.1;Brive-la-Gaillarde;7.8;Sarlat-la-Canéda
+24324;PEYRIGNAC;24;25.6;Brive-la-Gaillarde;25.6;Brive-la-Gaillarde
+24412;SAINT-GENIÈS;24;27.3;Brive-la-Gaillarde;11.1;Sarlat-la-Canéda
+24521;SARLIAC-SUR-L'ISLE;24;13.4;Périgueux;13.4;Périgueux
+17056;BOUGNEAU;17;19.3;Saintes;16.7;Châteaubernard
+23206;SAINT-LAURENT;23;53.4;Montluçon;6.8;Guéret
+24032;BEAURONNE;24;29.0;Bergerac;29.0;Bergerac
+24076;CAMPAGNE;24;39.0;Périgueux;18.1;Sarlat-la-Canéda
+23004;ANZÊME;23;58.9;Montluçon;10.4;Guéret
+23056;CHÂTELUS-LE-MARCHEIX;23;33.7;Limoges;25.6;Guéret
+17295;RÉAUX SUR TRÈFLE;17;36.1;Saintes;5.3;Jonzac
+23112;LOURDOUEIX-SAINT-PIERRE;23;46.0;Châteauroux;26.5;Guéret
+24451;SAINT-MARTIAL-DE-VALETTE;24;36.0;Périgueux;36.0;Périgueux
+17346;SAINT-HIPPOLYTE;17;28.0;Saintes;5.8;Rochefort
+23073;DONTREIX;23;40.3;Montluçon;27.9;Moutier-Rozeille
+17050;BOIS;17;29.0;Saintes;15.3;Jonzac
+17252;LE MUNG;17;15.3;Saintes;15.3;Saintes
+24462;SAINT-MÉDARD-DE-MUSSIDAN;24;22.3;Bergerac;22.3;Bergerac
+17089;LA CHAPELLE-DES-POTS;17;9.2;Saintes;9.2;Saintes
+24225;LAMONZIE-SAINT-MARTIN;24;8.1;Bergerac;8.1;Bergerac
+17355;SAINTE-LHEURINE;17;33.3;Saintes;10.4;Jonzac
+23029;LE BOURG-D'HEM;23;56.9;Châteauroux;15.6;Guéret
+23047;CHAMBORAND;23;41.9;Limoges;22.9;Guéret
+23131;MÉRINCHAL;23;48.6;Montluçon;22.9;Moutier-Rozeille
+23151;PEYRAT-LA-NONIÈRE;23;39.4;Montluçon;18.6;Moutier-Rozeille
+24086;CASTELNAUD-LA-CHAPELLE;24;48.7;Brive-la-Gaillarde;12.2;Sarlat-la-Canéda
+17080;CHAMBON;17;26.1;La Rochelle;20.8;Rochefort
+17202;LANDES;17;28.3;Saintes;8.3;Saint-Jean-d'Angély
+17480;VIRSON;17;22.5;La Rochelle;22.5;La Rochelle
+23035;BUDELIÈRE;23;16.4;Montluçon;16.4;Montluçon
+23136;MORTROUX;23;48.1;Châteauroux;26.2;Guéret
+17342;SAINT-GERMAIN-DU-SEUDRE;17;25.7;Saintes;21.8;Jonzac
+17395;SAINT-SAUVANT;17;11.8;Saintes;11.8;Saintes
+23092;GLÉNIC;23;52.5;Montluçon;9.3;Guéret
+17041;BENON;17;29.3;Niort;28.5;Fontenay-le-Comte
+17059;BOURGNEUF;17;11.8;La Rochelle;11.8;La Rochelle
+17269;ORIGNOLLES;17;34.1;Libourne;28.8;Jonzac
+23077;FAUX-LA-MONTAGNE;23;54.6;Limoges;28.1;Moutier-Rozeille
+23149;PARSAC;23;39.4;Montluçon;20.6;Guéret
+24019;AZERAT;24;31.4;Périgueux;30.1;Sarlat-la-Canéda
+24487;SAINT-PIERRE-D'EYRAUD;24;13.1;Bergerac;13.1;Bergerac
+17307;SABLONCEAUX;17;19.5;Saintes;13.0;Royan
+17391;SAINT-ROGATIEN;17;8.9;La Rochelle;8.9;La Rochelle
+24016;AUGIGNAC;24;43.4;Périgueux;38.3;Saint-Junien
+24040;BEYNAC-ET-CAZENAC;24;44.2;Brive-la-Gaillarde;7.5;Sarlat-la-Canéda
+24357;ROUFFIGNAC-DE-SIGOULÈS;24;9.0;Bergerac;9.0;Bergerac
+24405;SAINT-FÉLIX-DE-VILLADEIX;24;17.3;Bergerac;17.3;Bergerac
+24499;SAINT-SAUVEUR;24;8.0;Bergerac;8.0;Bergerac
+24555;TOURTOIRAC;24;28.5;Périgueux;28.5;Périgueux
+17025;AUMAGNE;17;23.8;Saintes;11.1;Saint-Jean-d'Angély
+17110;CLÉRAC;17;28.5;Libourne;28.5;Libourne
+17143;LE DOUHET;17;9.0;Saintes;9.0;Saintes
+17185;LE GUA;17;24.8;Saintes;11.1;Royan
+17187;GUITINIÈRES;17;35.0;Saintes;6.6;Jonzac
+17293;PUYRAVAULT;17;27.9;La Rochelle;24.2;Rochefort
+17317;SAINT-CIERS-DU-TAILLON;17;34.6;Saintes;16.2;Jonzac
+17375;SAINT-NAZAIRE-SUR-CHARENTE;17;26.8;La Rochelle;4.4;Rochefort
+23141;NAILLAT;23;54.7;Limoges;20.0;Guéret
+24120;CHERVEIX-CUBAS;24;33.3;Périgueux;27.3;Saint-Yrieix-la-Perche
+24150;DAGLAN;24;51.2;Brive-la-Gaillarde;15.1;Gourdon
+24266;MENSIGNAC;24;12.3;Périgueux;12.3;Périgueux
+24295;MONTREM;24;12.2;Périgueux;12.2;Périgueux
+24419;SAINT-GERMAIN-ET-MONS;24;8.8;Bergerac;8.8;Bergerac
+24432;SAINT-JULIEN-DE-LAMPON;24;33.1;Brive-la-Gaillarde;14.1;Gourdon
+17167;LE FOUILLOUX;17;33.5;Libourne;30.3;Barbezieux-Saint-Hilaire
+17205;LOIRE-LES-MARAIS;17;26.8;La Rochelle;6.5;Rochefort
+17221;MARSAIS;17;25.8;Niort;21.2;Saint-Jean-d'Angély
+17359;SAINT-MARD;17;31.6;Niort;21.3;Saint-Jean-d'Angély
+17366;SAINT-MARTIN-DE-COUX;17;27.4;Libourne;27.4;Libourne
+17400;SAINT-SEVER-DE-SAINTONGE;17;11.4;Saintes;11.4;Saintes
+23134;LE MONTEIL-AU-VICOMTE;23;54.2;Limoges;19.7;Moutier-Rozeille
+23139;MOUTIER-MALCARD;23;50.5;Châteauroux;25.4;Guéret
+24001;ABJAT-SUR-BANDIAT;24;43.4;Périgueux;35.2;Saint-Yrieix-la-Perche
+24027;BAYAC;24;19.6;Bergerac;19.6;Bergerac
+24130;CONDAT-SUR-VÉZÈRE;24;23.2;Brive-la-Gaillarde;23.2;Brive-la-Gaillarde
+24257;MARSALÈS;24;36.3;Bergerac;32.7;Villeneuve-sur-Lot
+24355;LA ROQUE-GAGEAC;24;44.1;Brive-la-Gaillarde;8.9;Sarlat-la-Canéda
+24478;SAINT-PARDOUX-ET-VIELVIC;24;38.6;Bergerac;24.1;Sarlat-la-Canéda
+24510;SAINT-VINCENT-DE-COSSE;24;46.9;Brive-la-Gaillarde;10.2;Sarlat-la-Canéda
+23070;CROZANT;23;47.2;Châteauroux;31.6;Guéret
+24081;CARLUX;24;31.2;Brive-la-Gaillarde;12.2;Sarlat-la-Canéda
+24584;VILLEFRANCHE-DE-LONCHAT;24;23.6;Libourne;23.6;Libourne
+17097;LE CHAY;17;22.8;Saintes;7.3;Saint-Georges-de-Didonne
+24289;MONTCARET;24;24.4;Libourne;24.4;Libourne
+17043;BERNAY-SAINT-MARTIN;17;31.6;Niort;15.8;Saint-Jean-d'Angély
+17166;FORGES;17;22.6;La Rochelle;19.4;Rochefort
+17186;LE GUÉ-D'ALLERÉ;17;23.7;La Rochelle;23.7;La Rochelle
+17208;LONGÈVES;17;17.6;La Rochelle;17.6;La Rochelle
+17235;MIGRON;17;20.7;Saintes;16.2;Châteaubernard
+17266;LES NOUILLERS;17;21.4;Saintes;10.5;Saint-Jean-d'Angély
+17267;NUAILLÉ-D'AUNIS;17;20.8;La Rochelle;20.8;La Rochelle
+17314;SAINT-CÉSAIRE;17;12.3;Saintes;12.3;Saintes
+17431;SOULIGNONNE;17;11.9;Saintes;11.9;Saintes
+17462;VÉNÉRAND;17;9.3;Saintes;9.3;Saintes
+23064;CLUGNAT;23;37.5;Montluçon;24.5;Guéret
+23155;PONTARION;23;48.8;Limoges;18.5;Guéret
+23162;ROCHES;23;47.6;Montluçon;16.1;Guéret
+23168;SARDENT;23;51.8;Limoges;13.0;Guéret
+23246;SAINT-SULPICE-LES-CHAMPS;23;59.5;Montluçon;15.9;Moutier-Rozeille
+23257;VALLIÈRE;23;61.3;Limoges;12.5;Moutier-Rozeille
+24018;AURIAC-DU-PÉRIGORD;24;31.0;Brive-la-Gaillarde;24.5;Sarlat-la-Canéda
+24070;BUSSEROLLES;24;39.0;Angoulême;31.8;Saint-Junien
+24156;LA DOUZE;24;18.4;Périgueux;18.4;Périgueux
+24410;SAINT-FRONT-LA-RIVIÈRE;24;30.3;Périgueux;30.3;Périgueux
+24526;SAVIGNAC-LÉDRIER;24;36.6;Brive-la-Gaillarde;15.8;Saint-Yrieix-la-Perche
+17017;ARCHINGEAY;17;21.4;Saintes;15.2;Saint-Jean-d'Angély
+17022;ASNIÈRES-LA-GIRAUD;17;20.0;Saintes;5.6;Saint-Jean-d'Angély
+17105;CHIVES;17;39.6;Angoulême;26.7;Ruffec
+17139;DŒUIL-SUR-LE-MIGNON;17;23.7;Niort;20.1;Saint-Jean-d'Angély
+17206;LOIRÉ-SUR-NIE;17;36.8;Saintes;18.1;Saint-Jean-d'Angély
+17237;MOËZE;17;31.7;La Rochelle;8.7;Rochefort
+17263;NIEUL-LE-VIROUIL;17;37.6;Saintes;8.7;Jonzac
+17280;PLASSAY;17;11.1;Saintes;11.1;Saintes
+17348;SAINT-JEAN-D'ANGLE;17;27.1;Saintes;12.5;Rochefort
+17365;SAINT-MARTIN-D'ARY;17;34.0;Libourne;29.0;Barbezieux-Saint-Hilaire
+17418;SALIGNAC-SUR-CHARENTE;17;19.8;Saintes;7.8;Châteaubernard
+17460;VARZAY;17;8.8;Saintes;8.8;Saintes
+17465;LA VERGNE;17;26.1;Saintes;4.7;Saint-Jean-d'Angély
+17469;VILLARS-EN-PONS;17;15.5;Saintes;15.5;Saintes
+17482;VOUHÉ;17;29.1;La Rochelle;26.8;Rochefort
+24159;ÉCHOURGNAC;24;36.9;Bergerac;36.9;Bergerac
+24338;PRESSIGNAC-VICQ;24;19.5;Bergerac;19.5;Bergerac
+24418;SAINT-GERMAIN-DU-SALEMBRE;24;22.5;Périgueux;22.5;Périgueux
+24527;SAVIGNAC-LES-ÉGLISES;24;18.2;Périgueux;18.2;Périgueux
+17148;ÉCURAT;17;6.8;Saintes;6.8;Saintes
+24011;ANTONNE-ET-TRIGONANT;24;10.4;Périgueux;10.4;Périgueux
+24316;PARCOUL-CHENAUD;24;39.3;Libourne;34.8;Barbezieux-Saint-Hilaire
+23032;BOUSSAC-BOURG;23;30.1;Montluçon;30.1;Montluçon
+17396;SAINT-SAUVEUR-D'AUNIS;17;22.5;La Rochelle;22.5;La Rochelle
+17332;SAINT-GEORGES-ANTIGNAC;17;30.6;Saintes;7.1;Jonzac
+23254;TOULX-SAINTE-CROIX;23;30.2;Montluçon;30.2;Montluçon
+24216;LA JEMAYE-PONTEYRAUD;24;35.5;Périgueux;35.5;Périgueux
+23212;SAINT-MARC-À-LOUBAUD;23;57.5;Limoges;18.0;Moutier-Rozeille
+17147;ÉCOYEUX;17;12.8;Saintes;12.8;Saintes
+17403;SAINT-SIMON-DE-BORDES;17;39.9;Saintes;4.0;Jonzac
+17430;SOUBRAN;17;44.2;Saintes;12.1;Jonzac
+24251;MANZAC-SUR-VERN;24;15.2;Périgueux;15.2;Périgueux
+24509;SAINT-VINCENT-DE-CONNEZAC;24;25.0;Périgueux;25.0;Périgueux
+17039;BELLUIRE;17;24.5;Saintes;14.1;Jonzac
+17210;LORIGNAC;17;31.4;Saintes;19.4;Jonzac
+17436;TAILLEBOURG;17;11.5;Saintes;11.5;Saintes
+24560;URVAL;24;36.6;Bergerac;23.6;Sarlat-la-Canéda
+24582;VILLARS;24;25.9;Périgueux;25.9;Périgueux
+17083;CHAMPAGNE;17;23.0;Saintes;13.2;Rochefort
+17141;DOMPIERRE-SUR-CHARENTE;17;12.3;Saintes;12.3;Saintes
+17203;LANDRAIS;17;26.5;La Rochelle;16.6;Rochefort
+17311;SAINT-AUGUSTIN;17;36.2;Saintes;5.8;Vaux-sur-Mer
+17389;SAINTE-RADEGONDE;17;21.1;Saintes;12.9;Rochefort
+23217;SAINT-MARTIN-SAINTE-CATHERINE;23;26.0;Limoges;26.0;Limoges
+23219;SAINT-MAURICE-LA-SOUTERRAINE;23;41.8;Limoges;34.8;Guéret
+23248;SAINT-VICTOR-EN-MARCHE;23;51.5;Limoges;7.4;Guéret
+24014;AUBAS;24;26.2;Brive-la-Gaillarde;20.1;Sarlat-la-Canéda
+24075;CAMPAGNAC-LÈS-QUERCY;24;56.7;Brive-la-Gaillarde;16.5;Gourdon
+24090;CELLES;24;25.8;Périgueux;25.8;Périgueux
+24240;LIMEUIL;24;32.7;Bergerac;24.5;Sarlat-la-Canéda
+24364;COLY-SAINT-AMAND;24;23.2;Brive-la-Gaillarde;18.3;Sarlat-la-Canéda
+17011;ANNEPONT;17;11.8;Saintes;11.8;Saintes
+17013;ANTEZANT-LA-CHAPELLE;17;30.8;Saintes;6.3;Saint-Jean-d'Angély
+17078;CHADENAC;17;26.8;Saintes;11.5;Jonzac
+17134;CRAZANNES;17;12.7;Saintes;12.7;Saintes
+23084;LA FORÊT-DU-TEMPLE;23;44.9;Châteauroux;29.4;Guéret
+23262;VIGEVILLE;23;45.5;Montluçon;15.6;Guéret
+24153;LA DORNAC;24;15.9;Brive-la-Gaillarde;15.9;Brive-la-Gaillarde
+24155;DOUVILLE;24;18.4;Bergerac;18.4;Bergerac
+24237;LEMBRAS;24;5.1;Bergerac;5.1;Bergerac
+24264;MÉNESPLET;24;28.4;Libourne;28.4;Libourne
+24308;NÉGRONDES;24;21.0;Périgueux;21.0;Périgueux
+24468;SAINT-MICHEL-DE-VILLADEIX;24;22.3;Périgueux;22.3;Périgueux
+24531;SERGEAC;24;35.7;Brive-la-Gaillarde;13.2;Sarlat-la-Canéda
+24490;SAINT PRIVAT EN PÉRIGORD;24;39.4;Périgueux;39.4;Périgueux
+24395;SAINT-CYBRANET;24;49.3;Brive-la-Gaillarde;13.5;Sarlat-la-Canéda
+17045;BEURLAY;17;20.3;Saintes;13.2;Rochefort
+17113;LA CLOTTE;17;23.5;Libourne;23.5;Libourne
+17128;COURCOURY;17;8.0;Saintes;8.0;Saintes
+17163;FONTAINES-D'OZILLAC;17;45.4;Saintes;7.8;Jonzac
+17174;GENOUILLÉ;17;32.4;Saintes;16.9;Rochefort
+17232;MEURSAC;17;16.7;Saintes;13.6;Saint-Georges-de-Didonne
+17315;SAINT-CHRISTOPHE;17;17.6;La Rochelle;17.6;La Rochelle
+17393;SAINT-ROMAIN-DE-BENET;17;17.1;Saintes;13.7;Saint-Georges-de-Didonne
+17451;LES TOUCHES-DE-PÉRIGNY;17;34.9;Saintes;20.2;Saint-Jean-d'Angély
+17455;LA VALLÉE;17;22.6;Saintes;11.3;Rochefort
+17474;VILLENEUVE-LA-COMTESSE;17;26.0;Niort;16.9;Saint-Jean-d'Angély
+23105;LAVAVEIX-LES-MINES;23;49.2;Montluçon;19.2;Moutier-Rozeille
+23113;LUPERSAT;23;43.2;Montluçon;14.8;Moutier-Rozeille
+23137;MOURIOUX-VIEILLEVILLE;23;39.1;Limoges;20.2;Guéret
+23230;SAINT-PIERRE-CHÉRIGNAT;23;30.5;Limoges;29.9;Guéret
+23244;SAINT-SULPICE-LE-DUNOIS;23;56.1;Châteauroux;18.8;Guéret
+24030;BEAUREGARD-DE-TERRASSON;24;22.9;Brive-la-Gaillarde;22.9;Brive-la-Gaillarde
+24100;CHAMPNIERS-ET-REILHAC;24;44.9;Angoulême;28.8;Saint-Junien
+24106;LA CHAPELLE-AUBAREIL;24;29.9;Brive-la-Gaillarde;12.5;Sarlat-la-Canéda
+24160;ÉGLISE-NEUVE-DE-VERGT;24;11.7;Périgueux;11.7;Périgueux
+24196;GÉNIS;24;34.9;Brive-la-Gaillarde;21.8;Saint-Yrieix-la-Perche
+24197;GINESTET;24;6.7;Bergerac;6.7;Bergerac
+24220;LACROPTE;24;18.7;Périgueux;18.7;Périgueux
+24226;LAMOTHE-MONTRAVEL;24;20.9;Libourne;20.9;Libourne
+24228;LANQUAIS;24;15.1;Bergerac;15.1;Bergerac
+24271;MILHAC-DE-NONTRON;24;31.7;Périgueux;31.7;Périgueux
+24280;MONPAZIER;24;37.5;Bergerac;30.9;Villeneuve-sur-Lot
+24320;PAYZAC;24;38.6;Brive-la-Gaillarde;11.5;Saint-Yrieix-la-Perche
+24425;SAINT-JEAN-DE-CÔLE;24;26.4;Périgueux;26.4;Périgueux
+24428;SAINT-JORY-DE-CHALAIS;24;36.0;Périgueux;24.2;Saint-Yrieix-la-Perche
+24471;SAINTE-NATHALÈNE;24;31.7;Brive-la-Gaillarde;6.1;Sarlat-la-Canéda
+24486;SAINT-PIERRE-DE-FRUGIE;24;35.5;Limoges;16.6;Saint-Yrieix-la-Perche
+24529;SEGONZAC;24;21.2;Périgueux;21.2;Périgueux
+17007;ANAIS;17;21.0;La Rochelle;21.0;La Rochelle
+17063;BREUIL-LA-RÉORTE;17;34.5;Niort;19.0;Saint-Jean-d'Angély
+17129;COURPIGNAC;17;48.6;Lormont;15.4;Jonzac
+17150;LES ÉGLISES-D'ARGENTEUIL;17;31.4;Saintes;8.4;Saint-Jean-d'Angély
+17183;GRÉZAC;17;21.2;Saintes;11.2;Saint-Georges-de-Didonne
+17209;LONZAC;17;25.8;Saintes;10.9;Châteaubernard
+17233;MEUX;17;40.2;Saintes;5.5;Jonzac
+17245;MONTROY;17;12.1;La Rochelle;12.1;La Rochelle
+17246;MORAGNE;17;28.5;Saintes;14.0;Rochefort
+17250;MOSNAC;17;27.9;Saintes;11.2;Jonzac
+17270;OZILLAC;17;41.8;Saintes;4.3;Jonzac
+17278;PISANY;17;12.1;Saintes;12.1;Saintes
+17279;PLASSAC;17;32.8;Saintes;12.0;Jonzac
+17321;SAINT-CRÉPIN;17;29.1;Saintes;17.9;Saint-Jean-d'Angély
+17381;SAINT-PARDOULT;17;32.8;Saintes;8.5;Saint-Jean-d'Angély
+17408;SAINT-SULPICE-D'ARNOULT;17;16.1;Saintes;16.1;Saintes
+23086;FRANSÈCHES;23;55.4;Montluçon;17.3;Moutier-Rozeille
+23197;SAINT-GEORGES-LA-POUGE;23;57.5;Limoges;19.6;Guéret
+24015;AUDRIX;24;36.6;Bergerac;20.5;Sarlat-la-Canéda
+24071;BUSSIÈRE-BADIL;24;35.3;Angoulême;36.3;Saint-Junien
+24119;CHERVAL;24;33.4;Périgueux;33.4;Périgueux
+24134;CORGNAC-SUR-L'ISLE;24;27.2;Périgueux;26.3;Saint-Yrieix-la-Perche
+24157;DOUZILLAC;24;26.3;Périgueux;26.3;Périgueux
+24182;LE FLEIX;24;18.0;Bergerac;18.0;Bergerac
+24188;FOSSEMAGNE;24;23.4;Périgueux;23.4;Périgueux
+24200;GRAND-BRASSAC;24;21.3;Périgueux;21.3;Périgueux
+24323;PETIT-BERSAC;24;38.8;Périgueux;37.9;Barbezieux-Saint-Hilaire
+24341;PROISSANS;24;32.0;Brive-la-Gaillarde;4.8;Sarlat-la-Canéda
+24351;RIBAGNAC;24;10.8;Bergerac;10.8;Bergerac
+24365;SAINT-AMAND-DE-VERGT;24;22.2;Périgueux;22.2;Périgueux
+24366;SAINT-ANDRÉ-D'ALLAS;24;40.6;Brive-la-Gaillarde;4.8;Sarlat-la-Canéda
+24417;SAINT-GERMAIN-DES-PRÉS;24;28.4;Périgueux;25.4;Saint-Yrieix-la-Perche
+24454;SAINT-MARTIN-DE-GURSON;24;28.1;Libourne;28.1;Libourne
+24484;SAINT-PIERRE-DE-CHIGNAC;24;15.1;Périgueux;15.1;Périgueux
+24512;SAINT-VINCENT-LE-PALUEL;24;34.7;Brive-la-Gaillarde;5.7;Sarlat-la-Canéda
+24543;SOURZAC;24;22.4;Bergerac;22.4;Bergerac
+24574;VEYRIGNAC;24;38.7;Brive-la-Gaillarde;10.6;Gourdon
+17483;YVES;17;17.4;La Rochelle;11.7;Rochefort
+17112;LA CLISSE;17;8.3;Saintes;8.3;Saintes
+17405;SAINT-SORLIN-DE-CONAC;17;43.1;Saintes;20.5;Lesparre-Médoc
+24473;SAINTE-ORSE;24;28.6;Périgueux;28.6;Périgueux
+17018;ARDILLIÈRES;17;25.2;La Rochelle;13.5;Rochefort
+23052;LA CHAPELLE-TAILLEFERT;23;53.7;Limoges;6.0;Guéret
+24168;PLAISANCE;24;18.2;Bergerac;18.2;Bergerac
+24184;FLORIMONT-GAUMIER;24;53.2;Brive-la-Gaillarde;11.3;Gourdon
+17070;BRIZAMBOURG;17;15.2;Saintes;15.2;Saintes
+17275;PESSINES;17;5.2;Saintes;5.2;Saintes
+17305;ROUFFIGNAC;17;47.6;Saintes;12.0;Jonzac
+23049;CHAMPSANGLARD;23;55.5;Montluçon;13.1;Guéret
+23235;SAINT-PRIEST-LA-FEUILLE;23;44.3;Limoges;26.1;Guéret
+24548;TEYJAT;24;34.3;Angoulême;37.0;Saint-Michel
+17454;TUGÉRAS-SAINT-MAURICE;17;46.9;Saintes;9.8;Jonzac
+17468;VIBRAC;17;49.3;Libourne;12.1;Jonzac
+23211;SAINT-MARC-À-FRONGIER;23;60.2;Montluçon;6.8;Moutier-Rozeille
+24057;BOURG-DES-MAISONS;24;26.9;Périgueux;26.9;Périgueux
+17098;CHENAC-SAINT-SEURIN-D'UZET;17;28.8;Saintes;16.4;Saint-Georges-de-Didonne
+17151;L'ÉGUILLE;17;26.2;Saintes;8.2;Royan
+17152;ÉPARGNES;17;24.7;Saintes;15.8;Saint-Georges-de-Didonne
+17316;SAINT-CIERS-CHAMPAGNE;17;41.5;Angoulême;9.7;Jonzac
+17364;SAINT-MARTIAL-SUR-NÉ;17;28.2;Saintes;11.2;Châteaubernard
+24050;BORRÈZE;24;21.3;Brive-la-Gaillarde;16.9;Sarlat-la-Canéda
+24140;COURS-DE-PILE;24;6.1;Bergerac;6.1;Bergerac
+24286;MONTAGRIER;24;19.6;Périgueux;19.6;Périgueux
+24374;SAINT-AUBIN-DE-LANQUAIS;24;11.1;Bergerac;11.1;Bergerac
+24429;SAINT-JORY-LAS-BLOUX;24;25.0;Périgueux;25.0;Périgueux
+24522;SARRAZAC;24;37.3;Périgueux;16.2;Saint-Yrieix-la-Perche
+17027;AVY;17;23.9;Saintes;13.7;Jonzac
+17173;LA GENÉTOUZE;17;37.0;Libourne;29.7;Barbezieux-Saint-Hilaire
+17258;NEUILLAC;17;31.8;Saintes;8.2;Jonzac
+17298;RIOUX;17;12.5;Saintes;12.5;Saintes
+17313;SAINT-BRIS-DES-BOIS;17;14.0;Saintes;14.0;Saintes
+17341;SAINT-GERMAIN-DE-VIBRAC;17;43.6;Saintes;8.1;Jonzac
+17362;SAINT-MARTIAL-DE-MIRAMBEAU;17;40.7;Saintes;15.0;Jonzac
+17423;SEMILLAC;17;38.3;Saintes;13.8;Jonzac
+23041;LA CELLETTE;23;46.2;Montluçon;28.6;Guéret
+23091;GIOUX;23;67.4;Limoges;14.4;Moutier-Rozeille
+23181;SAINT-AMAND-JARTOUDEIX;23;33.2;Limoges;31.2;Guéret
+23213;SAINT-MARIEN;23;30.9;Montluçon;30.9;Montluçon
+24186;FONROQUE;24;17.7;Bergerac;17.7;Bergerac
+24242;LIORAC-SUR-LOUYRE;24;13.1;Bergerac;13.1;Bergerac
+24489;SAINT-PRIEST-LES-FOUGÈRES;24;38.9;Limoges;14.1;Saint-Yrieix-la-Perche
+23087;FRESSELINES;23;47.2;Châteauroux;27.4;Guéret
+23017;BASVILLE;23;55.1;Clermont-Ferrand;17.9;Moutier-Rozeille
+24211;ISSAC;24;18.1;Bergerac;18.1;Bergerac
+24463;SAINT-MÉDARD-D'EXCIDEUIL;24;34.2;Périgueux;21.7;Saint-Yrieix-la-Perche
+17009;ANGLIERS;17;18.2;La Rochelle;18.2;La Rochelle
+17057;BOUHET;17;24.5;La Rochelle;24.5;La Rochelle
+17060;BOUTENAC-TOUVENT;17;28.4;Saintes;20.7;Saint-Georges-de-Didonne
+17133;CRAVANS;17;17.1;Saintes;17.1;Saintes
+17158;FERRIÈRES;17;25.8;La Rochelle;25.6;Fontenay-le-Comte
+17257;NÉRÉ;17;40.8;Saintes;21.9;Saint-Jean-d'Angély
+17302;ROMEGOUX;17;17.8;Saintes;16.0;Rochefort
+17327;SAINT-FÉLIX;17;28.2;Niort;17.9;Saint-Jean-d'Angély
+17412;SAINT-VAIZE;17;8.6;Saintes;8.6;Saintes
+17446;THORS;17;27.3;Saintes;17.0;Châteaubernard
+23099;JANAILLAT;23;46.0;Limoges;14.7;Guéret
+23130;MÉASNES;23;42.6;Châteauroux;29.9;Guéret
+24054;BOUNIAGUES;24;11.4;Bergerac;11.4;Bergerac
+24158;DUSSAC;24;36.3;Périgueux;17.6;Saint-Yrieix-la-Perche
+24171;EYZERAC;24;26.4;Périgueux;26.4;Périgueux
+24213;JAURE;24;19.5;Périgueux;19.5;Périgueux
+24236;LÉGUILLAC-DE-L'AUCHE;24;12.3;Périgueux;12.3;Périgueux
+24268;MEYRALS;24;42.5;Périgueux;10.8;Sarlat-la-Canéda
+24269;MIALET;24;41.9;Limoges;24.3;Saint-Yrieix-la-Perche
+24273;MOLIÈRES;24;27.1;Bergerac;27.1;Bergerac
+24300;NABIRAT;24;45.8;Brive-la-Gaillarde;7.5;Gourdon
+24390;SAINT-CRÉPIN-D'AUBEROCHE;24;16.8;Périgueux;16.8;Périgueux
+24565;VARAIGNES;24;30.1;Angoulême;32.9;Saint-Michel
+17012;ANNEZAY;17;30.0;Saintes;15.4;Saint-Jean-d'Angély
+17020;ARTHENAC;17;36.7;Saintes;10.4;Jonzac
+17023;AUJAC;17;23.0;Saintes;14.7;Saint-Jean-d'Angély
+17029;BAGNIZEAU;17;31.1;Saintes;16.6;Saint-Jean-d'Angély
+17031;BALLANS;17;33.5;Saintes;16.6;Châteaubernard
+17033;LA BARDE;17;27.3;Libourne;27.3;Libourne
+17084;CHAMPAGNOLLES;17;25.8;Saintes;18.8;Jonzac
+17085;CHAMPDOLENT;17;21.5;Saintes;15.5;Rochefort
+17096;CHAUNAC;17;48.3;Saintes;10.8;Jonzac
+17101;CHERBONNIÈRES;17;34.7;Saintes;14.4;Saint-Jean-d'Angély
+17132;CRAM-CHABAN;17;23.3;Niort;23.3;Niort
+17135;CRESSÉ;17;39.0;Saintes;24.1;Saint-Jean-d'Angély
+17138;DAMPIERRE-SUR-BOUTONNE;17;29.0;Niort;17.7;Saint-Jean-d'Angély
+17180;GOURVILLETTE;17;36.9;Saintes;23.9;Saint-Jean-d'Angély
+17196;JAZENNES;17;17.9;Saintes;17.9;Saintes
+17234;MIGRÉ;17;28.2;Niort;15.7;Saint-Jean-d'Angély
+17239;MONS;17;25.2;Saintes;15.0;Châteaubernard
+17259;NEULLES;17;31.0;Saintes;7.5;Jonzac
+17261;NEUVICQ-LE-CHÂTEAU;17;30.2;Angoulême;19.6;Châteaubernard
+17268;RIVES-DE-BOUTONNE;17;33.6;Niort;13.1;Saint-Jean-d'Angély
+17271;PAILLÉ;17;33.6;Saintes;11.2;Saint-Jean-d'Angély
+17282;POMMIERS-MOULONS;17;46.8;Libourne;14.1;Jonzac
+17320;SAINT-COUTANT-LE-GRAND;17;25.3;Saintes;14.3;Rochefort
+17350;SAINT-JULIEN-DE-L'ESCAP;17;24.3;Saintes;3.4;Saint-Jean-d'Angély
+17367;SAINT-MARTIN-DE-JUILLERS;17;32.2;Saintes;13.7;Saint-Jean-d'Angély
+17386;SAINT-PIERRE-DU-PALAIS;17;28.0;Libourne;28.0;Libourne
+17413;SAINT-VIVIEN;17;13.6;La Rochelle;13.6;La Rochelle
+17428;SONNAC;17;30.0;Saintes;17.8;Châteaubernard
+17433;SOUSMOULINS;17;44.3;Libourne;16.9;Jonzac
+23006;ARRÈNES;23;34.5;Limoges;25.5;Guéret
+23065;COLONDANNES;23;55.9;Limoges;24.0;Guéret
+23083;FONTANIÈRES;23;26.6;Montluçon;26.6;Montluçon
+23104;LAVAUFRANCHE;23;25.8;Montluçon;25.8;Montluçon
+23114;LUSSAT;23;26.9;Montluçon;26.9;Montluçon
+23115;MAGNAT-L'ÉTRANGE;23;65.6;Montluçon;14.6;Moutier-Rozeille
+23127;MAUTES;23;47.8;Montluçon;14.6;Moutier-Rozeille
+23140;MOUTIER-ROZEILLE;23;56.3;Montluçon;0.0;Moutier-Rozeille
+23145;NOUHANT;23;17.2;Montluçon;17.2;Montluçon
+23154;PIONNAT;23;48.3;Montluçon;12.0;Guéret
+23182;SAINT-AVIT-DE-TARDES;23;52.1;Montluçon;7.9;Moutier-Rozeille
+23191;SAINT-ÉLOI;23;50.5;Limoges;10.1;Guéret
+23194;SAINTE-FEYRE-LA-MONTAGNE;23;56.9;Montluçon;3.6;Moutier-Rozeille
+23205;SAINT-JUNIEN-LA-BREGÈRE;23;38.6;Limoges;32.1;Guéret
+23242;SAINT-SILVAIN-MONTAIGUT;23;50.8;Limoges;8.8;Guéret
+23251;TARDES;23;29.2;Montluçon;27.7;Moutier-Rozeille
+24004;AJAT;24;25.2;Périgueux;25.2;Périgueux
+24005;ALLES-SUR-DORDOGNE;24;30.6;Bergerac;26.6;Sarlat-la-Canéda
+24006;ALLAS-LES-MINES;24;46.5;Bergerac;13.0;Sarlat-la-Canéda
+24009;ANLHIAC;24;35.2;Périgueux;23.5;Saint-Yrieix-la-Perche
+24021;BADEFOLS-D'ANS;24;26.5;Brive-la-Gaillarde;26.5;Brive-la-Gaillarde
+24022;BADEFOLS-SUR-DORDOGNE;24;24.9;Bergerac;24.9;Bergerac
+24023;BANEUIL;24;16.4;Bergerac;16.4;Bergerac
+24038;BERTRIC-BURÉE;24;30.7;Périgueux;30.7;Périgueux
+24073;CALÈS;24;26.0;Bergerac;26.0;Bergerac
+24077;CAMPSEGRET;24;11.7;Bergerac;11.7;Bergerac
+24107;LA CHAPELLE-FAUCHER;24;20.5;Périgueux;20.5;Périgueux
+24116;CHÂTRES;24;26.0;Brive-la-Gaillarde;26.0;Brive-la-Gaillarde
+24193;GAGEAC-ET-ROUILLAC;24;11.6;Bergerac;11.6;Bergerac
+24215;JAYAC;24;18.3;Brive-la-Gaillarde;18.3;Brive-la-Gaillarde
+24246;LUNAS;24;10.3;Bergerac;10.3;Bergerac
+24252;MARCILLAC-SAINT-QUENTIN;24;32.7;Brive-la-Gaillarde;6.4;Sarlat-la-Canéda
+24261;MAUZENS-ET-MIREMONT;24;28.4;Périgueux;24.1;Sarlat-la-Canéda
+24297;MOULIN-NEUF;24;24.9;Libourne;24.9;Libourne
+24304;NANTHEUIL;24;32.3;Périgueux;22.2;Saint-Yrieix-la-Perche
+24305;NANTHIAT;24;32.2;Périgueux;21.4;Saint-Yrieix-la-Perche
+24321;PAZAYAC;24;11.6;Brive-la-Gaillarde;11.6;Brive-la-Gaillarde
+24336;PRATS-DE-CARLUX;24;32.5;Brive-la-Gaillarde;8.1;Sarlat-la-Canéda
+24346;QUINSAC;24;27.1;Périgueux;27.1;Périgueux
+24360;SAGELAT;24;43.2;Bergerac;19.2;Sarlat-la-Canéda
+24380;SAINT-BARTHÉLEMY-DE-BELLEGARDE;24;34.0;Bergerac;34.0;Bergerac
+24397;SAINT-CYR-LES-CHAMPAGNES;24;31.1;Brive-la-Gaillarde;18.3;Saint-Yrieix-la-Perche
+24401;SAINTE-EULALIE-D'ANS;24;25.3;Périgueux;25.3;Périgueux
+24415;SAINT-GÉRAUD-DE-CORPS;24;22.2;Bergerac;22.2;Bergerac
+24450;SAINT-MARTIAL-DE-NABIRAT;24;48.9;Brive-la-Gaillarde;10.3;Gourdon
+24464;SAINT-MESMIN;24;31.6;Brive-la-Gaillarde;19.9;Saint-Yrieix-la-Perche
+24472;SAINT-NEXANS;24;7.4;Bergerac;7.4;Bergerac
+24482;SAINT-PAUL-LIZONNE;24;36.2;Périgueux;36.2;Périgueux
+24485;SAINT-PIERRE-DE-CÔLE;24;22.2;Périgueux;22.2;Périgueux
+24496;SAINT-ROMAIN-ET-SAINT-CLÉMENT;24;28.7;Périgueux;28.1;Saint-Yrieix-la-Perche
+24508;SAINT-VICTOR;24;22.3;Périgueux;22.3;Périgueux
+24514;SAINT-VIVIEN;24;26.7;Libourne;26.7;Libourne
+24537;SIORAC-DE-RIBÉRAC;24;28.6;Périgueux;28.6;Périgueux
+24088;CAUSE-DE-CLÉRANS;24;14.9;Bergerac;14.9;Bergerac
+17322;SAINT-CYR-DU-DORET;17;28.5;Niort;20.9;Fontenay-le-Comte
+23109;LINARD-MALVAL;23;50.2;Châteauroux;23.1;Guéret
+23024;BLESSAC;23;56.3;Montluçon;8.3;Moutier-Rozeille
+23044;CHAMBON-SAINTE-CROIX;23;50.6;Châteauroux;22.4;Guéret
+23060;CHAVANAT;23;56.6;Limoges;18.4;Moutier-Rozeille
+24302;NAILHAC;24;30.0;Brive-la-Gaillarde;30.0;Brive-la-Gaillarde
+24416;SAINT-GERMAIN-DE-BELVÈS;24;43.8;Bergerac;16.9;Sarlat-la-Canéda
+17325;SAINT-DIZANT-DU-GUA;17;35.7;Saintes;22.6;Jonzac
+23081;FLAYAT;23;56.7;Clermont-Ferrand;21.3;Moutier-Rozeille
+17015;ARCES;17;26.9;Saintes;9.5;Saint-Georges-de-Didonne
+17363;SAINT-MARTIAL-DE-VITATERNE;17;35.5;Saintes;2.1;Jonzac
+23198;SAINT-GEORGES-NIGREMONT;23;61.5;Montluçon;10.8;Moutier-Rozeille
+23200;SAINT-GOUSSAUD;23;31.1;Limoges;28.0;Guéret
+24061;BOURROU;24;18.1;Périgueux;18.1;Périgueux
+24480;SAINT-PAUL-DE-SERRE;24;13.8;Périgueux;13.8;Périgueux
+23003;ALLEYRAT;23;52.2;Montluçon;8.5;Moutier-Rozeille
+17061;BRAN;17;45.9;Angoulême;16.4;Barbezieux-Saint-Hilaire
+17255;NANCRAS;17;17.6;Saintes;16.8;Royan
+17378;SAINT-PALAIS-DE-NÉGRIGNAC;17;40.2;Libourne;22.8;Barbezieux-Saint-Hilaire
+23090;GENTIOUX-PIGEROLLES;23;59.4;Limoges;20.8;Moutier-Rozeille
+23107;LÉPINAS;23;57.8;Limoges;12.6;Guéret
+24085;LA CASSAGNE;24;19.4;Brive-la-Gaillarde;19.2;Sarlat-la-Canéda
+24513;SAINT-VINCENT-SUR-L'ISLE;24;15.8;Périgueux;15.8;Périgueux
+17145;ÉCHEBRUNE;17;22.9;Saintes;14.1;Châteaubernard
+17162;FONTAINE-CHALENDRAY;17;41.7;Angoulême;26.8;Saint-Jean-d'Angély
+17301;ROMAZIÈRES;17;43.8;Niort;27.3;Saint-Jean-d'Angély
+17326;SAINT-EUGÈNE;17;36.8;Angoulême;9.4;Barbezieux-Saint-Hilaire
+17358;SAINT-MANDÉ-SUR-BRÉDOIRE;17;35.5;Niort;21.5;Saint-Jean-d'Angély
+17372;SAINT-MÉDARD;17;44.4;Saintes;7.4;Jonzac
+17398;SAINT-SEURIN-DE-PALENNE;17;16.9;Saintes;16.4;Châteaubernard
+17401;SAINT-SÉVERIN-SUR-BOUTONNE;17;26.8;Niort;17.6;Saint-Jean-d'Angély
+17416;SALEIGNES;17;40.8;Niort;27.4;Saint-Jean-d'Angély
+17437;TALMONT-SUR-GIRONDE;17;29.8;Saintes;8.9;Saint-Georges-de-Didonne
+17445;THÉZAC;17;13.2;Saintes;13.2;Saintes
+23170;SAVENNES;23;56.8;Limoges;6.1;Guéret
+23226;SAINT-PARDOUX-D'ARNET;23;55.1;Montluçon;10.7;Moutier-Rozeille
+23260;VIDAILLAT;23;51.4;Limoges;23.1;Guéret
+24129;CONDAT-SUR-TRINCOU;24;19.3;Périgueux;19.3;Périgueux
+24148;CUNÈGES;24;12.2;Bergerac;12.2;Bergerac
+24202;GRANGES-D'ANS;24;32.0;Périgueux;32.0;Périgueux
+24238;LEMPZOURS;24;20.1;Périgueux;20.1;Périgueux
+24277;MONFAUCON;24;19.4;Bergerac;19.4;Bergerac
+24292;MONTPEYROUX;24;23.3;Libourne;23.3;Libourne
+24375;SAINT-AUBIN-DE-NABIRAT;24;49.3;Brive-la-Gaillarde;7.3;Gourdon
+24404;SAINT-FÉLIX-DE-REILLAC-ET-MORTEMART;24;24.5;Périgueux;24.5;Périgueux
+24572;VERGT-DE-BIRON;24;37.6;Bergerac;24.8;Villeneuve-sur-Lot
+24095;CHALAIS;24;39.0;Périgueux;20.6;Saint-Yrieix-la-Perche
+24318;PAUNAT;24;29.5;Bergerac;27.8;Sarlat-la-Canéda
+24379;SAINT-AVIT-SÉNIEUR;24;28.1;Bergerac;28.1;Bergerac
+24470;SAINTE-MONDANE;24;36.8;Brive-la-Gaillarde;11.4;Gourdon
+17109;CLAVETTE;17;10.9;La Rochelle;10.9;La Rochelle
+17136;CROIX-CHAPEAU;17;15.0;La Rochelle;15.0;La Rochelle
+17182;LA GRÈVE-SUR-MIGNON;17;24.4;Niort;23.3;Fontenay-le-Comte
+17188;HAIMPS;17;33.3;Saintes;21.8;Châteaubernard
+17201;LA LAIGNE;17;25.6;Niort;25.6;Niort
+17223;MASSAC;17;36.0;Saintes;22.6;Châteaubernard
+17373;SAINT-MÉDARD-D'AUNIS;17;16.1;La Rochelle;16.1;La Rochelle
+17441;TESSON;17;12.3;Saintes;12.3;Saintes
+23026;BORD-SAINT-GEORGES;23;26.2;Montluçon;26.2;Montluçon
+23068;CRESSAT;23;45.6;Montluçon;17.4;Guéret
+23074;LE DONZEIL;23;58.5;Montluçon;16.6;Guéret
+23080;FÉNIERS;23;69.1;Limoges;20.0;Moutier-Rozeille
+23111;LIZIÈRES;23;46.7;Limoges;23.7;Guéret
+23118;MAISONNISSES;23;55.6;Limoges;11.4;Guéret
+23160;RETERRE;23;28.0;Montluçon;28.0;Montluçon
+23190;SAINT-DOMET;23;40.0;Montluçon;16.5;Moutier-Rozeille
+23199;SAINT-GERMAIN-BEAUPRÉ;23;55.2;Châteauroux;29.6;Guéret
+23202;SAINT-HILAIRE-LE-CHÂTEAU;23;52.6;Limoges;19.0;Guéret
+23216;SAINT-MARTIN-CHÂTEAU;23;43.5;Limoges;31.0;Moutier-Rozeille
+24180;FIRBEIX;24;37.6;Limoges;21.6;Saint-Yrieix-la-Perche
+24199;GOUT-ROSSIGNOL;24;32.5;Angoulême;33.8;Saint-Michel
+24206;GRIVES;24;47.9;Bergerac;18.1;Sarlat-la-Canéda
+24285;MONTAGNAC-LA-CREMPSE;24;14.5;Bergerac;14.5;Bergerac
+24337;PRATS-DU-PÉRIGORD;24;49.6;Bergerac;25.2;Gourdon
+24381;SAINT-BARTHÉLEMY-DE-BUSSIÈRE;24;45.7;Limoges;31.0;Saint-Junien
+24438;SAINT-LAURENT-LA-VALLÉE;24;51.2;Bergerac;17.7;Sarlat-la-Canéda
+24453;SAINT-MARTIN-DE-FRESSENGEAS;24;30.7;Périgueux;29.3;Saint-Yrieix-la-Perche
+24481;SAINT-PAUL-LA-ROCHE;24;39.0;Périgueux;17.3;Saint-Yrieix-la-Perche
+17005;ALLAS-BOCAGE;17;41.7;Saintes;8.7;Jonzac
+17006;ALLAS-CHAMPAGNE;17;38.5;Saintes;7.7;Jonzac
+17032;BALLON;17;19.7;La Rochelle;12.2;Rochefort
+17035;BAZAUGES;17;38.8;Angoulême;27.5;Saint-Jean-d'Angély
+17042;BERCLOUX;17;18.2;Saintes;12.6;Saint-Jean-d'Angély
+17047;BIRON;17;23.1;Saintes;14.8;Jonzac
+17048;BLANZAC-LÈS-MATHA;17;26.9;Saintes;15.2;Saint-Jean-d'Angély
+17054;BORESSE-ET-MARTRON;17;40.8;Libourne;22.8;Barbezieux-Saint-Hilaire
+17055;BOSCAMNANT;17;33.4;Libourne;32.4;Barbezieux-Saint-Hilaire
+17062;BRESDON;17;33.2;Angoulême;25.3;Châteaubernard
+17067;BRIE-SOUS-MATHA;17;31.8;Saintes;16.9;Châteaubernard
+17068;BRIE-SOUS-MORTAGNE;17;27.6;Saintes;22.1;Saint-Georges-de-Didonne
+17071;LA BROUSSE;17;28.2;Saintes;12.9;Saint-Jean-d'Angély
+17114;COIVERT;17;29.0;Niort;14.4;Saint-Jean-d'Angély
+17115;COLOMBIERS;17;13.2;Saintes;13.2;Saintes
+17116;CONSAC;17;36.3;Saintes;13.0;Jonzac
+17118;CORIGNAC;17;38.8;Libourne;22.1;Jonzac
+17122;COULONGES;17;22.6;Saintes;11.2;Châteaubernard
+17124;COURANT;17;33.1;Saintes;11.6;Saint-Jean-d'Angély
+17125;COURCELLES;17;27.3;Saintes;3.5;Saint-Jean-d'Angély
+17157;FENIOUX;17;17.2;Saintes;7.8;Saint-Jean-d'Angély
+17159;FLÉAC-SUR-SEUGNE;17;25.4;Saintes;12.5;Jonzac
+17160;FLOIRAC;17;31.8;Saintes;23.2;Saint-Georges-de-Didonne
+17165;FONTENET;17;23.2;Saintes;6.3;Saint-Jean-d'Angély
+17171;GEAY;17;15.7;Saintes;15.7;Saintes
+17176;GIBOURNE;17;33.3;Saintes;16.3;Saint-Jean-d'Angély
+17177;LE GICQ;17;37.5;Saintes;20.9;Saint-Jean-d'Angély
+17191;LA JARD;17;10.9;Saintes;10.9;Saintes
+17195;LA JARRIE-AUDOUIN;17;32.6;Niort;10.6;Saint-Jean-d'Angély
+17212;LOUZIGNAC;17;34.0;Saintes;19.0;Châteaubernard
+17217;MACQUEVILLE;17;31.9;Angoulême;16.4;Châteaubernard
+17231;MESSAC;17;48.3;Libourne;14.0;Jonzac
+17244;MONTPELLIER-DE-MÉDILLAN;17;14.6;Saintes;14.6;Saintes
+17249;MORTIERS;17;45.8;Angoulême;9.6;Jonzac
+17254;NACHAMPS;17;31.0;Saintes;11.7;Saint-Jean-d'Angély
+17256;NANTILLÉ;17;18.4;Saintes;9.7;Saint-Jean-d'Angély
+17260;NEUVICQ;17;38.1;Libourne;24.8;Barbezieux-Saint-Hilaire
+17288;POURSAY-GARNAUD;17;27.6;Saintes;5.3;Saint-Jean-d'Angély
+17290;PRIGNAC;17;25.4;Saintes;18.0;Châteaubernard
+17292;PUY-DU-LAC;17;23.9;Saintes;17.0;Rochefort
+17294;PUYROLLAND;17;32.2;Saintes;14.2;Saint-Jean-d'Angély
+17335;SAINT-GEORGES-DES-AGOÛTS;17;40.8;Saintes;19.0;Jonzac
+17356;SAINT-LOUP;17;28.5;Saintes;11.5;Saint-Jean-d'Angély
+17377;SAINT-OUEN-LA-THÈNE;17;34.4;Angoulême;24.1;Châteaubernard
+17382;SAINT-PIERRE-D'AMILLY;17;24.7;Niort;24.7;Niort
+17383;SAINT-PIERRE-DE-JUILLERS;17;30.5;Saintes;10.6;Saint-Jean-d'Angély
+17390;SAINTE-RAMÉE;17;35.9;Saintes;18.8;Jonzac
+17404;SAINT-SIMON-DE-PELLOUAILLE;17;14.9;Saintes;14.9;Saintes
+17417;SALIGNAC-DE-MIRAMBEAU;17;45.4;Saintes;11.1;Jonzac
+17424;SEMOUSSAC;17;39.2;Saintes;16.6;Jonzac
+17427;SIECQ;17;33.9;Angoulême;21.0;Châteaubernard
+17432;SOUMÉRAS;17;45.2;Libourne;16.4;Jonzac
+17442;THAIMS;17;17.9;Saintes;14.8;Saint-Georges-de-Didonne
+17458;VANZAC;17;47.4;Angoulême;13.6;Jonzac
+17467;VERVANT;17;29.8;Saintes;6.5;Saint-Jean-d'Angély
+17470;VILLARS-LES-BOIS;17;17.5;Saintes;16.8;Châteaubernard
+17476;VILLEXAVIER;17;43.6;Saintes;7.3;Jonzac
+17477;VILLIERS-COUTURE;17;44.0;Angoulême;27.8;Ruffec
+23011;AULON;23;43.4;Limoges;15.6;Guéret
+23014;AZAT-CHÂTENET;23;47.7;Limoges;11.5;Guéret
+23019;BEISSAT;23;64.7;Clermont-Ferrand;18.2;Moutier-Rozeille
+23033;LA BRIONNE;23;54.0;Limoges;6.3;Guéret
+23054;CHARRON;23;33.6;Montluçon;31.3;Moutier-Rozeille
+23058;LE CHAUCHET;23;33.1;Montluçon;23.7;Moutier-Rozeille
+23102;LADAPEYRE;23;43.8;Montluçon;16.9;Guéret
+23103;LAFAT;23;52.0;Châteauroux;28.4;Guéret
+23119;MALLERET;23;61.7;Clermont-Ferrand;19.7;Moutier-Rozeille
+23129;LA MAZIÈRE-AUX-BONS-HOMMES;23;51.5;Montluçon;19.2;Moutier-Rozeille
+23132;MONTAIGUT-LE-BLANC;23;47.5;Limoges;11.7;Guéret
+23146;NOUZERINES;23;38.3;Montluçon;31.2;Guéret
+23148;NOUZIERS;23;46.8;Châteauroux;29.9;Guéret
+23150;PEYRABOUT;23;58.4;Limoges;7.6;Guéret
+23159;PUY-MALSIGNAT;23;45.2;Montluçon;13.2;Moutier-Rozeille
+23164;ROUGNAT;23;32.4;Montluçon;27.8;Moutier-Rozeille
+23166;SAGNAT;23;54.7;Châteauroux;25.4;Guéret
+23178;SAINT-AGNANT-PRÈS-CROCQ;23;60.3;Clermont-Ferrand;16.4;Moutier-Rozeille
+23180;SAINT-AMAND;23;50.3;Montluçon;6.8;Moutier-Rozeille
+23186;SAINT-CHRISTOPHE;23;54.5;Limoges;7.3;Guéret
+23201;SAINT-HILAIRE-LA-PLAINE;23;53.8;Montluçon;10.2;Guéret
+23203;SAINT-JULIEN-LA-GENÊTE;23;24.1;Montluçon;24.1;Montluçon
+23204;SAINT-JULIEN-LE-CHÂTEL;23;35.6;Montluçon;23.0;Moutier-Rozeille
+23210;SAINT-MAIXANT;23;49.0;Montluçon;9.0;Moutier-Rozeille
+23221;SAINT-MERD-LA-BREUILLE;23;53.5;Clermont-Ferrand;22.6;Ussel
+23227;SAINT-PARDOUX-MORTEROLLES;23;45.2;Limoges;28.7;Moutier-Rozeille
+23229;SAINT-PARDOUX-LES-CARDS;23;46.1;Montluçon;20.1;Moutier-Rozeille
+23232;SAINT-PIERRE-BELLEVUE;23;50.5;Limoges;23.3;Moutier-Rozeille
+23236;SAINT-PRIEST-LA-PLAINE;23;48.8;Limoges;19.0;Guéret
+23238;SAINT-QUENTIN-LA-CHABANNE;23;62.3;Montluçon;6.0;Moutier-Rozeille
+23252;TERCILLAT;23;42.8;Montluçon;30.5;Guéret
+23263;VILLARD;23;52.6;Châteauroux;22.8;Guéret
+23265;LA VILLENEUVE;23;51.3;Montluçon;17.0;Moutier-Rozeille
+24007;ALLEMANS;24;33.5;Périgueux;33.5;Périgueux
+24029;BEAUPOUYET;24;22.3;Bergerac;22.3;Bergerac
+24045;BOISSE;24;20.4;Bergerac;20.4;Bergerac
+24048;BONNEVILLE-ET-SAINT-AVIT-DE-FUMADIÈRES;24;25.1;Libourne;25.1;Libourne
+24051;BOSSET;24;14.5;Bergerac;14.5;Bergerac
+24058;BOURG-DU-BOST;24;36.0;Périgueux;36.0;Périgueux
+24080;CAPDROT;24;41.1;Bergerac;31.9;Sarlat-la-Canéda
+24097;CHAMPAGNE-ET-FONTAINE;24;28.4;Angoulême;29.3;Saint-Michel
+24101;CHAMPS-ROMAIN;24;38.8;Périgueux;33.7;Saint-Yrieix-la-Perche
+24109;LA CHAPELLE-GRÉSIGNAC;24;32.3;Angoulême;33.1;Saint-Michel
+24121;CHOURGNAC;24;27.4;Périgueux;27.4;Périgueux
+24126;COLOMBIER;24;8.3;Bergerac;8.3;Bergerac
+24128;COMBERANCHE-ET-ÉPELUCHE;24;34.9;Périgueux;34.9;Périgueux
+24144;CREYSSAC;24;18.2;Périgueux;18.2;Périgueux
+24163;ÉTOUARS;24;36.7;Angoulême;39.0;Saint-Junien
+24165;EYGURANDE-ET-GARDEDEUIL;24;33.5;Libourne;33.5;Libourne
+24174;FANLAC;24;33.0;Périgueux;21.1;Sarlat-la-Canéda
+24175;LES FARGES;24;25.9;Brive-la-Gaillarde;24.2;Sarlat-la-Canéda
+24183;FLEURAC;24;31.8;Périgueux;19.4;Sarlat-la-Canéda
+24208;GRUN-BORDAS;24;17.3;Périgueux;17.3;Périgueux
+24217;JOURNIAC;24;28.8;Périgueux;26.4;Sarlat-la-Canéda
+24231;LAVALADE;24;34.5;Bergerac;31.3;Villeneuve-sur-Lot
+24232;LAVAUR;24;49.6;Bergerac;30.5;Gourdon
+24245;LOUBEJAC;24;54.1;Bergerac;28.1;Gourdon
+24262;MAYAC;24;21.3;Périgueux;21.3;Périgueux
+24263;MAZEYROLLES;24;45.8;Bergerac;29.6;Sarlat-la-Canéda
+24272;MINZAC;24;21.5;Libourne;21.5;Libourne
+24281;MONSAC;24;18.3;Bergerac;18.3;Bergerac
+24288;MONTAZEAU;24;28.6;Bergerac;28.6;Bergerac
+24307;NAUSSANNES;24;21.8;Bergerac;21.8;Bergerac
+24313;ORLIAC;24;48.2;Bergerac;23.5;Sarlat-la-Canéda
+24345;QUEYSSAC;24;7.7;Bergerac;7.7;Bergerac
+24347;RAMPIEUX;24;30.0;Bergerac;30.0;Bergerac
+24353;LA ROCHEBEAUCOURT-ET-ARGENTINE;24;27.2;Angoulême;28.7;Saint-Michel
+24359;SADILLAC;24;13.9;Bergerac;13.9;Bergerac
+24371;SAINT-AQUILIN;24;17.3;Périgueux;17.3;Périgueux
+24373;SAINT-AUBIN-DE-CADELECH;24;18.7;Bergerac;18.7;Bergerac
+24382;SAINT-CAPRAISE-DE-LALINDE;24;13.4;Bergerac;13.4;Bergerac
+24386;SAINT-CERNIN-DE-L'HERM;24;49.5;Bergerac;27.7;Gourdon
+24394;SAINTE-CROIX-DE-MAREUIL;24;29.5;Angoulême;31.1;Saint-Michel
+24407;SAINTE-FOY-DE-LONGAS;24;22.6;Bergerac;22.6;Bergerac
+24408;SAINT-FRONT-D'ALEMPS;24;15.9;Périgueux;15.9;Périgueux
+24411;SAINT-FRONT-SUR-NIZONNE;24;32.2;Périgueux;32.2;Périgueux
+24414;SAINT-GEORGES-DE-MONTCLARD;24;13.2;Bergerac;13.2;Bergerac
+24420;SAINT-GÉRY;24;18.5;Bergerac;18.5;Bergerac
+24444;SAINT-LOUIS-EN-L'ISLE;24;24.5;Bergerac;24.5;Bergerac
+24448;SAINT-MARTIAL-D'ALBARÈDE;24;29.4;Périgueux;26.1;Saint-Yrieix-la-Perche
+24452;SAINT-MARTIAL-VIVEYROL;24;34.7;Périgueux;34.7;Périgueux
+24455;SAINT-MARTIN-DE-RIBÉRAC;24;27.5;Périgueux;27.5;Périgueux
+24458;SAINT-MARTIN-LE-PIN;24;38.7;Angoulême;40.5;Périgueux
+24465;SAINT-MICHEL-DE-DOUBLE;24;31.1;Bergerac;31.1;Bergerac
+24476;SAINT-PANTALY-D'EXCIDEUIL;24;27.1;Périgueux;27.1;Périgueux
+24493;SAINT-RAPHAËL;24;31.1;Périgueux;26.5;Saint-Yrieix-la-Perche
+24501;SAINT-SEURIN-DE-PRATS;24;25.5;Libourne;25.5;Libourne
+24511;SAINT-VINCENT-JALMOUTIERS;24;40.5;Périgueux;40.5;Périgueux
+24519;SARLANDE;24;42.8;Périgueux;10.7;Saint-Yrieix-la-Perche
+24523;SAUSSIGNAC;24;14.3;Bergerac;14.3;Bergerac
+24554;LA TOUR-BLANCHE-CERCLES;24;27.8;Périgueux;27.8;Périgueux
+24563;VALOJOULX;24;32.5;Brive-la-Gaillarde;14.2;Sarlat-la-Canéda
+24566;VARENNES;24;14.5;Bergerac;14.5;Bergerac
+24575;VEYRINES-DE-DOMME;24;49.4;Bergerac;13.4;Sarlat-la-Canéda
+24576;VEYRINES-DE-VERGT;24;23.0;Périgueux;23.0;Périgueux
+24580;VILLAC;24;21.8;Brive-la-Gaillarde;21.8;Brive-la-Gaillarde
+23173;SOUBREBOST;23;47.2;Limoges;22.3;Guéret
+24466;SAINT-MICHEL-DE-MONTAIGNE;24;20.9;Libourne;20.9;Libourne
+24552;THONAC;24;34.7;Brive-la-Gaillarde;17.5;Sarlat-la-Canéda
+17126;COURCERAC;17;24.5;Saintes;16.5;Saint-Jean-d'Angély
+23007;ARS;23;55.1;Montluçon;12.6;Moutier-Rozeille
+23072;DOMEYROT;23;36.5;Montluçon;23.5;Guéret
+23082;FLEURAT;23;53.7;Limoges;16.5;Guéret
+23138;MOUTIER-D'AHUN;23;49.6;Montluçon;16.5;Guéret
+23209;SAINT-LOUP;23;32.8;Montluçon;26.2;Moutier-Rozeille
+23214;SAINT-MARTIAL-LE-MONT;23;50.9;Montluçon;16.9;Moutier-Rozeille
+23220;SAINT-MÉDARD-LA-ROCHETTE;23;49.8;Montluçon;12.3;Moutier-Rozeille
+23222;SAINT-MICHEL-DE-VEISSE;23;60.5;Montluçon;12.1;Moutier-Rozeille
+23223;SAINT-MOREIL;23;34.5;Limoges;34.5;Limoges
+23250;SAINT-YRIEIX-LES-BOIS;23;56.8;Montluçon;10.2;Guéret
+23264;LA VILLEDIEU;23;51.7;Limoges;31.3;Moutier-Rozeille
+24012;ARCHIGNAC;24;22.9;Brive-la-Gaillarde;14.7;Sarlat-la-Canéda
+24117;LES COTEAUX PÉRIGOURDINS;24;13.2;Brive-la-Gaillarde;13.2;Brive-la-Gaillarde
+24161;ÉGLISE-NEUVE-D'ISSAC;24;14.8;Bergerac;14.8;Bergerac
+24290;MONTFERRAND-DU-PÉRIGORD;24;32.5;Bergerac;30.5;Sarlat-la-Canéda
+24421;SAINT-GEYRAC;24;20.2;Périgueux;20.2;Périgueux
+17002;AGUDELLE;17;42.3;Saintes;7.5;Jonzac
+17026;AUTHON-ÉBÉON;17;20.5;Saintes;13.6;Saint-Jean-d'Angély
+17030;BALANZAC;17;15.2;Saintes;15.2;Saintes
+17034;BARZAN;17;29.2;Saintes;11.9;Saint-Georges-de-Didonne
+17049;BLANZAY-SUR-BOUTONNE;17;30.6;Niort;14.3;Saint-Jean-d'Angély
+17066;BRIE-SOUS-ARCHIAC;17;39.8;Angoulême;10.5;Jonzac
+17069;BRIVES-SUR-CHARENTE;17;17.2;Saintes;10.9;Châteaubernard
+17081;CHAMOUILLAC;17;47.1;Libourne;15.6;Jonzac
+17087;CHANTEMERLE-SUR-LA-SOIE;17;25.6;Saintes;10.1;Saint-Jean-d'Angély
+17092;CHARTUZAC;17;48.5;Saintes;11.7;Jonzac
+17095;CHATENET;17;42.9;Libourne;19.2;Jonzac
+17106;CIERZAC;17;33.0;Saintes;12.3;Châteaubernard
+17117;CONTRÉ;17;38.6;Niort;21.4;Saint-Jean-d'Angély
+17130;COUX;17;47.2;Libourne;13.6;Jonzac
+17137;LA CROIX-COMTESSE;17;27.6;Niort;15.3;Saint-Jean-d'Angély
+17149;LES ÉDUTS;17;41.9;Niort;25.0;Saint-Jean-d'Angély
+17156;EXPIREMONT;17;47.8;Libourne;12.8;Jonzac
+17178;GIVREZAC;17;22.5;Saintes;19.4;Jonzac
+17184;LA GRIPPERIE-SAINT-SYMPHORIEN;17;24.3;Saintes;16.9;Rochefort
+17198;JUICQ;17;12.3;Saintes;12.3;Saint-Jean-d'Angély
+17199;JUSSAS;17;41.4;Libourne;19.2;Jonzac
+17213;LOZAY;17;32.4;Niort;11.0;Saint-Jean-d'Angély
+17214;LUCHAT;17;9.5;Saintes;9.5;Saintes
+17215;LUSSAC;17;33.5;Saintes;4.5;Jonzac
+17227;MAZEROLLES;17;20.7;Saintes;18.4;Jonzac
+17229;MÉRIGNAC;17;46.5;Libourne;15.8;Jonzac
+17276;LE PIN;17;45.0;Libourne;17.3;Jonzac
+17281;POLIGNAC;17;41.1;Libourne;20.3;Jonzac
+17287;POUILLAC;17;39.8;Libourne;23.0;Jonzac
+17319;SAINTE-COLOMBE;17;40.9;Libourne;21.5;Jonzac
+17324;SAINT-DIZANT-DU-BOIS;17;38.4;Saintes;12.2;Jonzac
+17329;SAINT-FROULT;17;28.8;La Rochelle;7.6;Rochefort
+17343;SAINT-GRÉGOIRE-D'ARDENNES;17;27.9;Saintes;10.0;Jonzac
+17345;SAINT-HILAIRE-DU-BOIS;17;37.1;Saintes;5.1;Jonzac
+17361;SAINT-MARTIAL;17;31.5;Niort;12.3;Saint-Jean-d'Angély
+17374;SAINTE-MÊME;17;21.3;Saintes;8.8;Saint-Jean-d'Angély
+17379;SAINT-PALAIS-DE-PHIOLIN;17;25.6;Saintes;15.2;Jonzac
+17384;SAINT-PIERRE-DE-L'ISLE;17;33.4;Niort;11.0;Saint-Jean-d'Angély
+17388;SAINT-QUANTIN-DE-RANÇANNE;17;23.3;Saintes;16.8;Jonzac
+17402;SAINT-SIGISMOND-DE-CLERMONT;17;33.7;Saintes;9.4;Jonzac
+17422;SEIGNÉ;17;40.9;Saintes;23.9;Saint-Jean-d'Angély
+17426;LE SEURE;17;23.3;Saintes;13.8;Châteaubernard
+17435;TAILLANT;17;17.8;Saintes;9.1;Saint-Jean-d'Angély
+17438;TANZAC;17;20.6;Saintes;20.1;Jonzac
+17440;TERNANT;17;23.7;Saintes;3.2;Saint-Jean-d'Angély
+17450;TORXÉ;17;24.3;Saintes;9.1;Saint-Jean-d'Angély
+17464;VERGNÉ;17;29.1;Niort;13.9;Saint-Jean-d'Angély
+17471;LA VILLEDIEU;17;31.3;Niort;20.4;Saint-Jean-d'Angély
+17473;VILLEMORIN;17;38.3;Saintes;17.4;Saint-Jean-d'Angély
+17478;VINAX;17;38.1;Niort;25.9;Saint-Jean-d'Angély
+17479;VIROLLET;17;23.6;Saintes;20.9;Saint-Georges-de-Didonne
+17481;VOISSAY;17;23.0;Saintes;6.2;Saint-Jean-d'Angély
+23005;ARFEUILLE-CHÂTAIN;23;33.6;Montluçon;24.1;Moutier-Rozeille
+23009;AUGE;23;23.7;Montluçon;23.7;Montluçon
+23010;AUGÈRES;23;44.7;Limoges;14.3;Guéret
+23012;AURIAT;23;29.7;Limoges;29.7;Limoges
+23016;BANIZE;23;58.7;Limoges;15.7;Moutier-Rozeille
+23018;BAZELAT;23;51.9;Châteauroux;33.4;Guéret
+23027;BOSMOREAU-LES-MINES;23;42.4;Limoges;20.0;Guéret
+23028;BOSROGER;23;46.2;Montluçon;10.4;Moutier-Rozeille
+23034;BROUSSE;23;42.4;Montluçon;20.6;Moutier-Rozeille
+23037;BUSSIÈRE-NOUVELLE;23;39.0;Montluçon;20.1;Moutier-Rozeille
+23038;BUSSIÈRE-SAINT-GEORGES;23;35.3;Montluçon;34.4;Guéret
+23040;LA CELLE-SOUS-GOUZON;23;33.1;Montluçon;26.9;Guéret
+23042;CEYROUX;23;39.4;Limoges;19.5;Guéret
+23043;CHAMBERAUD;23;53.9;Montluçon;18.2;Guéret
+23046;CHAMBONCHARD;23;20.3;Montluçon;20.3;Montluçon
+23050;LA CHAPELLE-BALOUE;23;50.3;Châteauroux;31.9;Guéret
+23051;LA CHAPELLE-SAINT-MARTIAL;23;55.4;Limoges;15.8;Guéret
+23053;CHARD;23;44.1;Montluçon;22.9;Moutier-Rozeille
+23055;CHÂTELARD;23;43.1;Montluçon;21.3;Moutier-Rozeille
+23059;LA CHAUSSADE;23;47.7;Montluçon;8.8;Moutier-Rozeille
+23063;CLAIRAVAUX;23;70.8;Montluçon;15.9;Moutier-Rozeille
+23066;LE COMPAS;23;39.1;Montluçon;21.7;Moutier-Rozeille
+23071;CROZE;23;66.5;Montluçon;10.8;Moutier-Rozeille
+23078;FAUX-MAZURAS;23;41.8;Limoges;27.4;Guéret
+23088;GARTEMPE;23;49.5;Limoges;11.2;Guéret
+23097;ISSOUDUN-LÉTRIEIX;23;45.4;Montluçon;16.8;Moutier-Rozeille
+23098;JALESCHES;23;40.4;Montluçon;22.0;Guéret
+23108;LEYRAT;23;24.0;Montluçon;24.0;Montluçon
+23110;LIOUX-LES-MONGES;23;45.9;Montluçon;19.3;Moutier-Rozeille
+23117;MAISON-FEYNE;23;50.8;Châteauroux;25.7;Guéret
+23120;MALLERET-BOUSSAC;23;34.8;Montluçon;29.4;Guéret
+23122;MANSAT-LA-COURRIÈRE;23;44.1;Limoges;22.8;Guéret
+23123;LES MARS;23;39.2;Montluçon;24.2;Moutier-Rozeille
+23125;LE MAS-D'ARTIGE;23;72.4;Clermont-Ferrand;20.4;Moutier-Rozeille
+23128;MAZEIRAT;23;52.5;Montluçon;9.4;Guéret
+23142;NÉOUX;23;53.8;Montluçon;5.1;Moutier-Rozeille
+23144;LA NOUAILLE;23;63.6;Limoges;13.2;Moutier-Rozeille
+23147;NOUZEROLLES;23;46.7;Châteauroux;26.6;Guéret
+23152;PIERREFITTE;23;35.4;Montluçon;26.1;Moutier-Rozeille
+23156;PONTCHARRAUD;23;58.7;Montluçon;8.6;Moutier-Rozeille
+23157;LA POUGE;23;55.4;Limoges;20.5;Moutier-Rozeille
+23158;POUSSANGES;23;65.2;Montluçon;11.4;Moutier-Rozeille
+23169;LA SAUNIÈRE;23;56.1;Montluçon;6.6;Guéret
+23171;SERMUR;23;43.7;Montluçon;17.7;Moutier-Rozeille
+23172;LA SERRE-BUSSIÈRE-VIEILLE;23;37.7;Montluçon;18.7;Moutier-Rozeille
+23175;SOUS-PARSAT;23;57.5;Montluçon;14.3;Guéret
+23179;SAINT-ALPINIEN;23;50.3;Montluçon;6.0;Moutier-Rozeille
+23183;SAINT-AVIT-LE-PAUVRE;23;57.5;Montluçon;14.4;Moutier-Rozeille
+23184;SAINT-BARD;23;49.7;Montluçon;16.3;Moutier-Rozeille
+23185;SAINT-CHABRAIS;23;38.8;Montluçon;23.0;Moutier-Rozeille
+23187;SAINT-DIZIER-LA-TOUR;23;41.2;Montluçon;21.7;Guéret
+23188;SAINT-DIZIER-LES-DOMAINES;23;42.9;Montluçon;22.4;Guéret
+23196;SAINT-FRION;23;60.4;Montluçon;6.2;Moutier-Rozeille
+23207;SAINT-LÉGER-BRIDEREIX;23;53.9;Limoges;26.1;Guéret
+23215;SAINT-MARTIAL-LE-VIEUX;23;63.6;Clermont-Ferrand;15.5;Ussel
+23218;SAINT-MAURICE-PRÈS-CROCQ;23;58.0;Montluçon;11.5;Moutier-Rozeille
+23224;SAINT-ORADOUX-DE-CHIROUZE;23;61.8;Clermont-Ferrand;19.9;Ussel
+23225;SAINT-ORADOUX-PRÈS-CROCQ;23;52.9;Montluçon;14.1;Moutier-Rozeille
+23228;SAINT-PARDOUX-LE-NEUF;23;53.4;Montluçon;3.1;Moutier-Rozeille
+23233;SAINT-PIERRE-LE-BOST;23;27.0;Montluçon;27.0;Montluçon
+23234;SAINT-PRIEST;23;33.1;Montluçon;23.2;Moutier-Rozeille
+23237;SAINT-PRIEST-PALUS;23;33.3;Limoges;33.2;Guéret
+23240;SAINT-SILVAIN-BAS-LE-ROC;23;29.6;Montluçon;29.6;Montluçon
+23241;SAINT-SILVAIN-BELLEGARDE;23;47.4;Montluçon;10.0;Moutier-Rozeille
+23243;SAINT-SILVAIN-SOUS-TOULX;23;33.2;Montluçon;26.8;Guéret
+23249;SAINT-YRIEIX-LA-MONTAGNE;23;58.5;Limoges;15.7;Moutier-Rozeille
+23253;THAURON;23;45.9;Limoges;18.6;Guéret
+23255;TROIS-FONDS;23;30.2;Montluçon;29.6;Guéret
+23258;VAREILLES;23;52.5;Limoges;35.8;Guéret
+23259;VERNEIGES;23;21.8;Montluçon;21.8;Montluçon
+23261;VIERSAT;23;15.0;Montluçon;15.0;Montluçon
+23266;LA VILLETELLE;23;50.5;Montluçon;10.8;Moutier-Rozeille
+24024;BARDOU;24;20.2;Bergerac;20.2;Bergerac
+24025;BARS;24;29.0;Périgueux;25.1;Sarlat-la-Canéda
+24031;BEAUREGARD-ET-BASSAC;24;19.3;Bergerac;19.3;Bergerac
+24034;BELEYMAS;24;14.8;Bergerac;14.8;Bergerac
+24036;BERBIGUIÈRES;24;44.3;Bergerac;14.3;Sarlat-la-Canéda
+24039;BESSE;24;53.9;Bergerac;22.3;Gourdon
+24042;BIRAS;24;11.8;Périgueux;11.8;Périgueux
+24043;BIRON;24;40.0;Bergerac;24.3;Villeneuve-sur-Lot
+24046;BOISSEUILH;24;30.8;Brive-la-Gaillarde;27.2;Saint-Yrieix-la-Perche
+24052;BOUILLAC;24;35.7;Bergerac;27.0;Sarlat-la-Canéda
+24056;LE BOURDEIX;24;38.8;Angoulême;41.1;Saint-Junien
+24059;BOURGNAC;24;19.4;Bergerac;19.4;Bergerac
+24060;BOURNIQUEL;24;23.1;Bergerac;23.1;Bergerac
+24062;BOUTEILLES-SAINT-SÉBASTIEN;24;34.9;Angoulême;35.2;Saint-Michel
+24063;BOUZIC;24;52.6;Brive-la-Gaillarde;12.7;Gourdon
+24066;BROUCHAUD;24;22.6;Périgueux;22.6;Périgueux
+24069;BUSSAC;24;11.8;Périgueux;11.8;Périgueux
+24074;CALVIAC-EN-PÉRIGORD;24;34.9;Brive-la-Gaillarde;10.0;Sarlat-la-Canéda
+24084;CARVES;24;46.1;Bergerac;17.0;Sarlat-la-Canéda
+24087;CASTELS ET BÉZENAC;24;46.1;Brive-la-Gaillarde;10.4;Sarlat-la-Canéda
+24094;CHALAGNAC;24;11.4;Périgueux;11.4;Périgueux
+24105;CHAPDEUIL;24;25.4;Périgueux;25.4;Périgueux
+24110;LA CHAPELLE-MONTABOURLET;24;29.8;Périgueux;29.8;Périgueux
+24111;LA CHAPELLE-MONTMOREAU;24;29.1;Périgueux;29.1;Périgueux
+24113;LA CHAPELLE-SAINT-JEAN;24;28.5;Brive-la-Gaillarde;28.5;Brive-la-Gaillarde
+24114;CHASSAIGNES;24;36.7;Périgueux;36.7;Périgueux
+24122;CLADECH;24;46.7;Bergerac;14.5;Sarlat-la-Canéda
+24123;CLERMONT-DE-BEAUREGARD;24;16.8;Bergerac;16.8;Bergerac
+24124;CLERMONT-D'EXCIDEUIL;24;32.6;Périgueux;21.6;Saint-Yrieix-la-Perche
+24131;CONNEZAC;24;33.3;Angoulême;35.6;Saint-Michel
+24132;CONNE-DE-LABARDE;24;9.7;Bergerac;9.7;Bergerac
+24136;COUBJOURS;24;23.6;Brive-la-Gaillarde;23.6;Brive-la-Gaillarde
+24141;COUTURES;24;28.9;Périgueux;28.9;Périgueux
+24146;CREYSSENSAC-ET-PISSOT;24;14.0;Périgueux;14.0;Périgueux
+24151;DOISSAT;24;49.6;Bergerac;21.7;Sarlat-la-Canéda
+24162;ESCOIRE;24;11.4;Périgueux;11.4;Périgueux
+24176;FAURILLES;24;23.1;Bergerac;23.1;Bergerac
+24190;FOULEIX;24;20.0;Bergerac;20.0;Bergerac
+24191;FRAISSE;24;17.0;Bergerac;17.0;Bergerac
+24192;GABILLOU;24;25.4;Périgueux;25.4;Périgueux
+24195;GAUGEAC;24;37.4;Bergerac;28.9;Villeneuve-sur-Lot
+24209;HAUTEFAYE;24;30.7;Angoulême;33.1;Saint-Michel
+24230;LARZAC;24;42.6;Bergerac;24.0;Sarlat-la-Canéda
+24234;LES LÈCHES;24;16.2;Bergerac;16.2;Bergerac
+24244;LOLME;24;32.7;Bergerac;32.7;Bergerac
+24247;LUSIGNAC;24;34.3;Périgueux;34.3;Périgueux
+24248;LUSSAS-ET-NONTRONNEAU;24;36.6;Angoulême;37.8;Périgueux
+24254;MARNAC;24;42.9;Bergerac;16.0;Sarlat-la-Canéda
+24267;MESCOULES;24;13.5;Bergerac;13.5;Bergerac
+24278;MONMADALÈS;24;14.1;Bergerac;14.1;Bergerac
+24279;MONMARVÈS;24;19.3;Bergerac;19.3;Bergerac
+24282;MONSAGUEL;24;14.5;Bergerac;14.5;Bergerac
+24284;MONTAGNAC-D'AUBEROCHE;24;19.2;Périgueux;19.2;Périgueux
+24287;MONTAUT;24;17.1;Bergerac;17.1;Bergerac
+24293;MONPLAISANT;24;40.8;Bergerac;20.3;Sarlat-la-Canéda
+24303;NANTEUIL-AURIAC-DE-BOURZAC;24;31.6;Angoulême;32.0;Saint-Michel
+24306;NASTRINGUES;24;26.8;Bergerac;26.8;Bergerac
+24317;PAULIN;24;21.9;Brive-la-Gaillarde;14.8;Sarlat-la-Canéda
+24326;PEYZAC-LE-MOUSTIER;24;37.3;Périgueux;13.7;Sarlat-la-Canéda
+24327;PEZULS;24;25.9;Bergerac;25.9;Bergerac
+24334;PONTOURS;24;22.6;Bergerac;22.6;Bergerac
+24339;PREYSSAC-D'EXCIDEUIL;24;35.3;Périgueux;21.6;Saint-Yrieix-la-Perche
+24348;RAZAC-D'EYMET;24;17.5;Bergerac;17.5;Bergerac
+24349;RAZAC-DE-SAUSSIGNAC;24;16.2;Bergerac;16.2;Bergerac
+24361;SAINT-AGNE;24;11.1;Bergerac;11.1;Bergerac
+24367;SAINT-ANDRÉ-DE-DOUBLE;24;30.7;Périgueux;30.7;Périgueux
+24378;SAINT-AVIT-RIVIÈRE;24;35.5;Bergerac;29.6;Sarlat-la-Canéda
+24383;SAINT-CAPRAISE-D'EYMET;24;15.8;Bergerac;15.8;Bergerac
+24384;SAINT-CASSIEN;24;34.4;Bergerac;29.4;Villeneuve-sur-Lot
+24385;SAINT-CERNIN-DE-LABARDE;24;12.7;Bergerac;12.7;Bergerac
+24393;SAINTE-CROIX;24;30.2;Bergerac;30.2;Bergerac
+24399;SAINT-ÉTIENNE-DE-PUYCORBIER;24;29.5;Bergerac;29.5;Bergerac
+24403;SAINT-FÉLIX-DE-BOURDEILLES;24;26.4;Périgueux;26.4;Périgueux
+24406;SAINTE-FOY-DE-BELVÈS;24;45.4;Bergerac;23.0;Sarlat-la-Canéda
+24413;SAINT-GEORGES-BLANCANEIX;24;12.5;Bergerac;12.5;Bergerac
+24422;SAINT-HILAIRE-D'ESTISSAC;24;17.9;Bergerac;17.9;Bergerac
+24423;SAINT-JULIEN-INNOCENCE-EULALIE;24;16.8;Bergerac;16.8;Bergerac
+24424;SAINT-JEAN-D'ATAUX;24;25.6;Périgueux;25.6;Périgueux
+24426;SAINT-JEAN-D'ESTISSAC;24;20.4;Bergerac;20.4;Bergerac
+24434;SAINT-JUST;24;23.0;Périgueux;23.0;Périgueux
+24441;SAINT-LÉON-D'ISSIGEAC;24;22.5;Bergerac;22.5;Bergerac
+24445;SAINT-MARCEL-DU-PÉRIGORD;24;18.3;Bergerac;18.3;Bergerac
+24446;SAINT-MARCORY;24;37.8;Bergerac;29.4;Sarlat-la-Canéda
+24456;SAINT-MARTIN-DES-COMBES;24;16.2;Bergerac;16.2;Bergerac
+24457;SAINT-MARTIN-L'ASTIER;24;26.1;Bergerac;26.1;Bergerac
+24459;SAINT-MAYME-DE-PÉREYROL;24;19.7;Périgueux;19.7;Périgueux
+24474;SAINT-PANCRACE;24;25.7;Périgueux;25.7;Périgueux
+24477;SAINT-PARDOUX-DE-DRÔNE;24;23.1;Périgueux;23.1;Périgueux
+24483;SAINT-PERDOUX;24;13.6;Bergerac;13.6;Bergerac
+24488;SAINT-POMPON;24;53.6;Bergerac;19.3;Gourdon
+24492;SAINTE-RADEGONDE;24;24.2;Bergerac;24.2;Bergerac
+24494;SAINT-RÉMY;24;26.7;Bergerac;26.7;Bergerac
+24495;SAINT-ROMAIN-DE-MONPAZIER;24;34.7;Bergerac;32.4;Sarlat-la-Canéda
+24500;SAINT-SAUVEUR-LALANDE;24;22.9;Bergerac;22.9;Bergerac
+24502;SAINT-SÉVERIN-D'ESTISSAC;24;21.8;Bergerac;21.8;Bergerac
+24504;SAINT-SULPICE-DE-ROUMAGNAC;24;24.8;Périgueux;24.8;Périgueux
+24505;SAINT-SULPICE-D'EXCIDEUIL;24;33.0;Périgueux;20.4;Saint-Yrieix-la-Perche
+24507;SAINTE-TRIE;24;29.4;Brive-la-Gaillarde;25.7;Saint-Yrieix-la-Perche
+24517;SALLES-DE-BELVÈS;24;43.4;Bergerac;25.9;Sarlat-la-Canéda
+24518;SALON;24;19.1;Périgueux;19.1;Périgueux
+24524;SAVIGNAC-DE-MIREMONT;24;31.5;Périgueux;21.8;Sarlat-la-Canéda
+24525;SAVIGNAC-DE-NONTRON;24;39.4;Périgueux;37.9;Saint-Yrieix-la-Perche
+24528;SCEAU-SAINT-ANGEL;24;32.4;Périgueux;32.4;Périgueux
+24532;SERRES-ET-MONTGUYARD;24;20.2;Bergerac;20.2;Bergerac
+24533;SERVANCHES;24;39.7;Libourne;39.7;Libourne
+24535;SIMEYROLS;24;29.1;Brive-la-Gaillarde;10.6;Sarlat-la-Canéda
+24541;SOUDAT;24;32.9;Angoulême;35.7;Saint-Michel
+24542;SOULAURES;24;41.3;Bergerac;27.7;Villeneuve-sur-Lot
+24545;TEILLOTS;24;27.1;Brive-la-Gaillarde;27.1;Brive-la-Gaillarde
+24546;TEMPLE-LAGUYON;24;30.7;Périgueux;30.7;Périgueux
+24549;THÉNAC;24;16.0;Bergerac;16.0;Bergerac
+24559;TURSAC;24;35.9;Périgueux;15.4;Sarlat-la-Canéda
+24562;VALLEREUIL;24;21.3;Périgueux;21.3;Périgueux
+24567;VAUNAC;24;23.3;Périgueux;23.3;Périgueux
+24569;VENDOIRE;24;28.3;Angoulême;28.8;Saint-Michel
+24570;VERDON;24;12.1;Bergerac;12.1;Bergerac
