@@ -466,7 +466,7 @@ log(f"Le score explique mieux le prix que la population seule : "
 # indicateurs que le score. Elle dit quelle part du prix ces indicateurs expliquent
 # et quels piliers comptent le plus pour le marché immobilier.
 rf_prix = RandomForestRegressor(n_estimators=500, min_samples_leaf=5,
-                                random_state=SEED, n_jobs=-1)
+                                random_state=SEED, n_jobs=1)
 Xp = d.loc[fiable, INDICATEURS]
 groupes = d.loc[fiable, "DEP"]
 pred_cv = cross_val_predict(rf_prix, Xp, y_prix, cv=KFold(5, shuffle=True, random_state=SEED))
@@ -481,7 +481,7 @@ log("  (le test par département est plus exigeant : il prédit un département 
     "sans l'avoir vu)")
 
 rf_prix.fit(Xp, y_prix)
-imp = permutation_importance(rf_prix, Xp, y_prix, n_repeats=10, random_state=SEED, n_jobs=-1)
+imp = permutation_importance(rf_prix, Xp, y_prix, n_repeats=10, random_state=SEED, n_jobs=1)
 imp_var = pd.Series(imp.importances_mean.clip(min=0), index=INDICATEURS)
 poids_prix = pd.Series({p: imp_var[[c for c, _ in ind]].sum() for p, ind in PILIERS.items()})
 log("  part de chaque pilier dans l'explication du prix :")
