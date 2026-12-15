@@ -1,58 +1,33 @@
+# Problématique
 
+**Où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sur l'accès aux soins ?**
 
-* Où implémenter les maisons médicales (actuellement et dans le futur en fonction de l'évolution de la population et du taux de mortalité)?
+Périmètre : les 1 220 communes de Charente-Maritime (17), de la Creuse (23) et de la Dordogne (24). La situation étudiée est la situation actuelle (APL 2024, médecins RPPS 2026). L'évolution future (population, mortalité, départs en retraite des médecins) est hors périmètre.
 
-Paramètres : les infrastructures qui sont dans les villes
+## Réponse attendue : deux cartes
 
-taux de mortalité 
+| Carte | Question à laquelle elle répond | Fichier |
+|---|---|---|
+| Score médical | Où une maison de 3 médecins généralistes sortirait-elle le plus d'habitants de la sous-densité (APL < 2,5) ? | `output_score/score_apl.csv` |
+| Score d'attractivité | Quelles communes sont les plus attractives pour y vivre, donc pour y faire venir des médecins ? | `output_score/base_score_attractivite.csv` |
 
-l'age de mortalité
+Les deux scores vont de 0 à 100 et se joignent sur le code INSEE. Ils sont présentés séparément : le lecteur croise les deux cartes pour choisir. Les 2 emplacements par département proposés par le score médical sont dans `output_score/simulation_formule/rapport_simulation_formule.txt`.
 
-nb d'habitants
+## Paramètres retenus
 
-demande du besoin
+- Score médical : APL officielle 2024 (DREES), médecins généralistes par commune (RPPS), population standardisée (elle tient compte de l'âge des habitants), temps de trajet entre communes.
+- Score d'attractivité : économie (niveau de vie, chômage), accessibilité (transports, distance à une ville de 25 000 habitants et aux urgences), environnement (distance à la mer), équipements (santé, commerces, écoles, culture, sport).
 
-distance pour que ça touche le plus de monde
+## Hors périmètre
 
-l'âge de la population 
+- Projections de population, taux de mortalité et de natalité.
+- Départs en retraite et âge des médecins.
+- Mortalité et morbidité par commune (données seulement départementales).
+- Combinaison des deux scores en un score unique.
 
-taux de naissances 
+## Équipe
 
-nb de médecin sortie de l'école
-
-l'âge des médecins en service
-
-centres médicaux déjà implanté (privilégie t on les zones ayant déjà des centres ?)
-
-proche d'une pharmacie ?
-
-budget ville/département/état
-
-quel métier est le plus réalisé dans le secteur ? 
-
-part des 15-30 ans
-
-part des 50+ 
-
-taux de croissance des villes
-
-nombre de consultation par an
-
-est ce que des médecins veulent s'implanter ?
-
-revenu
-
-
-
-gestion de projet = Arthur
-
-visualisation = russel
-
-pré-traitement = sarah 
-
-modèle = roua, ghada
-
-
-
-
-
+- Gestion de projet : Arthur
+- Pré-traitement : Sarah
+- Visualisation : Russel
+- Modèle : Roua, Ghada

@@ -8,9 +8,9 @@
 | Champ | Détail |
 |---|---|
 | Nom du projet | Projet IES — DataViz |
-| Problématique | Où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sanitaire ? |
+| Problématique | Où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sur l'accès aux soins ? |
 | Périmètre | 1 220 communes : Charente-Maritime (17, 462 communes), Creuse (23, 255), Dordogne (24, 503) |
-| Livrables | Score médical et score d'attractivité sur 100 par commune, cartes des 3 départements |
+| Livrables | Deux cartes séparées des 3 départements : score médical et score d'attractivité (0 à 100 par commune). Pas de score combiné, pas de projection dans le futur |
 | Clé de jointure | Code INSEE de la commune (ex. La Rochelle = 17300, à ne pas confondre avec le code postal 17000) |
 | Dépôt | Dossier `IES-Dataviz` (GitHub) — sources dans `Liens_BDD.md`, données dans `Data/` |
 
@@ -35,6 +35,7 @@
 | 5 | 14/12/2026 | Base attractivité consolidée, distance à la mer, diagnostic médical | [Aller au CR](#reunion-5) |
 | — | 15/12/2026 | Mise à jour : score d'attractivité calculé et validé | [Aller au point](#maj-2026-12-15) |
 | — | 15/12/2026 | Mise à jour : score médical calculé (formule APL de la DREES) | [Aller au point](#maj-2026-12-15-medical) |
+| — | 15/12/2026 | Recadrage de la problématique : deux cartes, situation actuelle | [Aller au point](#maj-2026-12-15-recadrage) |
 
 ---
 
@@ -167,7 +168,7 @@ Carte du score d’attractivité
 | Compléter les liens manquants dans `Liens_BDD.md` | Équipe | 21/10/2026 | ✅ Fait |
 | Ajouter la BPE dans `Liens_BDD.md` | Arthur | 21/10/2026 | ✅ Fait |
 | Confirmer que la base population par âge est à l'échelle communale | Sarah | 21/10/2026 | ✅ Fait (P22_POP par tranche d'âge dans les données médicales) |
-| Trouver des données de mortalité / morbidité plus fines que le département | Ghada | — | 🔴 Ouvert |
+| Trouver des données de mortalité / morbidité plus fines que le département | Ghada | — | ❌ Abandonné le 15/12 (hors périmètre) |
 
 ### Réunion 3 — 21/10/2026 {#reunion-3}
 
@@ -255,7 +256,7 @@ Carte du score d’attractivité
 | Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | ✅ Fait le 15/12 (voir [mise à jour](#maj-2026-12-15-medical)) |
 | Produire les cartes du score médical et du score d'attractivité | Russel | | À faire |
 | Confirmer l'abandon des variables retirées de `Liens_BDD.md` : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Équipe | | À décider |
-| Trouver le % de population 85+ et préciser 65+ / 50+ (tranches INSEE actuelles : 60-74 et 75+) | Sarah | | À faire |
+| Trouver le % de population 85+ et préciser 65+ / 50+ (tranches INSEE actuelles : 60-74 et 75+) | Sarah | | ❌ Abandonné le 15/12 (non utilisé par les scores) |
 
 ### Mise à jour — 15/12/2026 {#maj-2026-12-15}
 
@@ -321,7 +322,18 @@ Travail réalisé hors réunion.
 |---|---|---|---|
 | Produire la carte du score médical à partir de `output_score/score_apl.csv` (jointure sur le code INSEE, filtre sur le rang) | Russel | | À faire |
 | Décider si les maisons peuvent aller dans de petits villages ou s'il faut une taille minimale (`--pop-min`) | Équipe | | 🟡 À décider |
-| Décider comment combiner le score médical et le score d'attractivité pour le choix final | Équipe | | 🟡 À décider |
+| Décider comment combiner le score médical et le score d'attractivité pour le choix final | Équipe | | ✅ Décidé le 15/12 : pas de combinaison, deux cartes séparées |
+
+---
+
+### Mise à jour — 15/12/2026 : recadrage de la problématique {#maj-2026-12-15-recadrage}
+
+Décision d'Arthur, hors réunion.
+
+- **Problématique reformulée** : « Où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sur l'accès aux soins ? ». « Impact sanitaire » devient « accès aux soins », car le score médical mesure l'APL et non l'état de santé.
+- **Livrable** : deux cartes séparées, une pour le score médical (`output_score/score_apl.csv`), une pour le score d'attractivité (`output_score/base_score_attractivite.csv`). Les deux scores ne sont pas combinés.
+- **Hors périmètre** : l'évolution future (population, mortalité, natalité, départs en retraite des médecins), la mortalité et la morbidité par commune.
+- Documents alignés : `IES problématique.md`, `README.md`, `Liens_BDD.md` et ce suivi.
 
 ---
 
@@ -330,10 +342,10 @@ Travail réalisé hors réunion.
 | Membre | Rôle | Réalisé | En cours / à faire |
 |---|---|---|---|
 | Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée, score d'attractivité calculé et validé (15/12), score médical par la formule de l'APL, base médicale unique et médecins RPPS (15/12) | Coordination des scores finaux et du rendu |
-| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance_BPE25_recalcule.csv`) | % population 85+, 65+ et 50+ |
+| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance_BPE25_recalcule.csv`) | — |
 | Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores (`score_apl.csv`, `base_score_attractivite.csv`) |
 | Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Score médical final, choix des 2 sites |
-| Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux, données de santé plus fines |
+| Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux |
 
 ## Points ouverts
 

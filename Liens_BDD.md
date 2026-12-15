@@ -4,6 +4,8 @@
 > Statuts possibles : ✅ Traité (données prêtes dans `Data/`) · 🟢 Trouvé · 🟡 À vérifier · 🔴 Manquant
 > Dernière mise à jour : 15/12/2026
 
+> **Recadrage du 15/12/2026.** La liste ci-dessous est la liste de départ. Le score médical final ne repose plus sur ces catégories pondérées : il utilise l'APL officielle 2024 (DREES), les médecins généralistes du RPPS et la population standardisée (voir `README.md`). Les sections A (mortalité), B (morbidité), C (démographie), D (accès aux soins) et E (vulnérabilité sociale) du score médical sont hors périmètre et gardées pour mémoire. Le score d'attractivité utilise les variables listées dans « Utilisation dans le score d'attractivité ».
+
 ## A. MORTALITÉ (30%) — 5 variables
 
 | Variable | Lien(s) source | Statut | Notes |

@@ -1,6 +1,8 @@
 # IES-Dataviz
 
-Projet IES (ESEO, S9) : **où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sanitaire ?**
+Projet IES (ESEO, S9) : **où un conseiller régional doit-il placer 2 maisons médicales dans son département pour avoir le plus grand impact sur l'accès aux soins ?**
+
+Livrable : **deux cartes séparées** des 3 départements, l'une du score médical, l'autre du score d'attractivité (scores de 0 à 100 par commune). Le lecteur croise les deux cartes pour choisir ; les deux scores ne sont pas combinés en un score unique. L'étude porte sur la situation actuelle (APL 2024, médecins RPPS 2026) : l'évolution future (population, mortalité, départs en retraite des médecins) est hors périmètre. Détails dans `IES problématique.md`.
 
 Périmètre : les 1 220 communes de Charente-Maritime (17), de la Creuse (23) et de la Dordogne (24). Toutes les tables sont jointes sur le **code INSEE** de la commune (`CODE_COMMUNE`, `COM`, `DEPCOM` ou `CODGEO_26` selon le fichier).
 
@@ -12,7 +14,7 @@ Périmètre : les 1 220 communes de Charente-Maritime (17), de la Creuse (23) et
 |---|---|
 | `Suivi-projet.md` | Comptes-rendus de réunion, actions, avancement de chacun |
 | `Liens_BDD.md` | Source et statut de chaque variable des deux scores |
-| `IES problématique.md` | Notes de départ sur la problématique |
+| `IES problématique.md` | Problématique, livrables (deux cartes) et périmètre |
 
 ## Données
 
@@ -104,10 +106,10 @@ Le fichier RPPS brut (836 Mo) est trop gros pour GitHub et n'est pas versionné.
 La formule recalculée ne retrouve pas exactement l'APL officielle (corrélation de 0,58) : la DREES utilise les temps de trajet par la route, l'activité réelle de chaque médecin et les médecins des départements voisins. C'est pourquoi on garde l'APL officielle et on ne prend à la formule que la **hausse** due aux nouveaux médecins :
 
 ```
-APL future = APL officielle 2024 + hausse due aux médecins ajoutés
+APL après ouverture = APL officielle 2024 + hausse due aux médecins ajoutés
 ```
 
-La hausse est exacte : elle ne dépend que des nouveaux médecins, des populations et des distances.
+La hausse est exacte : elle ne dépend que des nouveaux médecins, des populations et des distances. Les colonnes `APL_future` et `statut_futur` des fichiers de sortie désignent l'APL **après l'ouverture** des maisons, pas une projection dans le temps.
 
 ### Du calcul au score
 
@@ -143,6 +145,7 @@ Au total, la population en zone sous-dense passe de 181 402 à 135 379 habitants
 
 ### Limites
 
+- Situation actuelle uniquement : pas de projection de la population ni des départs en retraite des médecins (hors périmètre).
 - Distances à vol d'oiseau et activité moyenne des médecins, au lieu de la route et de l'activité réelle.
 - Les médecins des départements voisins ne sont pas comptés dans la hausse.
 - Le RPPS date de 2026 et l'APL de 2024 : des médecins ont pu arriver ou partir entre-temps.
