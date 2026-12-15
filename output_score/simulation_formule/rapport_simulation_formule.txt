@@ -1,0 +1,141 @@
+
+===============================================================================
+ 1. Données
+===============================================================================
+1220 communes, 1080 médecins généralistes de ville (RPPS, cabinets, en équivalent sites) dans 270 communes
+Habitants en zone sous-dense (APL officielle < 2.5) : 181402 dans 426 communes
+
+===============================================================================
+ 2. Contrôle de la formule
+===============================================================================
+Activité moyenne calée : 4679 consultations par an et par médecin
+Corrélation formule / APL officielle : 0.58
+La formule ne retrouve pas exactement l'APL officielle (vol d'oiseau, activité moyenne au lieu de l'activité réelle, médecins hors zone, dates différentes). C'est pourquoi on ne lui prend que la HAUSSE, ajoutée à l'APL officielle.
+
+===============================================================================
+ Meilleurs emplacements : Charente-Maritime, 2 maisons de 3 médecins
+===============================================================================
+10 meilleurs emplacements pour UNE maison :
+  COM                Commune  APL_officielle  habitants_commune  habitants_sortis  communes_sorties
+17034                 Barzan            1.89                469              6366                 7
+17254               Nachamps            2.74                204              5822                12
+17464                 Vergné            2.06                168              5766                14
+17137      La Croix-Comtesse            2.24                223              5766                14
+17474 Villeneuve-la-Comtesse            1.73                745              5766                14
+17294             Puyrolland            2.75                184              5654                11
+17234                  Migré            2.20                353              5495                13
+17213                  Lozay            2.16                155              5434                13
+17139    Dœuil-sur-le-Mignon            1.73                373              5227                12
+17361          Saint-Martial            2.71                109              5035                12
+
+Emplacements retenus (le 2e tient compte du 1er) et bilan :
++ 3 médecins à Barzan (17034)
++ 3 médecins à Nachamps (17254)
+Communes dont l'APL monte de plus de 0,01 : 36 (25464 habitants)
+Sortent de la sous-densité : 19 communes, 12188 habitants
+Habitants en zone sous-dense : 181402 -> 169214
+            Commune  APL_officielle  hausse  APL_future
+Bernay-Saint-Martin            1.94    1.87        3.82
+            Courant            2.26    1.87        4.14
+             Landes            2.95    1.87        4.82
+           Nachamps            2.74    1.87        4.61
+         Puyrolland            2.75    1.87        4.62
+         Saint-Loup            2.26    1.87        4.13
+              Arces            2.27    1.79        4.06
+             Barzan            1.89    1.79        3.68
+Sensibilité, zone d'attraction de 30 min : Villeneuve-la-Comtesse (17474), Semillac (17423) -> 13593 habitants sortis de la sous-densité
+
+===============================================================================
+ Meilleurs emplacements : Creuse, 2 maisons de 3 médecins
+===============================================================================
+10 meilleurs emplacements pour UNE maison :
+  COM            Commune  APL_officielle  habitants_commune  habitants_sortis  communes_sorties
+23025             Bonnat            1.16               1353              6833                13
+23010            Augères            0.92                117              6114                16
+23089         Genouillac            0.88                723              5610                14
+23139    Moutier-Malcard            1.89                557              5582                12
+23011              Aulon            1.45                163              5457                15
+23109      Linard-Malval            1.86                207              5076                11
+23062           Chéniers            1.64                559              5053                11
+23132 Montaigut-le-Blanc            1.88                372              4912                13
+23029     Le Bourg-d'Hem            1.50                232              4904                 9
+23136           Mortroux            1.59                276              4843                10
+
+Emplacements retenus (le 2e tient compte du 1er) et bilan :
++ 3 médecins à Bonnat (23025)
++ 3 médecins à Augères (23010)
+Communes dont l'APL monte de plus de 0,01 : 38 (16670 habitants)
+Sortent de la sous-densité : 29 communes, 12947 habitants
+Habitants en zone sous-dense : 181402 -> 168454
+           Commune  APL_officielle  hausse  APL_future
+           Augères            0.92    2.90        3.82
+             Aulon            1.45    2.90        4.36
+     Azat-Châtenet            0.68    2.90        3.58
+           Ceyroux            1.09    2.90        3.99
+         Janaillat            1.22    2.90        4.12
+Montaigut-le-Blanc            1.88    2.90        4.78
+            Bonnat            1.16    2.53        3.69
+     Champsanglard            1.32    2.53        3.86
+Sensibilité, zone d'attraction de 30 min : Moutier-Malcard (23139), La Celle-sous-Gouzon (23040) -> 12607 habitants sortis de la sous-densité
+
+===============================================================================
+ Meilleurs emplacements : Dordogne, 2 maisons de 3 médecins
+===============================================================================
+10 meilleurs emplacements pour UNE maison :
+  COM              Commune  APL_officielle  habitants_commune  habitants_sortis  communes_sorties
+24286           Montagrier            1.53                507             10457                19
+24536           Singleyrac            0.92                314             10430                21
+24359             Sadillac            2.24                102              9692                20
+24267            Mescoules            1.71                178              9067                18
+24549               Thénac            1.42                443              8245                15
+24348        Razac-d'Eymet            2.35                321              8194                17
+24553    Tocane-Saint-Apre            1.52               1757              8131                11
+24200        Grand-Brassac            1.36                538              8091                18
+24371        Saint-Aquilin            1.24                463              8027                 5
+24534 Sigoulès-et-Flaugeac            1.39               1251              7959                15
+
+Emplacements retenus (le 2e tient compte du 1er) et bilan :
++ 3 médecins à Montagrier (24286)
++ 3 médecins à Singleyrac (24536)
+Communes dont l'APL monte de plus de 0,01 : 52 (26747 habitants)
+Sortent de la sous-densité : 40 communes, 20887 habitants
+Habitants en zone sous-dense : 181402 -> 160515
+               Commune  APL_officielle  hausse  APL_future
+            Bouniagues            2.01    1.63        3.64
+             Mescoules            1.71    1.63        3.34
+         Razac-d'Eymet            2.35    1.63        3.98
+              Ribagnac            2.16    1.63        3.79
+Rouffignac-de-Sigoulès            2.34    1.63        3.97
+              Sadillac            2.24    1.63        3.87
+Saint-Capraise-d'Eymet            2.01    1.63        3.64
+         Saint-Perdoux            2.44    1.63        4.07
+Sensibilité, zone d'attraction de 30 min : Plaisance (24168), Saint-Just (24434) -> 20497 habitants sortis de la sous-densité
+
+===============================================================================
+ Bilan de toutes les maisons retenues
+===============================================================================
++ 3 médecins à Barzan (17034)
++ 3 médecins à Nachamps (17254)
++ 3 médecins à Bonnat (23025)
++ 3 médecins à Augères (23010)
++ 3 médecins à Montagrier (24286)
++ 3 médecins à Singleyrac (24536)
+Communes dont l'APL monte de plus de 0,01 : 126 (68881 habitants)
+Sortent de la sous-densité : 88 communes, 46023 habitants
+Habitants en zone sous-dense : 181402 -> 135379
+           Commune  APL_officielle  hausse  APL_future
+           Augères            0.92    2.90        3.82
+             Aulon            1.45    2.90        4.36
+     Azat-Châtenet            0.68    2.90        3.58
+           Ceyroux            1.09    2.90        3.99
+         Janaillat            1.22    2.90        4.12
+Montaigut-le-Blanc            1.88    2.90        4.78
+            Bonnat            1.16    2.53        3.69
+     Champsanglard            1.32    2.53        3.86
+
+===============================================================================
+ Score d'impact par commune
+===============================================================================
+/sessions/rcw-014jyvgkgk82yg7fseznxbau/mnt/IES-Dataviz/output_score/score_apl.csv : 1220 communes (code, nom, département, score, rang)
+Score 100 = Montagrier (10457 habitants sortis de la sous-densité). Communes avec un score > 0 : 1069
+/sessions/rcw-014jyvgkgk82yg7fseznxbau/mnt/IES-Dataviz/output_score/score_apl_detail.csv : mêmes communes avec toutes les colonnes : COM, Commune, departement, score_impact, habitants_sortis_maison_3_medecins, hausse_apl_x_habitants, population, APL_2024, statut, APL_2022, evolution_2022_2024, medecins_rpps, rang_departement, maison_retenue, APL_future, statut_futur

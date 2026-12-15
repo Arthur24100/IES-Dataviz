@@ -18,9 +18,13 @@ Périmètre : les 1 220 communes de Charente-Maritime (17), de la Creuse (23) et
 
 ```
 Data/
-├── Score_medical/
-│   ├── APL_medecin_distance.csv               APL médecins généralistes + population par âge
-│   └── diagnostic_besoin_maison_medicale.csv  Score de besoin et décision par commune
+├── Score_Medical/
+│   ├── base_score_medical.csv                         Base unique du score médical, produite par construire_base_medicale.py
+│   └── Détails/                                       Fichiers sources
+│       ├── APL_medecin_distance_BPE25_recalcule.csv      Base de Sarah : APL, population, coordonnées, équipements (1 220 communes)
+│       ├── Indicateur d'APL aux médecins généralistes.xlsx  APL officielles 2022, 2023 et 2024 (DREES)
+│       ├── medecins_generalistes_rpps_commune.csv         Médecins généralistes par commune (RPPS), produit par extraire_medecins_rpps.py
+│       └── ps-libreacces-*/                               Extraction brute du RPPS (836 Mo, non versionnée, voir plus bas)
 └── Score_Attractivite/
     ├── base_attractivite_communes.csv         Base consolidée (1 220 communes, toutes les variables)
     └── Détails/                               Un fichier par variable ou par score
@@ -36,12 +40,120 @@ scripts/
 │   ├── score_attractivite_complet.py   Calcul du score d'attractivité + validation
 │   └── old/                            Anciennes versions (score_attractivite.py, modele_score.py)
 └── score_medical/
-    └── modeles_apl (2).py
+    ├── extraire_medecins_rpps.py       1. Compte les médecins généralistes par commune (RPPS)
+    ├── construire_base_medicale.py     2. Base unique : base de Sarah + APL 2022-2024 + médecins RPPS
+    ├── simulation_apl_formule.py       3. Calcule l'APL après ajout de médecins et produit le score (formule DREES)
+    └── prediction_apl.py               Vérification par machine learning (facultatif, demande scikit-learn)
+```
+
+Chaque script se lance depuis n'importe quel dossier (bouton ▶ de VS Code ou `python scripts/score_medical/<script>.py`) : les chemins par défaut partent de la racine du projet.
+
+Sorties :
+
+```
+output_score/
+├── base_score_attractivite.csv     Score d'attractivité (code, commune, score)
+├── score_apl.csv                   Score médical pour l'équipe visualisation (code, commune, département, score, rang)
+├── score_apl_detail.csv            Même chose avec toutes les colonnes de calcul
+├── simulation_formule/             Rapport, contrôle de la formule, carte, classement des emplacements
+└── prediction_apl/                 Rapport et graphiques du modèle de machine learning
 ```
 
 ## Score médical
 
-`diagnostic_besoin_maison_medicale.csv` contient l'APL, la population par tranche d'âge, les maisons de santé existantes, les décès 2022, la zone sous-dense (APL < 2,5) et la chute de l'APL après les départs en retraite. Résultat au 14/12/2026 : 40 communes en besoin prioritaire, 495 à étudier, 685 en besoin faible ou déjà couvert.
+### En bref
+
+Le score médical répond à la question : **si l'on ouvre dans cette commune une maison de santé de 3 médecins généralistes, combien d'habitants sortent de la zone sous-dense ?** Le résultat est ramené sur 100 : 100 correspond à la meilleure commune des 3 départements (Montagrier, en Dordogne, avec 10 457 habitants sortis de la sous-densité). Une commune à 50 a deux fois moins d'impact. Une commune à 0 n'en a aucun, en général parce que son secteur est déjà bien couvert.
+
+Il n'y a pas de modèle à entraîner : on applique la formule officielle de l'APL de la DREES.
+
+### Chaîne de calcul
+
+```
+python scripts/score_medical/extraire_medecins_rpps.py      -> Data/Score_Medical/Détails/medecins_generalistes_rpps_commune.csv
+python scripts/score_medical/construire_base_medicale.py    -> Data/Score_Medical/base_score_medical.csv
+python scripts/score_medical/simulation_apl_formule.py --meilleurs
+                                                            -> output_score/score_apl.csv (+ simulation_formule/)
+```
+
+Options utiles de `simulation_apl_formule.py` :
+
+| Option | Effet |
+|---|---|
+| `--meilleurs` | Cherche les 2 meilleurs emplacements dans chaque département |
+| `--simuler 23025:3` | Teste un scénario précis : 3 médecins à Bonnat (code INSEE 23025). Option répétable : `--simuler 23025:3 --simuler 24259:3` |
+| `--nb-maisons 2`, `--nb-medecins 3` | Nombre de maisons par département et de médecins par maison |
+| `--pop-min 1000` | N'accepte comme emplacement que les communes d'au moins 1 000 habitants |
+| `--departement 24` | Limite le calcul à un département (17, 23, 24 ou tous) |
+
+### Les données
+
+- **APL officielle 2024** (DREES, fichier xlsx) : l'Accessibilité Potentielle Localisée, en consultations par an et par habitant standardisé. Une commune est **sous-dense** quand son APL est inférieure à 2,5. La base de Sarah contenait déjà exactement l'APL 2024 (vérifié par le script). Les APL 2022 et 2023 sont ajoutées pour voir l'évolution.
+- **Médecins généralistes par commune** : Annuaire santé (RPPS), extraction en libre accès. On garde les médecins de médecine générale (savoir-faire SM53, SM26, SM54) qui exercent en cabinet (secteurs SA07, SA08, SA09). Les centres de santé (SA05) sont exclus, car tous leurs médecins sont déclarés au siège (57 à Ajain, 72 à Bellegarde). Un médecin qui exerce sur plusieurs sites compte pour une fraction sur chacun (colonne `etp_cabinet`).
+- **Population et coordonnées** des communes : base de Sarah.
+
+Le fichier RPPS brut (836 Mo) est trop gros pour GitHub et n'est pas versionné. Pour le retrouver : data.gouv.fr, jeu « Annuaire santé : extractions des données en libre accès des professionnels de santé (RPPS) », fichier `PS_LibreAcces`. Le décompresser dans `Data/Score_Medical/Détails/` (dossier `ps-libreacces-AAAAMMJJhhmm/`). Le script prend automatiquement le plus récent.
+
+### La formule de l'APL (méthode E2SFCA de la DREES)
+
+1. **Temps de trajet** entre deux communes : distance à vol d'oiseau × 1,78 min/km.
+2. **Poids selon le temps** : 1 à moins de 10 min, 2/3 entre 10 et 15 min, 1/3 entre 15 et 20 min, 0 au-delà.
+3. **Offre d'un médecin** : son activité (4 679 consultations par an, moyenne calée une fois pour que la formule soit au niveau de l'APL officielle) est partagée entre tous les habitants qu'il peut atteindre, pondérés par le temps.
+4. **APL d'une commune** : somme, sur tous les médecins accessibles, de ce qu'ils offrent par habitant, pondérée par le temps.
+
+La formule recalculée ne retrouve pas exactement l'APL officielle (corrélation de 0,58) : la DREES utilise les temps de trajet par la route, l'activité réelle de chaque médecin et les médecins des départements voisins. C'est pourquoi on garde l'APL officielle et on ne prend à la formule que la **hausse** due aux nouveaux médecins :
+
+```
+APL future = APL officielle 2024 + hausse due aux médecins ajoutés
+```
+
+La hausse est exacte : elle ne dépend que des nouveaux médecins, des populations et des distances.
+
+### Du calcul au score
+
+Pour chaque commune c :
+
+1. on ajoute une maison de 3 médecins à c et on calcule la hausse d'APL dans toutes les communes à moins de 20 min ;
+2. on compte les habitants des communes qui passent de sous-dense (APL < 2,5) à non sous-dense ;
+3. `Score = 100 × habitants sortis de la sous-densité ÷ maximum des 1 220 communes`, arrondi à 0,1.
+
+Le **rang dans le département** est unique (1, 2, 3…) : en cas d'égalité de score, on départage par la hausse d'APL multipliée par le nombre d'habitants concernés. Pour afficher N communes par département, il suffit de filtrer `Rang dans le département <= N`.
+
+Colonnes de `output_score/score_apl.csv` :
+
+| Colonne | Contenu |
+|---|---|
+| `Code commune (INSEE)` | Clé de jointure avec les autres fichiers |
+| `Commune` | Nom |
+| `Département` | Charente-Maritime, Creuse ou Dordogne |
+| `Score` | Score d'impact de 0 à 100 |
+| `Rang dans le département` | 1 = meilleur emplacement du département |
+
+Le score classe les communes une par une. Pour les **2 maisons** d'un département, `--meilleurs` choisit la 1re, puis la 2e en tenant compte de la 1re (deux maisons voisines couvriraient les mêmes habitants). Le choix final est dans `simulation_formule/rapport_simulation_formule.txt`.
+
+### Résultats (2 maisons de 3 médecins par département)
+
+| Département | Emplacements retenus | Habitants sortis de la sous-densité |
+|---|---|---|
+| Charente-Maritime | Barzan + Nachamps | 12 188 |
+| Creuse | Bonnat + Augères | 12 947 |
+| Dordogne | Montagrier + Singleyrac | 20 887 |
+
+Au total, la population en zone sous-dense passe de 181 402 à 135 379 habitants. Avec `--pop-min 1000` (seulement des communes d'au moins 1 000 habitants), on obtient Andilly + Cozes, Bonnat + Gouzon et Tocane-Saint-Apre + Sigoulès-et-Flaugeac, pour 34 699 habitants au total.
+
+### Limites
+
+- Distances à vol d'oiseau et activité moyenne des médecins, au lieu de la route et de l'activité réelle.
+- Les médecins des départements voisins ne sont pas comptés dans la hausse.
+- Le RPPS date de 2026 et l'APL de 2024 : des médecins ont pu arriver ou partir entre-temps.
+- La formule favorise souvent de petits villages placés au centre d'un secteur sous-doté. Une maison de santé s'installe plutôt dans un bourg : `--pop-min` permet d'imposer une taille minimale.
+- Avec une zone d'attraction de 30 min au lieu de 20, les communes choisies changent, mais les secteurs et le nombre d'habitants restent proches (test fait automatiquement par `--meilleurs`).
+
+### Vérification par machine learning (`prediction_apl.py`)
+
+Ce script prédit l'APL 2024 à partir de 28 variables (médecins RPPS, distance au médecin le plus proche, population, équipements, etc.). Il compare 5 modèles (Ridge, forêt aléatoire, gradient boosting, réseau de neurones, Ridge + forêt) avec une validation spatiale : les communes sont regroupées en 10 zones géographiques, et on teste aussi sur un département jamais vu à l'entraînement.
+
+Le meilleur modèle (Ridge + forêt) obtient un R² de 0,43 sur des zones non vues et de 0,41 sur un département non vu. Les modèles plus complexes, dont le réseau de neurones, ne font pas mieux : la limite vient des données disponibles, pas du modèle. Le modèle sert donc de vérification, et le score final repose sur la formule, qui est exacte pour la hausse. Le script demande scikit-learn et utilise `n_jobs=1` (sur Mac, le calcul parallèle provoque l'erreur « No space left on device »).
 
 ## Score attractivité
 

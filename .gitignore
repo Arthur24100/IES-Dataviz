@@ -222,3 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Extraction brute de l'Annuaire santé (RPPS) : 836 Mo, trop gros pour GitHub.
+# À retélécharger sur data.gouv.fr (voir README, score médical).
+Data/Score_Medical/**/ps-libreacces-*/

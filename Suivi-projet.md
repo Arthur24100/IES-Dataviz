@@ -34,6 +34,7 @@
 | 4 | 13/11/2026 | Scores d'équipements et données communales | [Aller au CR](#reunion-4) |
 | 5 | 14/12/2026 | Base attractivité consolidée, distance à la mer, diagnostic médical | [Aller au CR](#reunion-5) |
 | — | 15/12/2026 | Mise à jour : score d'attractivité calculé et validé | [Aller au point](#maj-2026-12-15) |
+| — | 15/12/2026 | Mise à jour : score médical calculé (formule APL de la DREES) | [Aller au point](#maj-2026-12-15-medical) |
 
 ---
 
@@ -251,7 +252,7 @@ Carte du score d’attractivité
 |---|---|---|---|
 | Mettre à jour les statuts de `Liens_BDD.md` (nouveau statut ✅ Traité avec le fichier et la colonne de chaque variable) | Arthur | 14/12/2026 | ✅ Fait |
 | Calculer le score d'attractivité sur 100 à partir de la base consolidée (pondérations par section) | Roua / Ghada | | ✅ Fait le 15/12/2026 (voir [mise à jour](#maj-2026-12-15)) |
-| Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | À faire |
+| Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | ✅ Fait le 15/12 (voir [mise à jour](#maj-2026-12-15-medical)) |
 | Produire les cartes du score médical et du score d'attractivité | Russel | | À faire |
 | Confirmer l'abandon des variables retirées de `Liens_BDD.md` : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Équipe | | À décider |
 | Trouver le % de population 85+ et préciser 65+ / 50+ (tranches INSEE actuelles : 60-74 et 75+) | Sarah | | À faire |
@@ -287,21 +288,58 @@ Travail réalisé hors réunion.
 | Produire la carte du score d'attractivité à partir de `base_score_attractivite.csv` (jointure sur le code INSEE) | Russel | | À faire |
 | Décider si l'on garde les poids égaux ou si l'on corrige le biais de taille dans le score final | Équipe | | 🟡 À décider |
 
+### Mise à jour — 15/12/2026 : score médical {#maj-2026-12-15-medical}
+
+Travail réalisé hors réunion.
+
+#### Changements
+
+- **Score médical calculé par la formule officielle de l'APL** (méthode E2SFCA de la DREES), sans modèle à entraîner. Détails dans le `README.md`, section « Score médical ».
+- **Nouvelles données** :
+    - médecins généralistes par commune, tirés de l'Annuaire santé (RPPS) : 1 080 médecins de ville dans 270 communes, centres de santé exclus ;
+    - APL officielles 2022, 2023 et 2024 de la DREES (la base de Sarah contenait déjà l'APL 2024).
+- **Base unique** : `Data/Score_Medical/base_score_medical.csv` (1 220 communes, 41 colonnes).
+- **Méthode** : APL future = APL officielle 2024 + hausse calculée par la formule quand on ajoute une maison de 3 médecins. Une commune est sous-dense quand son APL est inférieure à 2,5.
+- **Score** : nombre d'habitants qui sortent de la sous-densité si la maison est ouverte dans la commune, ramené sur 100 (100 = Montagrier). Un rang unique par département permet d'afficher N communes par département.
+- **Fichier pour la visualisation** : `output_score/score_apl.csv` (`Code commune (INSEE) ; Commune ; Département ; Score ; Rang dans le département`).
+- **Machine learning gardé comme vérification** (`prediction_apl.py`) : R² de 0,43 en validation spatiale, avec 28 variables. Les modèles plus complexes et le réseau de neurones ne font pas mieux.
+- **Nettoyage** : suppression de l'ancien script `modeles_apl (2).py`, du notebook, des anciens graphiques et des fichiers RPPS/Ameli inutiles. L'extraction brute du RPPS (836 Mo) est ajoutée au `.gitignore`.
+
+#### Résultats
+
+- 181 402 habitants vivent en zone sous-dense (426 communes).
+- 2 maisons de 3 médecins par département :
+    - Charente-Maritime : Barzan + Nachamps, 12 188 habitants sortis de la sous-densité ;
+    - Creuse : Bonnat + Augères, 12 947 habitants ;
+    - Dordogne : Montagrier + Singleyrac, 20 887 habitants.
+- Au total, la population en zone sous-dense passe de 181 402 à 135 379 habitants.
+- En imposant des communes d'au moins 1 000 habitants (`--pop-min 1000`) : Andilly + Cozes, Bonnat + Gouzon, Tocane-Saint-Apre + Sigoulès-et-Flaugeac, soit 34 699 habitants.
+
+#### Actions à réaliser
+
+| Action | Responsable | Échéance | Statut |
+|---|---|---|---|
+| Produire la carte du score médical à partir de `output_score/score_apl.csv` (jointure sur le code INSEE, filtre sur le rang) | Russel | | À faire |
+| Décider si les maisons peuvent aller dans de petits villages ou s'il faut une taille minimale (`--pop-min`) | Équipe | | 🟡 À décider |
+| Décider comment combiner le score médical et le score d'attractivité pour le choix final | Équipe | | 🟡 À décider |
+
 ---
 
 ## Avancement individuel
 
 | Membre | Rôle | Réalisé | En cours / à faire |
 |---|---|---|---|
-| Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée, score d'attractivité calculé et validé (15/12) | Coordination des scores finaux et du rendu |
-| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance.csv`) | % population 85+, 65+ et 50+ |
-| Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores |
+| Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée, score d'attractivité calculé et validé (15/12), score médical par la formule de l'APL, base médicale unique et médecins RPPS (15/12) | Coordination des scores finaux et du rendu |
+| Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance_BPE25_recalcule.csv`) | % population 85+, 65+ et 50+ |
+| Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores (`score_apl.csv`, `base_score_attractivite.csv`) |
 | Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Score médical final, choix des 2 sites |
 | Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux, données de santé plus fines |
 
 ## Points ouverts
 
-- Mortalité et morbidité (60 % du score médical) : les sources restent départementales. Il faut soit trouver des données plus fines (CépiDc, Géodes), soit revoir les pondérations.
+- ~~Mortalité et morbidité (60 % du score médical) : les sources restent départementales. Il faut soit trouver des données plus fines (CépiDc, Géodes), soit revoir les pondérations.~~ Réglé le 15/12 : le score médical repose désormais sur l'APL et la formule de la DREES, sans mortalité ni morbidité.
 - ~~Le taux de vacance est imputé pour 754 communes sur 1 220 : son poids dans le score est à discuter.~~ Réglé le 15/12 : il est exclu du score d'attractivité.
 - ~~Les scores d'équipements sont tassés vers le bas à cause de La Rochelle : envisager une échelle logarithmique ou un rapport à la population.~~ Réglé le 15/12 : le score compte les types d'équipements et utilise des percentiles.
 - Le score d'attractivité reste lié à la taille des communes (corrélation de 0,79), et sa validation par le prix est faible dans la Creuse et en Dordogne.
+- Score médical : il favorise souvent de petits villages au centre d'un secteur sous-doté. Décider si l'on impose une taille minimale (`--pop-min`).
+- Score médical : le RPPS date de 2026 et l'APL de 2024. Les médecins des départements voisins ne sont pas comptés dans la hausse.
