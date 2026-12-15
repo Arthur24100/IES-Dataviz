@@ -1,7 +1,7 @@
 # Suivi de projet — Projet IES DataViz
 
 > Document de suivi : comptes-rendus de réunion + avancement individuel des membres.
-> Dernière mise à jour : 14/12/2026
+> Dernière mise à jour : 15/12/2026
 
 ## Informations générales
 
@@ -33,6 +33,7 @@
 | 3 | 21/10/2026 | Pré-traitement du mini-projet | [Aller au CR](#reunion-3) |
 | 4 | 13/11/2026 | Scores d'équipements et données communales | [Aller au CR](#reunion-4) |
 | 5 | 14/12/2026 | Base attractivité consolidée, distance à la mer, diagnostic médical | [Aller au CR](#reunion-5) |
+| — | 15/12/2026 | Mise à jour : score d'attractivité calculé et validé | [Aller au point](#maj-2026-12-15) |
 
 ---
 
@@ -249,11 +250,42 @@ Carte du score d’attractivité
 | Action | Responsable | Échéance | Statut |
 |---|---|---|---|
 | Mettre à jour les statuts de `Liens_BDD.md` (nouveau statut ✅ Traité avec le fichier et la colonne de chaque variable) | Arthur | 14/12/2026 | ✅ Fait |
-| Calculer le score d'attractivité sur 100 à partir de la base consolidée (pondérations par section) | Roua / Ghada | | À faire |
+| Calculer le score d'attractivité sur 100 à partir de la base consolidée (pondérations par section) | Roua / Ghada | | ✅ Fait le 15/12/2026 (voir [mise à jour](#maj-2026-12-15)) |
 | Finaliser le score médical et choisir les 2 sites par département (test de toutes les paires) | Roua / Ghada | | À faire |
 | Produire les cartes du score médical et du score d'attractivité | Russel | | À faire |
 | Confirmer l'abandon des variables retirées de `Liens_BDD.md` : distance montagne/forêt, fréquence des événements, score environnement, population dans un rayon de 15 km | Équipe | | À décider |
 | Trouver le % de population 85+ et préciser 65+ / 50+ (tranches INSEE actuelles : 60-74 et 75+) | Sarah | | À faire |
+
+### Mise à jour — 15/12/2026 {#maj-2026-12-15}
+
+Travail réalisé hors réunion.
+
+#### Changements
+
+- **Score d'attractivité calculé et validé** avec un script unique, `scripts/score_attractivite/score_attractivite_complet.py`. Il remplace les deux anciens scripts, rangés dans `scripts/score_attractivite/old/`.
+- **Méthode** (détails dans le `README.md`) :
+    - 4 piliers à 25 % chacun : économie, accessibilité, environnement, équipements ;
+    - chaque indicateur est converti en percentile de 0 à 100 ;
+    - le chômage est lissé vers la moyenne du département ;
+    - les équipements sont comptés en nombre de types présents, pas en nombre d'établissements.
+- **Variables exclues du score** : budget par habitant (trop instable dans les petites communes), taux de vacance (imputé pour 62 % des communes). Le prix au m² ne sert pas au calcul, il sert à valider le score.
+- **Validation ajoutée** : contrôle des données d'entrée, robustesse aux poids et aux indicateurs, biais de taille, comparaison avec le prix au m². Les résultats sont écrits dans `rapport_validation.txt`.
+- **Modèle de prédiction du score abandonné** (`old/modele_score.py`) : il ne faisait que réapprendre la formule à partir des mêmes données.
+- **Fichier de sortie simplifié** : `base_score_attractivite.csv` ne contient plus que `Code commune (INSEE) ; Commune ; Score`.
+
+#### Résultats
+
+- Classement robuste : corrélation médiane de 0,98 avec 500 jeux de poids tirés au hasard. Le top 20 dépend en revanche fortement du pilier environnement (proximité de la mer).
+- Corrélation entre le score et le prix au m² : 0,61 au total. Par département, elle vaut 0,81 en Charente-Maritime, 0,11 dans la Creuse et 0,20 en Dordogne.
+- Top 5 : Nieul-sur-Mer, Marsilly, Aytré, Saint-Laurent-de-la-Prée, Châtelaillon-Plage (toutes en Charente-Maritime).
+- Le score reste lié à la taille de la commune (corrélation de 0,79 avec la population).
+
+#### Actions à réaliser
+
+| Action | Responsable | Échéance | Statut |
+|---|---|---|---|
+| Produire la carte du score d'attractivité à partir de `base_score_attractivite.csv` (jointure sur le code INSEE) | Russel | | À faire |
+| Décider si l'on garde les poids égaux ou si l'on corrige le biais de taille dans le score final | Équipe | | 🟡 À décider |
 
 ---
 
@@ -261,14 +293,15 @@ Carte du score d’attractivité
 
 | Membre | Rôle | Réalisé | En cours / à faire |
 |---|---|---|---|
-| Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée | Coordination des scores finaux et du rendu |
+| Arthur | Gestion de projet | Suivi de projet, `Liens_BDD.md` et README à jour, filtrage 17/23/24, scores culture, sport, transport, écoles, budget, vacance, distance à la mer, base attractivité consolidée, score d'attractivité calculé et validé (15/12) | Coordination des scores finaux et du rendu |
 | Sarah | Pré-traitement | Fusion des données communales, APL et distance aux généralistes (`APL_medecin_distance.csv`) | % population 85+, 65+ et 50+ |
 | Russel | Visualisation | Source « disponibilité des logements » | Cartes des deux scores |
-| Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Scores finaux sur 100, choix des 2 sites |
+| Roua | Modèle | Régression du score d'attractivité, jeu de diagnostic médical | Score médical final, choix des 2 sites |
 | Ghada | Modèle | Sources mortalité / morbidité dans `Liens_BDD.md`, notebook attractivité | Scores finaux, données de santé plus fines |
 
 ## Points ouverts
 
 - Mortalité et morbidité (60 % du score médical) : les sources restent départementales. Il faut soit trouver des données plus fines (CépiDc, Géodes), soit revoir les pondérations.
-- Le taux de vacance est imputé pour 754 communes sur 1 220 : son poids dans le score est à discuter.
-- Les scores d'équipements sont tassés vers le bas à cause de La Rochelle : envisager une échelle logarithmique ou un rapport à la population.
+- ~~Le taux de vacance est imputé pour 754 communes sur 1 220 : son poids dans le score est à discuter.~~ Réglé le 15/12 : il est exclu du score d'attractivité.
+- ~~Les scores d'équipements sont tassés vers le bas à cause de La Rochelle : envisager une échelle logarithmique ou un rapport à la population.~~ Réglé le 15/12 : le score compte les types d'équipements et utilise des percentiles.
+- Le score d'attractivité reste lié à la taille des communes (corrélation de 0,79), et sa validation par le prix est faible dans la Creuse et en Dordogne.

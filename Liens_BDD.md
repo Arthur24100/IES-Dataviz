@@ -2,7 +2,7 @@
 
 > Un ou plusieurs liens par variable. Pour ajouter plusieurs sources sur une même ligne, les séparer par `<br>` (saut de ligne dans la cellule) ou par ` · `.
 > Statuts possibles : ✅ Traité (données prêtes dans `Data/`) · 🟢 Trouvé · 🟡 À vérifier · 🔴 Manquant
-> Dernière mise à jour : 14/12/2026
+> Dernière mise à jour : 15/12/2026
 
 ## A. MORTALITÉ (30%) — 5 variables
 
@@ -104,4 +104,26 @@
 |---|---|---|---|
 | Disponibilité logements (% en vente/location) |  https://www.data.gouv.fr/datasets/logements-vacants-du-parc-prive-par-commune-departement-region-france-de-2020-a-2026 | ✅ | Taux de logements vacants LOVAC 2026 (`taux_vacance_pct`) dans `Data/Score_Attractivite/base_attractivite_communes.csv`. 754 communes imputées (médiane du département, secret statistique) |
 
+---
 
+## Utilisation dans le score d'attractivité (15/12/2026)
+
+Le script `scripts/score_attractivite/score_attractivite_complet.py` n'utilise que `Data/Score_Attractivite/base_attractivite_communes.csv`. La méthode est détaillée dans le `README.md`.
+
+| Variable (colonne de la base) | Utilisation | Pilier |
+|---|---|---|
+| Niveau de vie médian (`niveau_vie_median_eur`) | ✅ Dans le score | Économie |
+| Taux de chômage (`nb_chomeurs_15_64`, `nb_actifs_15_64`) | ✅ Dans le score (lissé vers la moyenne du département) | Économie |
+| Arrêts de bus, gares, aéroport (`nb_arrets_bus`, `nb_gares`, `aeroport`) | ✅ Dans le score (nombre de types présents, 0 à 3) | Accessibilité |
+| Distance à une ville de 25 000 hab. (`dist_ville_25k_km`) | ✅ Dans le score | Accessibilité |
+| Distance aux urgences (`dist_urgences_km`) | ✅ Dans le score | Accessibilité |
+| Distance à la mer, commune littorale (`dist_mer_km`, `commune_littorale`) | ✅ Dans le score | Environnement |
+| Écoles par type (`nb_ecole_maternelle`, `nb_ecole_elementaire`, `nb_college`, `nb_lycee`) | ✅ Dans le score (types présents, 0 à 4) | Équipements |
+| Santé (`nb_generalistes`, `nb_specialistes`, `nb_pharmacies`) | ✅ Dans le score (types présents, 0 à 3) | Équipements |
+| Commerces (`commerce_*` sauf pharmacie) | ✅ Dans le score (types présents, 0 à 6) | Équipements |
+| Culture et sport (`culture_diversite`, `sport_diversite`) | ✅ Dans le score | Équipements |
+| Prix au m² des maisons (`prix_m2_maison_median`, `nb_ventes_maisons`) | 🔍 Validation seulement (comparaison avec le score) | — |
+| Population (`population`) | 🔍 Contrôle du biais de taille | — |
+| Budget par habitant (`budget_global_par_hab`) | ❌ Exclu : trop instable dans les petites communes | — |
+| Taux de vacance (`taux_vacance_pct`) | ❌ Exclu : imputé pour 754 communes sur 1 220 | — |
+| Scores déjà calculés (`score_sante_100`, `score_commerces`, `score_culture`, `score_sport_100`, `score_transport_100`) | ❌ Non utilisés : le script repart des comptes bruts | — |
