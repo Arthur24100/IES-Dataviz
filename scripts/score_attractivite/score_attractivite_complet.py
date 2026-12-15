@@ -35,7 +35,11 @@ Usage
 -----
   python score_attractivite_complet.py [chemin/base_attractivite_communes.csv] [--sortie DOSSIER]
 
-Sorties (dans le dossier de sortie, par défaut le dossier courant)
+  Sans argument, le script fonctionne d'où qu'on le lance : il lit
+  Data/Score_Attractivite/base_attractivite_communes.csv et écrit dans output_score/
+  (chemins pris depuis la racine du dépôt, pas depuis le dossier courant).
+
+Sorties (dans le dossier de sortie, par défaut output_score/)
 ------------------------------------------------------------------
   base_score_attractivite.csv   code commune (INSEE), nom, score (séparateur ;)
   rapport_validation.txt        tout ce qui est affiché à l'écran
@@ -63,10 +67,14 @@ N_BOOTSTRAP = 1000  # rééchantillonnages pour l'intervalle de confiance
 # =============================================================================
 # 0. Arguments et journal
 # =============================================================================
+# Racine du dépôt (scripts/score_attractivite/ -> deux niveaux au-dessus) :
+# les chemins par défaut ne dépendent donc pas du dossier d'où l'on lance le script.
+RACINE = Path(__file__).resolve().parents[2]
+
 parser = argparse.ArgumentParser(description="Score d'attractivité des communes")
-parser.add_argument("base", nargs="?", default="base_attractivite_communes.csv",
+parser.add_argument("base", nargs="?", default=str(RACINE / "Data" / "Score_Attractivite" / "base_attractivite_communes.csv"),
                     help="chemin de base_attractivite_communes.csv")
-parser.add_argument("--sortie", default=".", help="dossier où écrire les résultats")
+parser.add_argument("--sortie", default=str(RACINE / "output_score"), help="dossier où écrire les résultats")
 args = parser.parse_args()
 
 DOSSIER = Path(args.sortie)

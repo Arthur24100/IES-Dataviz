@@ -71,8 +71,10 @@ Colonnes de repérage : quatre colonnes en fin de tableau (revenu_impute, budget
 Script : `scripts/score_attractivite/score_attractivite_complet.py` (Python 3.9+, numpy, pandas, scipy, scikit-learn).
 
 ```bash
-python scripts/score_attractivite/score_attractivite_complet.py Data/Score_Attractivite/base_attractivite_communes.csv --sortie output_score
+python scripts/score_attractivite/score_attractivite_complet.py
 ```
+
+Sans argument, le script lit `Data/Score_Attractivite/base_attractivite_communes.csv` et écrit dans `output_score/`, quel que soit le dossier d'où on le lance (le bouton ▶ de VS Code marche donc directement). On peut toujours passer un autre fichier en argument et un autre dossier avec `--sortie`.
 
 Il lit uniquement `base_attractivite_communes.csv` et produit deux fichiers :
 
